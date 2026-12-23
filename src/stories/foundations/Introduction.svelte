@@ -53,16 +53,16 @@
     },
   ];
 
-  const installSnippet = `pnpm add rize-ui cn`;
+  const installSnippet = `pnpm add @mkx419/rize-ui cn`;
 
   const cssSnippet = `/* src/routes/layout.css */
-@import "rize-ui/styles.css";`;
+@import "@mkx419/rize-ui/styles.css";`;
 
   const closeScript = "</" + "script>";
   const usageSnippet = `<script lang="ts">
-  import { Button } from "rize-ui/button";
-  import { DatePicker } from "rize-ui/date-picker";
-  import { toast } from "rize-ui/toast";
+  import { Button } from "@mkx419/rize-ui/button";
+  import { DatePicker } from "@mkx419/rize-ui/date-picker";
+  import { toast } from "@mkx419/rize-ui/toast";
 
   let date = $state<string | null>(null);
 ${closeScript}
@@ -141,7 +141,7 @@ ${closeScript}
         <CardDescription>サブパス export + sideEffects 宣言</CardDescription>
       </CardHeader>
       <CardContent class="text-ui text-neutral-fg-muted">
-        全 62 コンポーネントの個別サブパス（例: <code class="font-mono">rize-ui/button</code>）を提供。ルートからの一括 import でも未使用コンポーネントと不要な依存を確実に除去します。
+        全 62 コンポーネントの個別サブパス（例: <code class="font-mono">@mkx419/rize-ui/button</code>）を提供。ルートからの一括 import でも未使用コンポーネントと不要な依存を確実に除去します。
       </CardContent>
     </Card>
 

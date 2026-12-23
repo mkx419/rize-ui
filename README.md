@@ -16,7 +16,7 @@
 ## インストール
 
 ```bash
-pnpm add rize-ui cn
+pnpm add @mkx419/rize-ui cn
 ```
 
 > `svelte` (`^5.0.0`) および `cn` (`^0.5.0`) を peerDependency として必要とします。
@@ -25,17 +25,17 @@ pnpm add rize-ui cn
 
 ### 1. スタイルシートを読み込む
 
-アプリのルート CSS（例: `src/routes/layout.css`）で `rize-ui/styles.css` を読み込みます。
+アプリのルート CSS（例: `src/routes/layout.css`）で `@mkx419/rize-ui/styles.css` を読み込みます。
 
 ```css
-@import "rize-ui/styles.css";
+@import "@mkx419/rize-ui/styles.css";
 ```
 
 ### 2. Toaster をルートレイアウトに配置（通知を使う場合）
 
 ```svelte
 <script lang="ts">
-  import { Toaster } from "rize-ui/toast";
+  import { Toaster } from "@mkx419/rize-ui/toast";
 
   let { children } = $props();
 </script>
@@ -51,12 +51,12 @@ pnpm add rize-ui cn
 ```svelte
 <script lang="ts">
   // サブパス import（推奨）
-  import { Button } from "rize-ui/button";
-  import { DatePicker } from "rize-ui/date-picker";
-  import { toast } from "rize-ui/toast";
+  import { Button } from "@mkx419/rize-ui/button";
+  import { DatePicker } from "@mkx419/rize-ui/date-picker";
+  import { toast } from "@mkx419/rize-ui/toast";
 
   // ルート import もツリーシェイキング対応
-  // import { Button, DatePicker, toast } from "rize-ui";
+  // import { Button, DatePicker, toast } from "@mkx419/rize-ui";
 
   let date = $state<string | null>(null);
 </script>
@@ -86,7 +86,7 @@ document.documentElement.classList.toggle("dark", isDark);
 | **Data Display** | `Avatar`, `Badge`, `Empty`, `Kbd`, `Meter`, `Skeleton`, `Table`, `Timeline`, `Tree`                                                                                                                                                                                   |
 | **Feedback**     | `Alert`, `Progress`, `Spinner`, `Toast` (`Toaster` / `toast`)                                                                                                                                                                                                         |
 | **Overlays**     | `AlertDialog`, `Command`, `Dialog`, `Drawer`, `HoverCard`, `Menu`, `Popover`, `Tooltip`                                                                                                                                                                               |
-| **Utility**      | `Head`, `cn`, `tv` (`rize-ui/utils`)                                                                                                                                                                                                                                  |
+| **Utility**      | `Head`, `cn`, `tv` (`@mkx419/rize-ui/utils`)                                                                                                                                                                                                                          |
 
 詳細な使い方・インタラクティブなデモ・APCA カラー設計根拠は [Storybook](https://mkx419.github.io/rize-ui/) を参照してください。
 

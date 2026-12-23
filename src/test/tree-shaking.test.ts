@@ -14,9 +14,9 @@ async function bundleEntry(name: string, code: string) {
     resolve: {
       conditions: ["svelte", "browser", "import", "default"],
       alias: [
-        { find: /^rize-ui$/, replacement: resolve(pkgDir, "dist/index.js") },
+        { find: /^@mkx419\/rize-ui$/, replacement: resolve(pkgDir, "dist/index.js") },
         {
-          find: /^rize-ui\/(.*)$/,
+          find: /^@mkx419\/rize-ui\/(.*)$/,
           replacement: resolve(pkgDir, "dist/components/$1/index.js"),
         },
       ],
@@ -72,11 +72,11 @@ describe("rize-ui tree-shaking", () => {
   it("tree-shakes barrel import of Button identically to subpath import", async () => {
     const barrel = await bundleEntry(
       "barrel-button",
-      'import { Button } from "rize-ui"; console.log(Button);',
+      'import { Button } from "@mkx419/rize-ui"; console.log(Button);',
     );
     const subpath = await bundleEntry(
       "subpath-button",
-      'import { Button } from "rize-ui/button"; console.log(Button);',
+      'import { Button } from "@mkx419/rize-ui/button"; console.log(Button);',
     );
 
     expect(barrel.modules).toEqual(subpath.modules);
@@ -93,11 +93,11 @@ describe("rize-ui tree-shaking", () => {
   it("excludes tailwind-variants and @ui-sdk from variantless pure components like Kbd", async () => {
     const barrel = await bundleEntry(
       "barrel-kbd",
-      'import { Kbd } from "rize-ui"; console.log(Kbd);',
+      'import { Kbd } from "@mkx419/rize-ui"; console.log(Kbd);',
     );
     const subpath = await bundleEntry(
       "subpath-kbd",
-      'import { Kbd } from "rize-ui/kbd"; console.log(Kbd);',
+      'import { Kbd } from "@mkx419/rize-ui/kbd"; console.log(Kbd);',
     );
 
     expect(barrel.modules).toEqual(subpath.modules);
@@ -110,7 +110,7 @@ describe("rize-ui tree-shaking", () => {
   it("shares CalendarBody between Calendar and DatePicker without pulling unrelated components", async () => {
     const calendar = await bundleEntry(
       "barrel-calendar",
-      'import { Calendar } from "rize-ui"; console.log(Calendar);',
+      'import { Calendar } from "@mkx419/rize-ui"; console.log(Calendar);',
     );
 
     expect(calendar.modules.some((m) => m.includes("CalendarBody.svelte"))).toBe(true);
