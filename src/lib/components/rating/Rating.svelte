@@ -1,0 +1,72 @@
+<script module lang="ts">
+  import { tv } from "#lib/utils.js";
+
+  const rating = /* @__PURE__ */ tv({
+    base: "inline-flex items-center gap-1 data-disabled:opacity-50",
+  });
+
+  const starSize = /* @__PURE__ */ tv({
+    variants: {
+      size: {
+        sm: "size-4",
+        md: "size-5",
+        lg: "size-6",
+      },
+    },
+    defaultVariants: {
+      size: "md",
+    },
+  });
+</script>
+
+<script lang="ts">
+  import Star from "@lucide/svelte/icons/star";
+  import {
+    Rating as UiRating,
+    RatingItem as UiRatingItem,
+  } from "@ui-sdk/svelte/rating";
+
+  import type { Props } from "#lib/types.js";
+  import { cn } from "#lib/utils.js";
+
+  interface RatingProps extends Props<typeof UiRating, typeof rating> {
+    size?: "sm" | "md" | "lg";
+  }
+
+  let {
+    value = $bindable(),
+    size = "md",
+    class: className,
+    children: userChildren,
+    ...rest
+  }: RatingProps = $props();
+</script>
+
+<UiRating bind:value class={cn(rating(), className)} {...rest}>
+  {#snippet children(state)}
+    {#if userChildren}
+      {@render userChildren(state)}
+    {:else}
+      <UiRatingItem
+        class="relative inline-flex cursor-pointer items-center justify-center rounded-sm text-neutral-border-strong transition-transform hover:scale-110 data-filled:text-warning-solid data-partial:text-warning-solid motion-reduce:transition-none"
+      >
+        {#snippet children(itemState)}
+          <span class="relative inline-flex">
+            <Star aria-hidden="true" class={starSize({ size })} />
+            {#if itemState.fill > 0}
+              <span
+                class="pointer-events-none absolute inset-0 overflow-hidden text-warning-solid"
+                style={`width: ${itemState.fill * 100}%`}
+              >
+                <Star
+                  aria-hidden="true"
+                  class={cn(starSize({ size }), "fill-current")}
+                />
+              </span>
+            {/if}
+          </span>
+        {/snippet}
+      </UiRatingItem>
+    {/if}
+  {/snippet}
+</UiRating>

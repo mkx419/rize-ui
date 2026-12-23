@@ -1,0 +1,45 @@
+<script module lang="ts">
+  const BASE_CLASS = "relative h-3.5 w-full cursor-pointer touch-none rounded-full border border-neutral-border";
+</script>
+
+<script lang="ts">
+  import {
+    ColorPickerSlider as UiColorPickerSlider,
+    ColorPickerSliderThumb as UiColorPickerSliderThumb,
+  } from "@ui-sdk/svelte/color-picker";
+
+  import type { Props } from "#lib/types.js";
+  import { cn } from "#lib/utils.js";
+
+
+  let {
+    channel = "hue",
+    class: className,
+    children: userChildren,
+    ...rest
+  }: Props<typeof UiColorPickerSlider> = $props();
+
+  const bgStyle = $derived(
+    channel === "hue"
+      ? "background: var(--color-slider-spectrum, var(--color-slider-background))"
+      : "background: var(--color-slider-background)",
+  );
+</script>
+
+<UiColorPickerSlider
+  {channel}
+  style={bgStyle}
+  class={cn(BASE_CLASS, className)}
+  {...rest}
+>
+  {#snippet children(state)}
+    {#if userChildren}
+      {@render userChildren(state)}
+    {:else}
+      <UiColorPickerSliderThumb
+        style="background: var(--color-picker-color)"
+        class="top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white shadow-sm"
+      />
+    {/if}
+  {/snippet}
+</UiColorPickerSlider>

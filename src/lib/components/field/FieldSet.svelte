@@ -1,0 +1,18 @@
+<script module lang="ts">
+  const BASE_CLASS = "flex flex-col gap-4 border-0 p-0 data-disabled:opacity-60";
+</script>
+
+<script lang="ts">
+  import { FieldSet as UiFieldSet } from "@ui-sdk/svelte/field";
+
+  import type { Props } from "#lib/types.js";
+  import { cn } from "#lib/utils.js";
+
+
+  let {
+    class: className,
+    ...rest
+  }: Props<typeof UiFieldSet> = $props();
+</script>
+
+<UiFieldSet class={cn(BASE_CLASS, className)} {...rest} />

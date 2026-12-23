@@ -1,0 +1,37 @@
+<script module lang="ts">
+  const BASE_CLASS = "relative h-40 w-full cursor-crosshair touch-none rounded-lg border border-neutral-border";
+</script>
+
+<script lang="ts">
+  import {
+    ColorPickerArea as UiColorPickerArea,
+    ColorPickerAreaThumb as UiColorPickerAreaThumb,
+  } from "@ui-sdk/svelte/color-picker";
+
+  import type { Props } from "#lib/types.js";
+  import { cn } from "#lib/utils.js";
+
+
+  let {
+    class: className,
+    children: userChildren,
+    ...rest
+  }: Props<typeof UiColorPickerArea> = $props();
+</script>
+
+<UiColorPickerArea
+  style="background: var(--color-area-background)"
+  class={cn(BASE_CLASS, className)}
+  {...rest}
+>
+  {#snippet children(state)}
+    {#if userChildren}
+      {@render userChildren(state)}
+    {:else}
+      <UiColorPickerAreaThumb
+        style="background: var(--color-picker-color)"
+        class="size-4 -translate-x-1/2 translate-y-1/2 rounded-full border-2 border-white shadow-sm"
+      />
+    {/if}
+  {/snippet}
+</UiColorPickerArea>
