@@ -1,77 +1,110 @@
-# Svelte library
+# rize-ui
 
-Everything you need to build a Svelte library, powered by [`sv`](https://npmjs.com/package/sv).
+**Svelte 5** + **Tailwind CSS v4** + **[@ui-sdk/svelte](https://ui-sdk.dev)** をベースに、**shadcn/ui** と **デジタル庁デザインシステム（DADS）** を参考にして構築した汎用 UI コンポーネントライブラリです。
 
-Read more about creating a library [in the docs](https://svelte.dev/docs/kit/packaging).
+- **Storybook（ドキュメント＆デモ）**: https://mkx419.github.io/rize-ui/
 
-## Creating a project
+## 主な特徴
 
-If you're seeing this, you've probably already done this step. Congrats!
+- **全 62 コンポーネント**: フォーム・選択・レイアウト・ナビゲーション・データ表示・オーバーレイ・フィードバックまで汎用 UI を網羅。
+- **OKLCH + APCA-W3 検証済みカラーシステム**: 100% sRGB ガモット内でライト／ダーク両対応の知覚コントラストを数値検証。非重複 2 層フォーカスリングを採用。
+- **日本仕様デフォルト**: `Calendar`・`DatePicker`・`DateInput`・`TimeInput`（24時間表記）・`NumberInput`・`Meter`・`Progress`・`Slider` で `locale="ja-JP"` をデフォルト設定（props で上書き可能）。
+- **アクセシビリティ＆エージェント対応**: WAI-ARIA 準拠・キーボード操作・RTL 対応・`@ui-sdk/svelte/agent` による操作に対応。
+- **ツリーシェイキング最適化**: `"sideEffects": ["*.css"]` と全 62 コンポーネントのサブパス export を提供。ルート import でもサブパス import でも未使用コンポーネントを完全に除去します。
+- **Lucide アイコン統一**: すべての内蔵アイコンに `@lucide/svelte/icons/*` を採用。
 
-```sh
-# create a new project in the current directory
-npx sv create
+## インストール
 
-# create a new project in my-app
-npx sv create my-app
+```bash
+pnpm add rize-ui cn
 ```
 
-To recreate this project with the same configuration:
+> `svelte` (`^5.0.0`) および `cn` (`^0.5.0`) を peerDependency として必要とします。
 
-```sh
-# recreate this project
-npx sv@1.12.1 create --template library --types ts --add tailwindcss="plugins:none" devtools="plugins:rolldown,vite,vitest" sveltekit-adapter="adapter:static" ai-tools="ide:gemini,claude-code+delivery:plugin+tools:mcp,svelte-code-writer,svelte-core-bestpractices,svelte-file-editor+mcpSetup:remote+agentsMd:yes+optInSkills:svelte-mcp-feedback" --no-install rize-ui
+## セットアップ
+
+### 1. スタイルシートを読み込む
+
+アプリのルート CSS（例: `src/routes/layout.css`）で `rize-ui/styles.css` を読み込みます。
+
+```css
+@import "rize-ui/styles.css";
 ```
 
-## Adding features
+### 2. Toaster をルートレイアウトに配置（通知を使う場合）
 
-Add features to your project with `sv add`:
+```svelte
+<script lang="ts">
+  import { Toaster } from "rize-ui/toast";
 
-```sh
-npx sv add
+  let { children } = $props();
+</script>
+
+{@render children()}
+<Toaster />
 ```
 
-For example, to add Tailwind CSS:
+### 3. コンポーネントを使う
 
-```sh
-npx sv add tailwindcss
+ルートからの一括 import・個別サブパス import のどちらもツリーシェイキングに対応しています。開発サーバーの起動速度を重視する場合はサブパス import を推奨します。
+
+```svelte
+<script lang="ts">
+  // サブパス import（推奨）
+  import { Button } from "rize-ui/button";
+  import { DatePicker } from "rize-ui/date-picker";
+  import { toast } from "rize-ui/toast";
+
+  // ルート import もツリーシェイキング対応
+  // import { Button, DatePicker, toast } from "rize-ui";
+
+  let date = $state<string | null>(null);
+</script>
+
+<DatePicker inputLabel="予約日" showHint bind:value={date} />
+<Button variant="solid" color="primary" onclick={() => toast.success("保存しました")}>
+  保存する
+</Button>
 ```
 
-## Developing
+### ダークモード
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+`<html>` 要素に `.dark` クラスを付与するとダークテーマへ切り替わります。
 
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
+```ts
+document.documentElement.classList.toggle("dark", isDark);
 ```
 
-Everything inside `src/lib` is part of your library, everything inside `src/routes` can be used as a showcase or preview app.
+## コンポーネント一覧
 
-## Building
+| カテゴリ         | コンポーネント                                                                                                                                                                                                                                                        |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Actions**      | `Button`, `SegmentedControl`, `Toggle` / `ToggleGroup`, `Toolbar`                                                                                                                                                                                                     |
+| **Forms**        | `Autocomplete`, `Calendar`, `Checkbox`, `ColorPicker`, `Combobox`, `DateInput`, `DatePicker`, `Field`, `FileInput`, `Input`, `Label`, `Listbox`, `NumberInput`, `OTPInput`, `PasswordInput`, `Radio`, `Rating`, `Select`, `Slider`, `Switch`, `Textarea`, `TimeInput` |
+| **Layout**       | `AspectRatio`, `Card`, `Collapsible`, `Resizable`, `ScrollArea`, `Separator`                                                                                                                                                                                          |
+| **Navigation**   | `Accordion`, `Breadcrumb`, `Carousel`, `Menubar`, `NavigationMenu`, `Pagination`, `Stepper`, `Tabs`                                                                                                                                                                   |
+| **Data Display** | `Avatar`, `Badge`, `Empty`, `Kbd`, `Meter`, `Skeleton`, `Table`, `Timeline`, `Tree`                                                                                                                                                                                   |
+| **Feedback**     | `Alert`, `Progress`, `Spinner`, `Toast` (`Toaster` / `toast`)                                                                                                                                                                                                         |
+| **Overlays**     | `AlertDialog`, `Command`, `Dialog`, `Drawer`, `HoverCard`, `Menu`, `Popover`, `Tooltip`                                                                                                                                                                               |
+| **Utility**      | `Head`, `cn`, `tv` (`rize-ui/utils`)                                                                                                                                                                                                                                  |
 
-To build your library:
+詳細な使い方・インタラクティブなデモ・APCA カラー設計根拠は [Storybook](https://mkx419.github.io/rize-ui/) を参照してください。
 
-```sh
-npm pack
+## 開発コマンド
+
+このプロジェクトは [Vite+](https://viteplus.dev/) (`vp`) を使用しています。
+
+```bash
+vp install            # 依存関係のインストール
+vp run storybook      # Storybook を起動 (http://localhost:6006)
+vp run dev            # ショーケースアプリを起動
+vp check              # フォーマット・Lint・型チェック
+vp run check          # svelte-check 実行
+vp test --run         # ユニット・アクセシビリティ・ツリーシェイキングテスト
+vp run build          # 静的ビルド + svelte-package + publint
+vp run build-storybook # Storybook 静的ビルド (storybook-static/)
 ```
 
-To create a production version of your showcase app:
+## ライセンス
 
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-## Publishing
-
-Go into the `package.json` and give your package the desired name through the `"name"` option. Also consider adding a `"license"` field and point it to a `LICENSE` file which you can create from a template (one popular option is the [MIT license](https://opensource.org/license/mit/)).
-
-To publish your library to [npm](https://www.npmjs.com):
-
-```sh
-npm publish
-```
+[MIT](./LICENSE)

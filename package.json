@@ -1,11 +1,20 @@
 {
   "name": "rize-ui",
-  "version": "0.0.1",
-  "description": "",
+  "version": "0.1.0",
+  "description": "Accessible Svelte 5 & Tailwind CSS v4 UI component library built on @ui-sdk/svelte with APCA-W3 verified OKLCH tokens.",
   "keywords": [
-    "svelte"
+    "accessibility",
+    "apca",
+    "components",
+    "design-system",
+    "oklch",
+    "svelte",
+    "svelte5",
+    "tailwindcss",
+    "ui",
+    "ui-sdk"
   ],
-  "homepage": "https://github.com/mkx419/rize-ui",
+  "homepage": "https://mkx419.github.io/rize-ui/",
   "bugs": {
     "url": "https://github.com/mkx419/rize-ui/issues"
   },
@@ -354,6 +363,9 @@
       "default": "./dist/components/tree/index.js"
     },
     "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "dev": "vp dev",

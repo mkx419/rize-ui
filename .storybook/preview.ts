@@ -1,3 +1,4 @@
+/// <reference types="vite/client" />
 import type { Preview } from "@storybook/svelte-vite";
 
 import "../src/lib/styles.css";
@@ -31,6 +32,21 @@ const preview: Preview = {
   ],
   parameters: {
     layout: "fullscreen",
+    options: {
+      storySort: {
+        order: [
+          "Foundations",
+          ["Introduction", "Color System"],
+          "Actions",
+          "Forms",
+          "Layout",
+          "Navigation",
+          "Data Display",
+          "Feedback",
+          "Overlays",
+        ],
+      },
+    },
   },
 };
 
