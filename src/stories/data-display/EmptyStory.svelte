@@ -1,0 +1,28 @@
+<script lang="ts">
+  import Inbox from "@lucide/svelte/icons/inbox";
+
+  import { Button } from "#lib/components/button/index.ts";
+  import {
+    Empty,
+    EmptyActions,
+    EmptyDescription,
+    EmptyIcon,
+    EmptyTitle,
+  } from "#lib/components/empty/index.ts";
+</script>
+
+<div class="max-w-lg">
+  <Empty>
+    <EmptyIcon>
+      <Inbox aria-hidden="true" class="size-6" />
+    </EmptyIcon>
+    <EmptyTitle>該当する申請データがありません</EmptyTitle>
+    <EmptyDescription>
+      検索条件を変更するか、新しいオンライン申請を作成してください。
+    </EmptyDescription>
+    <EmptyActions>
+      <Button variant="outline">条件をリセット</Button>
+      <Button>新規申請を作成</Button>
+    </EmptyActions>
+  </Empty>
+</div>
