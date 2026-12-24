@@ -16,3 +16,17 @@
 </script>
 
 <UiSliderThumb class={cn(BASE_CLASS, className)} {...rest} />
+
+<style>
+  @layer components {
+    :global([data-slot="slider-thumb"][data-orientation="horizontal"]) {
+      top: 50%;
+      translate: calc(var(--slider-thumb-sign, -1) * 50%) -50%;
+    }
+
+    :global([data-slot="slider-thumb"][data-orientation="vertical"]) {
+      left: 50%;
+      translate: -50% 50%;
+    }
+  }
+</style>

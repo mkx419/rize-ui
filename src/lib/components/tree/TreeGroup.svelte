@@ -16,3 +16,26 @@
 </script>
 
 <UiTreeGroup class={cn(BASE_CLASS, className)} {...rest} />
+
+<style>
+  @layer components {
+    :global([data-slot="tree-group"]) {
+      height: var(--tree-group-height);
+      overflow: hidden;
+      transition:
+        height 180ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 160ms ease;
+    }
+
+    :global([data-slot="tree-group"]:is([data-starting-style], [data-ending-style])) {
+      height: 0;
+      opacity: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      :global([data-slot="tree-group"]) {
+        transition: none;
+      }
+    }
+  }
+</style>

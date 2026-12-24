@@ -58,3 +58,44 @@
     {@render userChildren?.(state)}
   {/snippet}
 </UiTabsList>
+
+<style>
+  @layer components {
+    :global([data-slot="tabs-indicator"][data-variant="pill"]) {
+      top: var(--active-tab-top);
+      left: var(--active-tab-left);
+      width: var(--active-tab-width);
+      height: var(--active-tab-height);
+    }
+
+    :global([data-slot="tabs-indicator"][data-variant="underline"]) {
+      top: calc(var(--active-tab-top) + var(--active-tab-height) - 2px);
+      left: var(--active-tab-left);
+      width: var(--active-tab-width);
+      height: 2px;
+    }
+
+    :global(
+      [data-slot="tabs-indicator"][data-variant="underline"][data-orientation="vertical"]
+    ) {
+      top: var(--active-tab-top);
+      left: calc(var(--active-tab-left) + var(--active-tab-width) - 2px);
+      width: 2px;
+      height: var(--active-tab-height);
+    }
+
+    :global([data-slot="tabs-indicator"]:not([data-visible])) {
+      opacity: 0;
+    }
+
+    :global([data-slot="tabs-indicator"][data-activation-direction="none"]) {
+      transition: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      :global([data-slot="tabs-indicator"]) {
+        transition: none;
+      }
+    }
+  }
+</style>

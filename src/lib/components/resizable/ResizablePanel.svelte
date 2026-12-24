@@ -16,3 +16,11 @@
 </script>
 
 <UiResizablePanel class={cn(BASE_CLASS, className)} {...rest} />
+
+<style>
+  @layer components {
+    :global([data-slot="resizable-panel"]) {
+      flex: 0 0 var(--resizable-panel-size);
+    }
+  }
+</style>

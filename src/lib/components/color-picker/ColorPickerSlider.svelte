@@ -43,3 +43,12 @@
     {/if}
   {/snippet}
 </UiColorPickerSlider>
+
+<style>
+  @layer components {
+    :global([data-slot="color-picker-slider-thumb"]) {
+      position: absolute;
+      left: var(--color-slider-thumb-position, 0%);
+    }
+  }
+</style>

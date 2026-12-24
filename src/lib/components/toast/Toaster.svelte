@@ -77,3 +77,90 @@
     </UiToast>
   {/snippet}
 </UiToastRegion>
+
+<style>
+  @layer components {
+    :global([data-slot="toast-region"]) {
+      width: min(22.5rem, calc(100vw - 2rem));
+      height: var(--toast-front-height);
+    }
+
+    :global([data-slot="toast-region"][data-expanded]) {
+      height: calc(var(--toast-stack-height) + (var(--toast-count) - 1) * 12px);
+    }
+
+    :global([data-slot="toast"]) {
+      --y: calc(var(--toast-index) * -12px);
+      position: absolute;
+      inset-inline: 0;
+      bottom: 0;
+      z-index: calc(100 - var(--toast-index));
+      overflow: hidden;
+      height: var(--toast-height);
+      translate: var(--toast-swipe-x, 0px) calc(var(--y) + var(--toast-swipe-y, 0px));
+      scale: calc(1 - var(--toast-index) * 0.05);
+      transition-property: translate, scale, opacity, height;
+      transition-duration: 300ms;
+      user-select: none;
+    }
+
+    :global([data-slot="toast-region"][data-side="top"] [data-slot="toast"]) {
+      --y: calc(var(--toast-index) * 12px);
+      top: 0;
+      bottom: auto;
+    }
+
+    :global([data-slot="toast"]:not([data-front], [data-expanded])) {
+      height: var(--toast-front-height);
+    }
+
+    :global([data-slot="toast"][data-expanded]) {
+      --y: calc(-1 * (var(--toast-offset) + var(--toast-index) * 12px));
+      scale: 1;
+    }
+
+    :global(
+      [data-slot="toast-region"][data-side="top"] [data-slot="toast"][data-expanded]
+    ) {
+      --y: calc(var(--toast-offset) + var(--toast-index) * 12px);
+    }
+
+    :global([data-slot="toast"][data-starting-style]) {
+      transition: none;
+    }
+
+    :global([data-slot="toast"][data-starting-style][data-front]) {
+      --y: 100%;
+    }
+
+    :global(
+      [data-slot="toast-region"][data-side="top"] [data-slot="toast"][data-starting-style][data-front]
+    ) {
+      --y: -100%;
+    }
+
+    :global(
+      [data-slot="toast"]:is([data-starting-style]:not([data-front]), [data-ending-style])
+    ) {
+      opacity: 0;
+    }
+
+    :global([data-slot="toast"][data-swiping]) {
+      transition: none;
+    }
+
+    :global([data-slot="toast"]:not([data-type="success"]) [data-show="success"]),
+    :global([data-slot="toast"]:not([data-type="info"]) [data-show="info"]),
+    :global([data-slot="toast"]:not([data-type="warning"]) [data-show="warning"]),
+    :global([data-slot="toast"]:not([data-type="error"]) [data-show="error"]),
+    :global([data-slot="toast"]:not([data-type="loading"]) [data-show="loading"]) {
+      display: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      :global([data-slot="toast"]) {
+        transition-property: opacity;
+      }
+    }
+  }
+</style>

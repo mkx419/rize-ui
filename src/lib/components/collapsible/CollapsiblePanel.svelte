@@ -23,3 +23,26 @@
     </div>
   {/snippet}
 </UiCollapsiblePanel>
+
+<style>
+  @layer components {
+    :global([data-slot="collapsible-panel"]) {
+      height: var(--collapsible-panel-height);
+      overflow: hidden;
+      transition:
+        height 200ms cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 180ms ease;
+    }
+
+    :global([data-slot="collapsible-panel"]:is([data-starting-style], [data-ending-style])) {
+      height: 0;
+      opacity: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      :global([data-slot="collapsible-panel"]) {
+        transition: none;
+      }
+    }
+  }
+</style>

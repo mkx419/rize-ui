@@ -32,3 +32,22 @@
     {@render userChildren?.(state)}
   {/snippet}
 </UiSegmentedControl>
+
+<style>
+  @layer components {
+    :global([data-slot="segmented-control-indicator"]) {
+      top: var(--segmented-control-indicator-top);
+      left: var(--segmented-control-indicator-left);
+      width: var(--segmented-control-indicator-width);
+      height: var(--segmented-control-indicator-height);
+    }
+
+    :global([data-slot="segmented-control-indicator"]:not([data-visible])) {
+      opacity: 0;
+    }
+
+    :global([data-slot="segmented-control-indicator"][data-activation-direction="none"]) {
+      transition: none;
+    }
+  }
+</style>

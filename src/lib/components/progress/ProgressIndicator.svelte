@@ -16,3 +16,33 @@
 </script>
 
 <UiProgressIndicator class={cn(BASE_CLASS, className)} {...rest} />
+
+<style>
+  @keyframes -global-rize-indeterminate {
+    0% {
+      translate: -100% 0;
+      width: 40%;
+    }
+    50% {
+      translate: 75% 0;
+      width: 60%;
+    }
+    100% {
+      translate: 260% 0;
+      width: 40%;
+    }
+  }
+
+  @layer components {
+    :global([data-slot="progress-indicator"][data-indeterminate]) {
+      animation: rize-indeterminate 1.4s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      :global([data-slot="progress-indicator"][data-indeterminate]) {
+        animation: none;
+        width: 100%;
+      }
+    }
+  }
+</style>

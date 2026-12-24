@@ -35,3 +35,13 @@
     {/if}
   {/snippet}
 </UiColorPickerArea>
+
+<style>
+  @layer components {
+    :global([data-slot="color-picker-area-thumb"]) {
+      position: absolute;
+      left: calc(var(--area-x, 0) * 100%);
+      bottom: calc(var(--area-y, 0) * 100%);
+    }
+  }
+</style>

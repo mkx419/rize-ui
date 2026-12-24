@@ -162,6 +162,7 @@
   {/if}
 
   <div
+    class="body"
     data-slot="code-block-body"
     data-line-numbers={showLineNumbers ? "" : undefined}
     data-floating-copy={!hasHeader && copyable ? "" : undefined}
@@ -178,3 +179,54 @@
     {copied ? copiedLabel : ""}
   </span>
 </div>
+
+<style>
+  @layer components {
+    .body :global(.shiki) {
+      margin: 0;
+      overflow-x: auto;
+      background-color: transparent !important;
+      padding: 1rem;
+      font-family: var(--font-mono);
+      font-size: var(--text-ui);
+      line-height: 1.65;
+      tab-size: 2;
+    }
+
+    .body[data-floating-copy] :global(.shiki) {
+      padding-inline-end: 6.25rem;
+    }
+
+    .body :global(.shiki),
+    .body :global(.shiki span) {
+      color: var(--shiki-light, var(--neutral-fg));
+    }
+
+    :global(.dark) .body :global(.shiki),
+    :global(.dark) .body :global(.shiki span) {
+      color: var(--shiki-dark, var(--neutral-fg));
+    }
+
+    .body :global(.shiki code) {
+      display: block;
+      min-width: max-content;
+      font-family: inherit;
+    }
+
+    .body[data-line-numbers] :global(.shiki code) {
+      counter-reset: rize-code-line;
+    }
+
+    .body[data-line-numbers] :global(.shiki .line::before) {
+      counter-increment: rize-code-line;
+      content: counter(rize-code-line);
+      display: inline-block;
+      width: 2rem;
+      margin-inline-end: 1rem;
+      text-align: end;
+      color: var(--neutral-fg-disabled);
+      font-variant-numeric: tabular-nums;
+      user-select: none;
+    }
+  }
+</style>

@@ -28,3 +28,12 @@
   class={cn(buttonVariants({ variant, color, size }), className)}
   {...rest}
 />
+
+<style>
+  @layer components {
+    :global([data-slot="button"]:not([data-pending]) [data-show="pending"]),
+    :global([data-slot="button"][data-pending] [data-show="idle"]) {
+      display: none;
+    }
+  }
+</style>
