@@ -9,6 +9,7 @@
     CardHeader,
     CardTitle,
   } from "#lib/components/card/index.ts";
+  import { CodeBlock } from "#lib/components/code-block/index.ts";
   import { Separator } from "#lib/components/separator/index.ts";
   import { toast } from "#lib/components/toast/index.ts";
 
@@ -37,8 +38,9 @@
     },
     {
       name: "Data Display",
-      count: 9,
-      items: "Avatar, Badge, Empty, Kbd, Meter, Skeleton, Table, Timeline, Tree",
+      count: 10,
+      items:
+        "Avatar, Badge, CodeBlock, Empty, Kbd, Meter, Skeleton, Table, Timeline, Tree",
     },
     {
       name: "Feedback",
@@ -85,7 +87,7 @@ ${closeScript}
     <p class="text-body text-neutral-fg-muted">
       <strong>@ui-sdk/svelte</strong> を土台に、<strong>shadcn/ui</strong> と
       <strong>デジタル庁デザインシステム（DADS）</strong>
-      の設計思想を取り入れた汎用 Svelte 5 コンポーネントライブラリです。上部のツールバーからライト／ダークモードを切り替えながら全 61 種の UI コンポーネントとカラーシステムを確認できます。
+      の設計思想を取り入れた汎用 Svelte 5 コンポーネントライブラリです。上部のツールバーからライト／ダークモードを切り替えながら全 62 種の UI コンポーネントとカラーシステムを確認できます。
     </p>
     <div class="flex flex-wrap items-center gap-2 pt-1">
       <Button
@@ -141,7 +143,7 @@ ${closeScript}
         <CardDescription>サブパス export + sideEffects 宣言</CardDescription>
       </CardHeader>
       <CardContent class="text-ui text-neutral-fg-muted">
-        全 62 コンポーネントの個別サブパス（例: <code class="font-mono">@mkx419/rize-ui/button</code>）を提供。ルートからの一括 import でも未使用コンポーネントと不要な依存を確実に除去します。
+        全 63 コンポーネントの個別サブパス（例: <code class="font-mono">@mkx419/rize-ui/button</code>）を提供。ルートからの一括 import でも未使用コンポーネントと不要な依存を確実に除去します。
       </CardContent>
     </Card>
 
@@ -162,23 +164,28 @@ ${closeScript}
 
     <div class="flex flex-col gap-2">
       <h3 class="text-subhead font-bold text-neutral-fg">1. インストール</h3>
-      <pre
-        class="overflow-x-auto rounded-lg border border-neutral-border bg-neutral-bg-subtle p-4 font-mono text-ui text-neutral-fg"
-      ><code>{installSnippet}</code></pre>
+      <CodeBlock code={installSnippet} lang="bash" />
     </div>
 
     <div class="flex flex-col gap-2">
       <h3 class="text-subhead font-bold text-neutral-fg">2. スタイルシートを読み込む</h3>
-      <pre
-        class="overflow-x-auto rounded-lg border border-neutral-border bg-neutral-bg-subtle p-4 font-mono text-ui text-neutral-fg"
-      ><code>{cssSnippet}</code></pre>
+      <CodeBlock
+        title="src/routes/layout.css"
+        code={cssSnippet}
+        lang="css"
+        showLang
+      />
     </div>
 
     <div class="flex flex-col gap-2">
       <h3 class="text-subhead font-bold text-neutral-fg">3. コンポーネントを利用する</h3>
-      <pre
-        class="overflow-x-auto rounded-lg border border-neutral-border bg-neutral-bg-subtle p-4 font-mono text-ui text-neutral-fg"
-      ><code>{usageSnippet}</code></pre>
+      <CodeBlock
+        title="src/routes/+page.svelte"
+        code={usageSnippet}
+        lang="svelte"
+        showLang
+        showLineNumbers
+      />
     </div>
 
     <Alert color="info" variant="subtle">
@@ -191,7 +198,7 @@ ${closeScript}
   </section>
 
   <section class="flex flex-col gap-4">
-    <h2 class="text-heading font-bold text-neutral-fg">コンポーネント一覧（全 61 UI + Head）</h2>
+    <h2 class="text-heading font-bold text-neutral-fg">コンポーネント一覧（全 62 UI + Head）</h2>
     <div class="overflow-hidden rounded-xl border border-neutral-border">
       <table class="w-full border-collapse text-start text-ui">
         <thead class="border-b border-neutral-border bg-neutral-bg-subtle">

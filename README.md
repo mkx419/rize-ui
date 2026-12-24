@@ -6,11 +6,11 @@
 
 ## 主な特徴
 
-- **全 62 コンポーネント**: フォーム・選択・レイアウト・ナビゲーション・データ表示・オーバーレイ・フィードバックまで汎用 UI を網羅。
+- **全 63 コンポーネント**: フォーム・選択・レイアウト・ナビゲーション・データ表示・オーバーレイ・フィードバックまで汎用 UI を網羅。
 - **OKLCH + APCA-W3 検証済みカラーシステム**: 100% sRGB ガモット内でライト／ダーク両対応の知覚コントラストを数値検証。非重複 2 層フォーカスリングを採用。
 - **日本仕様デフォルト**: `Calendar`・`DatePicker`・`DateInput`・`TimeInput`（24時間表記）・`NumberInput`・`Meter`・`Progress`・`Slider` で `locale="ja-JP"` をデフォルト設定（props で上書き可能）。
 - **アクセシビリティ＆エージェント対応**: WAI-ARIA 準拠・キーボード操作・RTL 対応・`@ui-sdk/svelte/agent` による操作に対応。
-- **ツリーシェイキング最適化**: `"sideEffects": ["*.css"]` と全 62 コンポーネントのサブパス export を提供。ルート import でもサブパス import でも未使用コンポーネントを完全に除去します。
+- **ツリーシェイキング最適化**: `"sideEffects": ["*.css"]` と全 63 コンポーネントのサブパス export を提供。ルート import でもサブパス import でも未使用コンポーネントを完全に除去します。
 - **Lucide アイコン統一**: すべての内蔵アイコンに `@lucide/svelte/icons/*` を採用。
 
 ## インストール
@@ -83,7 +83,7 @@ document.documentElement.classList.toggle("dark", isDark);
 | **Forms**        | `Autocomplete`, `Calendar`, `Checkbox`, `ColorPicker`, `Combobox`, `DateInput`, `DatePicker`, `Field`, `FileInput`, `Input`, `Label`, `Listbox`, `NumberInput`, `OTPInput`, `PasswordInput`, `Radio`, `Rating`, `Select`, `Slider`, `Switch`, `Textarea`, `TimeInput` |
 | **Layout**       | `AspectRatio`, `Card`, `Collapsible`, `Resizable`, `ScrollArea`, `Separator`                                                                                                                                                                                          |
 | **Navigation**   | `Accordion`, `Breadcrumb`, `Carousel`, `Menubar`, `NavigationMenu`, `Pagination`, `Stepper`, `Tabs`                                                                                                                                                                   |
-| **Data Display** | `Avatar`, `Badge`, `Empty`, `Kbd`, `Meter`, `Skeleton`, `Table`, `Timeline`, `Tree`                                                                                                                                                                                   |
+| **Data Display** | `Avatar`, `Badge`, `CodeBlock`, `Empty`, `Kbd`, `Meter`, `Skeleton`, `Table`, `Timeline`, `Tree`                                                                                                                                                                      |
 | **Feedback**     | `Alert`, `Progress`, `Spinner`, `Toast` (`Toaster` / `toast`)                                                                                                                                                                                                         |
 | **Overlays**     | `AlertDialog`, `Command`, `Dialog`, `Drawer`, `HoverCard`, `Menu`, `Popover`, `Tooltip`                                                                                                                                                                               |
 | **Utility**      | `Head`, `cn`, `tv` (`@mkx419/rize-ui/utils`)                                                                                                                                                                                                                          |

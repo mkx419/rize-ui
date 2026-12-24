@@ -495,6 +495,54 @@
     animation: var(--animate-indeterminate);
   }
 
+  /* CodeBlock (Shiki dual-theme light/dark & optional line numbers) */
+  [data-slot="code-block-body"] .shiki {
+    margin: 0;
+    overflow-x: auto;
+    background-color: transparent !important;
+    padding: 1rem;
+    font-family: var(--font-mono);
+    font-size: var(--text-ui);
+    line-height: 1.65;
+    tab-size: 2;
+  }
+
+  [data-slot="code-block-body"][data-floating-copy] .shiki {
+    padding-inline-end: 6.25rem;
+  }
+
+  [data-slot="code-block-body"] .shiki,
+  [data-slot="code-block-body"] .shiki span {
+    color: var(--shiki-light, var(--neutral-fg));
+  }
+
+  :is(.dark, .dark *) [data-slot="code-block-body"] .shiki,
+  :is(.dark, .dark *) [data-slot="code-block-body"] .shiki span {
+    color: var(--shiki-dark, var(--neutral-fg));
+  }
+
+  [data-slot="code-block-body"] .shiki code {
+    display: block;
+    min-width: max-content;
+    font-family: inherit;
+  }
+
+  [data-slot="code-block-body"][data-line-numbers] .shiki code {
+    counter-reset: rize-code-line;
+  }
+
+  [data-slot="code-block-body"][data-line-numbers] .shiki .line::before {
+    counter-increment: rize-code-line;
+    content: counter(rize-code-line);
+    display: inline-block;
+    width: 2rem;
+    margin-inline-end: 1rem;
+    text-align: end;
+    color: var(--neutral-fg-disabled);
+    font-variant-numeric: tabular-nums;
+    user-select: none;
+  }
+
   @media (prefers-reduced-motion: reduce) {
     [data-slot="accordion-panel"],
     [data-slot="collapsible-panel"],

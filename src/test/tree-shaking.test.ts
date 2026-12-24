@@ -43,6 +43,7 @@ async function bundleEntry(name: string, code: string) {
           id.startsWith("svelte") ||
           id.startsWith("@ui-sdk/") ||
           id.startsWith("@lucide/") ||
+          id.startsWith("shiki") ||
           id.startsWith("tailwind-variants"),
       },
     },
@@ -88,6 +89,7 @@ describe("rize-ui tree-shaking", () => {
     expect(barrel.modules.some((m) => m.includes("toast"))).toBe(false);
     expect(barrel.imports).toContain("@ui-sdk/svelte/button");
     expect(barrel.imports.some((i) => i.startsWith("@lucide/"))).toBe(false);
+    expect(barrel.imports.some((i) => i.startsWith("shiki"))).toBe(false);
   });
 
   it("excludes tailwind-variants and @ui-sdk from variantless pure components like Kbd", async () => {
@@ -104,6 +106,7 @@ describe("rize-ui tree-shaking", () => {
     expect(barrel.imports).toEqual(subpath.imports);
     expect(barrel.imports.some((i) => i.startsWith("tailwind-variants"))).toBe(false);
     expect(barrel.imports.some((i) => i.startsWith("@ui-sdk/"))).toBe(false);
+    expect(barrel.imports.some((i) => i.startsWith("shiki"))).toBe(false);
     expect(barrel.imports).toContain("cn");
   });
 

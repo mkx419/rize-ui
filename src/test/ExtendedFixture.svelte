@@ -2,6 +2,7 @@
   import {
     AspectRatio,
     Calendar,
+    CodeBlock,
     Collapsible,
     CollapsiblePanel,
     CollapsibleTrigger,
@@ -230,6 +231,7 @@
     <EmptyDescription>条件に一致する結果はありません。</EmptyDescription>
   </Empty>
   <Kbd>Ctrl</Kbd>
+  <CodeBlock title="demo.ts" lang="ts" code="const x = 1;" />
   <Skeleton class="h-4 w-24" />
   <Spinner />
 </main>

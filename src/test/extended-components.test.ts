@@ -33,6 +33,8 @@ describe("extended rize-ui components", () => {
     expect(root.querySelector("[data-slot='meter']")).toBeTruthy();
     expect(root.querySelector("[role='meter'][aria-valuenow='72']")).toBeTruthy();
     expect(root.querySelector("[data-slot='aspect-ratio']")).toBeTruthy();
+    expect(root.querySelector("[data-slot='code-block']")).toBeTruthy();
+    expect(root.querySelector("[data-slot='code-block-copy']")).toBeTruthy();
     expect(root.querySelector("[data-slot='empty']")).toBeTruthy();
     expect(root.querySelector("[data-slot='kbd']")).toBeTruthy();
     expect(root.querySelector("[data-slot='skeleton']")).toBeTruthy();
