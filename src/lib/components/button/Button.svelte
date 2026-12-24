@@ -38,7 +38,7 @@
 />
 
 <style>
-  @layer components {
+  @layer utilities {
     :global([data-slot="button"]:not([data-pending]) [data-show="pending"]),
     :global([data-slot="button"][data-pending] [data-show="idle"]) {
       display: none;

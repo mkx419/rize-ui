@@ -37,7 +37,7 @@
 >
   {#snippet children(state)}
     <UiSegmentedControlIndicator
-      class="pointer-events-none absolute -z-1 rounded-xs border border-neutral-border bg-neutral-bg-elevated transition-[top,left,width,height] duration-200 motion-reduce:transition-none"
+      class="pointer-events-none absolute -z-1 rounded-xs border border-neutral-border bg-neutral-bg-elevated transition-[top,left,width,height] duration-200 data-[activation-direction=none]:transition-none motion-reduce:transition-none"
     />
     {@render userChildren?.(state)}
   {/snippet}
@@ -54,10 +54,6 @@
 
     :global([data-slot="segmented-control-indicator"]:not([data-visible])) {
       opacity: 0;
-    }
-
-    :global([data-slot="segmented-control-indicator"][data-activation-direction="none"]) {
-      transition: none;
     }
   }
 </style>
