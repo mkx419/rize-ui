@@ -1,3 +1,10 @@
+<!--
+@component
+`AlertDescription` — 状態通知用のアラートコンポーネント。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-alert--playground
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "text-ui text-neutral-fg";
 </script>

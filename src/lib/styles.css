@@ -37,6 +37,18 @@
   --overlay-backdrop: color-mix(in oklab, oklch(0.15 0.01 260) 45%, transparent);
   --focus-ring: oklch(0.5 0.2 260);
 
+  /* ultra-fine -45deg hatch patterns (inactive, unfilled, disabled) */
+  --pattern-hatch: repeating-linear-gradient(
+    -45deg,
+    color-mix(in oklab, var(--neutral-fg) 14%, transparent) 0 1px,
+    transparent 1px 6px
+  );
+  --pattern-hatch-soft: repeating-linear-gradient(
+    -45deg,
+    color-mix(in oklab, var(--neutral-fg) 7%, transparent) 0 1px,
+    transparent 1px 6px
+  );
+
   /* primary (white on solid: Lc -79.4, fg on bg: Lc +87.6, fg on subtle: Lc +77.8) */
   --primary-solid: oklch(0.55 0.2 260);
   --primary-solid-hover: color-mix(in oklab, var(--primary-solid) 90%, var(--neutral-fg));
@@ -107,6 +119,18 @@
   /* overlay & high-contrast focus ring (vs bg: Lc -74.4, vs elevated: Lc -73.4) */
   --overlay-backdrop: color-mix(in oklab, oklch(0.08 0.01 260) 68%, transparent);
   --focus-ring: oklch(0.84 0.082 250);
+
+  /* ultra-fine -45deg hatch patterns (inactive, unfilled, disabled) */
+  --pattern-hatch: repeating-linear-gradient(
+    -45deg,
+    color-mix(in oklab, var(--neutral-fg) 18%, transparent) 0 1px,
+    transparent 1px 6px
+  );
+  --pattern-hatch-soft: repeating-linear-gradient(
+    -45deg,
+    color-mix(in oklab, var(--neutral-fg) 9%, transparent) 0 1px,
+    transparent 1px 6px
+  );
 
   /* primary (white on solid: Lc -76.8, fg on bg: Lc -75.9) */
   --primary-solid: oklch(0.57 0.2 260);

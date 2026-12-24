@@ -1,5 +1,13 @@
+<!--
+@component
+`ColorPicker` — スペクトル領域・スライダー・テキスト入力を備えたカラーピッカー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/color-picker
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-colorpicker--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "flex w-64 flex-col gap-3 rounded-xl border border-neutral-border bg-neutral-bg-elevated p-3 text-neutral-fg data-disabled:opacity-60";
+  const BASE_CLASS = "flex w-64 flex-col gap-3 rounded-sm border border-neutral-border bg-neutral-bg-elevated p-3 text-neutral-fg data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)]";
 </script>
 
 <script lang="ts">

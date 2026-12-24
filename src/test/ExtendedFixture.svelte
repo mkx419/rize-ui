@@ -1,6 +1,8 @@
 <script lang="ts">
   import {
     AspectRatio,
+    Button,
+    ButtonGroup,
     Calendar,
     CodeBlock,
     Collapsible,
@@ -222,6 +224,12 @@
     <ToolbarButton>太字</ToolbarButton>
     <ToolbarButton>斜体</ToolbarButton>
   </Toolbar>
+
+  <ButtonGroup aria-label="表示期間">
+    <Button variant="outline">日</Button>
+    <Button variant="outline">週</Button>
+    <Button variant="outline">月</Button>
+  </ButtonGroup>
 
   <AspectRatio ratio={16 / 9}>
     <span>プレビュー</span>

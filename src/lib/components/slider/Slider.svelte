@@ -1,5 +1,13 @@
+<!--
+@component
+`Slider` — 単一値・範囲選択・キーボード操作に対応するスライダー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/slider
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-slider--single
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "flex w-full flex-col gap-2 select-none data-[orientation=vertical]:h-40 data-[orientation=vertical]:w-auto data-[orientation=vertical]:items-center data-disabled:opacity-50";
+  const BASE_CLASS = "flex w-full flex-col gap-2 select-none data-[orientation=vertical]:h-40 data-[orientation=vertical]:w-auto data-[orientation=vertical]:items-center";
 </script>
 
 <script lang="ts">

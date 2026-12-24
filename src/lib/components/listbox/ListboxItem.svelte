@@ -1,5 +1,13 @@
+<!--
+@component
+`ListboxItem` — インライン表示のままキーボードで単一・複数選択できるリストボックス。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/listbox
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-listbox--single
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "flex min-h-9 cursor-pointer select-none items-center justify-between gap-2 rounded-md px-2.5 py-1.5 text-ui text-neutral-fg outline-none transition-colors data-highlighted:bg-neutral-bg-subtle data-selected:bg-primary-bg data-selected:font-bold data-selected:text-primary-fg data-disabled:pointer-events-none data-disabled:text-neutral-fg-disabled data-disabled:opacity-60";
+  const BASE_CLASS = "flex min-h-9 cursor-pointer select-none items-center justify-between gap-2 rounded-xs border border-transparent px-2.5 py-1.5 text-ui text-neutral-fg outline-none transition-colors data-highlighted:bg-neutral-bg-subtle data-selected:bg-primary-bg data-selected:font-bold data-selected:text-primary-fg data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled";
 </script>
 
 <script lang="ts">

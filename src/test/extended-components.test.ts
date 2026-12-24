@@ -41,6 +41,9 @@ describe("extended rize-ui components", () => {
     expect(root.querySelector("[data-slot='spinner'][role='status']")).toBeTruthy();
     expect(root.querySelector("[data-slot='timeline']")).toBeTruthy();
     expect(root.querySelector("[role='toolbar'][aria-label='書式ツールバー']")).toBeTruthy();
+    expect(
+      root.querySelector("[data-slot='button-group'][role='group'][aria-label='表示期間']"),
+    ).toBeTruthy();
     expect(root.querySelector("[role='tree'][aria-label='ファイル一覧']")).toBeTruthy();
 
     const snapshot = agent.snapshot();

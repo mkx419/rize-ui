@@ -1,3 +1,11 @@
+<!--
+@component
+`SelectLabel` — ポップアップリストから値を選ぶアクセシブルなセレクト。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/select
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-select--basic
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "mb-1.5 block text-ui font-bold text-neutral-fg";
 </script>

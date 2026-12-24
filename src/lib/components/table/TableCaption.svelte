@@ -1,3 +1,10 @@
+<!--
+@component
+`TableCaption` — 横スクロールラッパーと明確な罫線を備えたデータテーブル。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-table--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "p-3 text-caption text-neutral-fg-muted";
 </script>

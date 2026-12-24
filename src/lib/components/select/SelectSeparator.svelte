@@ -1,3 +1,11 @@
+<!--
+@component
+`SelectSeparator` — ポップアップリストから値を選ぶアクセシブルなセレクト。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/select
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-select--basic
+-->
+
 <script lang="ts">
   import { SelectSeparator as UiSelectSeparator } from "@ui-sdk/svelte/select";
 

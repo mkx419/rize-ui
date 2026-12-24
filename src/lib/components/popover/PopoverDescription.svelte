@@ -1,3 +1,11 @@
+<!--
+@component
+`PopoverDescription` — トリガー付近に補足 UI やフォームを重ねるポップオーバー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/popover
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-popover--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "mt-1 text-caption text-neutral-fg-muted";
 </script>

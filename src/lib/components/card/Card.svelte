@@ -1,13 +1,20 @@
+<!--
+@component
+`Card` — ヘッダー・本文・フッターを構造化するフラットカード。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-card--flat
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 
   const card = /* @__PURE__ */ tv({
-    base: "flex flex-col rounded-xl border border-neutral-border bg-neutral-bg-elevated text-neutral-fg",
+    base: "flex flex-col rounded-sm border border-neutral-border bg-neutral-bg-elevated text-neutral-fg",
     variants: {
       elevation: {
         flat: "shadow-none",
-        sm: "shadow-xs",
-        md: "shadow-sm",
+        sm: "shadow-none",
+        md: "shadow-none border-neutral-border-strong",
       },
     },
     defaultVariants: {

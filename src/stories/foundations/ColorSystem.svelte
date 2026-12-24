@@ -108,11 +108,6 @@
 
 <div class="mx-auto flex max-w-5xl flex-col gap-6">
   <div class="flex flex-col gap-2">
-    <div class="flex flex-wrap gap-2">
-      <Badge color="primary">OKLCH</Badge>
-      <Badge color="success">APCA-W3 検証済</Badge>
-      <Badge color="info">100% sRGB</Badge>
-    </div>
     <h1 class="text-heading font-bold">カラーシステム &amp; APCA-W3 設計根拠</h1>
     <p class="text-ui text-neutral-fg-muted">
       ツールバーの「Theme」からライト / ダークモードを切り替えて確認できます。すべてのトークンは
@@ -128,7 +123,7 @@
             <span class="text-ui font-bold">{item.name}</span>
             <Badge color="neutral" size="sm">{item.target}</Badge>
           </div>
-          <div class="rounded-lg border px-4 py-3 text-ui font-bold {item.boxClass}">
+          <div class="rounded-xs border px-4 py-3 text-ui font-bold {item.boxClass}">
             {item.sample}
           </div>
           <div class="flex flex-wrap items-center gap-2 font-mono text-caption text-neutral-fg-muted">
@@ -153,10 +148,10 @@
     </CardHeader>
     <CardContent class="flex flex-col gap-4">
       <div class="flex flex-wrap items-center gap-4">
-        <div class="rounded-md border-2 border-neutral-border-strong px-4 py-2 text-ui">
+        <div class="rounded-xs border-2 border-neutral-border-strong px-4 py-2 text-ui">
           Control Border (border-strong)
         </div>
-        <div class="rounded-md bg-primary-solid px-4 py-2 text-ui font-bold text-primary-on-solid outline-[2.5px] outline-offset-2 outline-focus-ring ring-2 ring-neutral-bg">
+        <div class="rounded-xs bg-primary-solid px-4 py-2 text-ui font-bold text-primary-on-solid outline-[2.5px] outline-offset-2 outline-focus-ring ring-2 ring-neutral-bg">
           Focus Ring プレビュー
         </div>
       </div>
@@ -164,7 +159,7 @@
       <div class="grid grid-cols-4 gap-2 sm:grid-cols-8">
         {#each charts as c (c.label)}
           <div class="flex flex-col items-center gap-1.5">
-            <div class="h-10 w-full rounded-md {c.cls}"></div>
+            <div class="h-10 w-full rounded-xs {c.cls}"></div>
             <span class="font-mono text-caption text-neutral-fg-muted">{c.label}</span>
           </div>
         {/each}

@@ -1,14 +1,22 @@
+<!--
+@component
+`Checkbox` — 単体・グループ選択と不確定状態に対応するチェックボックス。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/checkbox
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-checkbox--single
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 
   const checkbox = /* @__PURE__ */ tv({
     base: [
-      "inline-flex shrink-0 cursor-pointer items-center justify-center rounded-sm border-2 border-neutral-border-strong bg-neutral-bg text-primary-on-solid transition-colors",
+      "inline-flex shrink-0 cursor-pointer items-center justify-center rounded-xs border-2 border-neutral-border-strong bg-neutral-bg text-primary-on-solid transition-colors",
       "hover:border-neutral-fg",
       "data-checked:border-primary-solid data-checked:bg-primary-solid",
       "data-indeterminate:border-primary-solid data-indeterminate:bg-primary-solid",
       "data-invalid:border-danger-border",
-      "data-disabled:cursor-not-allowed data-disabled:opacity-50",
+      "data-disabled:cursor-not-allowed data-disabled:border data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:text-neutral-fg-disabled data-disabled:hover:border-neutral-fg-disabled",
     ],
     variants: {
       size: {

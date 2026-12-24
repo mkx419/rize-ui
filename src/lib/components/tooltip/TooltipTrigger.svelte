@@ -1,3 +1,11 @@
+<!--
+@component
+`TooltipTrigger` — ホバーとキーボードフォーカスで短いヒントを表示するツールチップ。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/tooltip
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-tooltip--default
+-->
+
 <script lang="ts">
   import { TooltipTrigger as UiTooltipTrigger } from "@ui-sdk/svelte/tooltip";
 

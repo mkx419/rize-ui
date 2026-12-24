@@ -1,15 +1,23 @@
+<!--
+@component
+`Textarea` — autoResize やバリデーション状態に対応する複数行テキスト入力。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/textarea
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-textarea--playground
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 
   const textarea = /* @__PURE__ */ tv({
     base: [
-      "w-full min-h-24 rounded-md border border-neutral-border-strong bg-neutral-bg text-neutral-fg transition-colors",
+      "w-full min-h-24 rounded-xs border border-neutral-border-strong bg-neutral-bg text-neutral-fg transition-colors",
       "placeholder:text-neutral-fg-muted",
       "hover:border-neutral-fg",
       "focus-visible:border-primary-border",
       "data-invalid:border-danger-border data-invalid:focus-visible:outline-danger-border",
       "data-readonly:bg-neutral-bg-subtle",
-      "data-disabled:cursor-not-allowed data-disabled:bg-neutral-bg-subtle data-disabled:text-neutral-fg-disabled data-disabled:opacity-60",
+      "data-disabled:cursor-not-allowed data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled data-disabled:placeholder:text-neutral-fg-disabled data-disabled:hover:border-neutral-fg-disabled",
     ],
     variants: {
       size: {

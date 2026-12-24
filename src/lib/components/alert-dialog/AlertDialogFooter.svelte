@@ -1,3 +1,11 @@
+<!--
+@component
+`AlertDialogFooter` — 破壊的操作などの確認に特化したモーダルダイアログ。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/alert-dialog
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-alertdialog--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "flex flex-wrap items-center justify-end gap-2 pt-1";
 </script>

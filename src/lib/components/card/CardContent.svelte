@@ -1,3 +1,10 @@
+<!--
+@component
+`CardContent` — ヘッダー・本文・フッターを構造化するフラットカード。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-card--flat
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "p-5";
 </script>

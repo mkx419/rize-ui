@@ -1,3 +1,11 @@
+<!--
+@component
+`ScrollArea` — カスタムスクロールバーを備えたスクロール領域。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/scroll-area
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-scrollarea--vertical
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "relative overflow-hidden";
 </script>

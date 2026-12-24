@@ -1,3 +1,11 @@
+<!--
+@component
+`RadioGroup` — 矢印キー移動とフォーム送信に対応するラジオボタン＆グループ。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/radio
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-radio--vertical
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 

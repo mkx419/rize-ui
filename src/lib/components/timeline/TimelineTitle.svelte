@@ -1,3 +1,11 @@
+<!--
+@component
+`TimelineTitle` — 進捗履歴やイベントを時系列に表示するタイムライン。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/timeline
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-timeline--application-history
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "col-start-2 text-ui font-bold text-neutral-fg";
 </script>

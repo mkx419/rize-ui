@@ -1,3 +1,10 @@
+<!--
+@component
+`EmptyIcon` — データ未登録・検索結果 0 件を示すエンプティステート。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-empty--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "inline-flex size-12 items-center justify-center rounded-full border border-neutral-border bg-neutral-bg-elevated text-neutral-fg-muted";
 </script>

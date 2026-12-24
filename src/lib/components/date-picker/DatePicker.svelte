@@ -1,3 +1,11 @@
+<!--
+@component
+`DatePicker` — 入力フィールドとカレンダーポップオーバーを組み合わせた日付ピッカー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/date-picker
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-datepicker--default
+-->
+
 <script module lang="ts">
   import {
     COMPOSITE_INPUT_BOX,
@@ -6,7 +14,7 @@
 
   const BASE_CLASS = "inline-flex flex-col gap-1.5";
   const INPUT_WRAPPER_CLASS = `${COMPOSITE_INPUT_BOX} gap-1`;
-  const CONTENT_CLASS = `${POPUP_CARD_CONTENT} flex flex-col gap-3 rounded-xl p-4`;
+  const CONTENT_CLASS = `${POPUP_CARD_CONTENT} flex flex-col gap-3 rounded-sm p-4`;
 </script>
 
 <script lang="ts">
@@ -58,7 +66,7 @@
         />
         <UiDatePickerTrigger
           aria-label="カレンダーを開く"
-          class="inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-sm text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg"
+          class="inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-xs text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg"
         >
           <CalendarIcon aria-hidden="true" class="size-4" />
         </UiDatePickerTrigger>

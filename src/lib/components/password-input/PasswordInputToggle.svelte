@@ -1,5 +1,13 @@
+<!--
+@component
+`PasswordInputToggle` — 表示／非表示トグルを内蔵したパスワード入力。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/password-input
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-passwordinput--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-sm text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg data-disabled:pointer-events-none data-disabled:opacity-50";
+  const BASE_CLASS = "inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-xs text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg data-disabled:pointer-events-none data-disabled:text-neutral-fg-disabled";
 </script>
 
 <script lang="ts">

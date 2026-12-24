@@ -1,3 +1,11 @@
+<!--
+@component
+`StepperPrevious` — 複数ステップの進行・完了状態とパネル切替を管理するステッパー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/stepper
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-stepper--horizontal
+-->
+
 <script lang="ts">
   import { StepperPrevious as UiStepperPrevious } from "@ui-sdk/svelte/stepper";
 

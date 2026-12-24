@@ -64,7 +64,7 @@
     {#each steps as step (step.value)}
       <StepperPanel
         value={step.value}
-        class="rounded-xl border border-neutral-border bg-neutral-bg-elevated p-5 text-ui text-neutral-fg"
+        class="rounded-sm border border-neutral-border bg-neutral-bg-elevated p-5 text-ui text-neutral-fg"
       >
         <p class="font-bold">{step.title}</p>
         <p class="mt-1 text-neutral-fg-muted">{step.content}</p>

@@ -1,3 +1,11 @@
+<!--
+@component
+`TabsPanel` — 関連パネルを切り替えるタブコンポーネント。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/tabs
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-tabs--underline
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "min-w-0 flex-1 text-body text-neutral-fg";
 </script>

@@ -1,3 +1,10 @@
+<!--
+@component
+`BreadcrumbItem` — 現在位置の階層を示すパンくずリスト。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-breadcrumb--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "inline-flex items-center gap-1.5";
 </script>

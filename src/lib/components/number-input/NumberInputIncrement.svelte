@@ -1,5 +1,13 @@
+<!--
+@component
+`NumberInputIncrement` — locale="ja-JP" と増減ステッパーを備えた数値入力。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/number-input
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-numberinput--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "inline-flex w-9 shrink-0 cursor-pointer items-center justify-center border-s border-neutral-border text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-disabled:pointer-events-none data-disabled:text-neutral-fg-disabled data-disabled:opacity-50";
+  const BASE_CLASS = "inline-flex w-9 shrink-0 cursor-pointer items-center justify-center border-s border-neutral-border text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled";
 </script>
 
 <script lang="ts">

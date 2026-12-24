@@ -1,3 +1,11 @@
+<!--
+@component
+`Label` — コントロールと関連付けるインラインラベル。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/label
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-label--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "inline-flex cursor-pointer items-center gap-2 text-ui font-bold text-neutral-fg";
 </script>

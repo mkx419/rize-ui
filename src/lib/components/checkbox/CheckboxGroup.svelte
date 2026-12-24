@@ -1,3 +1,11 @@
+<!--
+@component
+`CheckboxGroup` — 単体・グループ選択と不確定状態に対応するチェックボックス。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/checkbox
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-checkbox--single
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 

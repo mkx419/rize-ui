@@ -1,3 +1,11 @@
+<!--
+@component
+`OTPInputSeparator` — 1 桁ずつフォーカス移動・ペースト分割に対応するワンタイムコード入力。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/otp-input
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-otpinput--six-digits
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "inline-flex items-center justify-center text-neutral-fg-muted";
 </script>

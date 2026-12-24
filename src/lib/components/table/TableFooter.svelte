@@ -1,3 +1,10 @@
+<!--
+@component
+`TableFooter` — 横スクロールラッパーと明確な罫線を備えたデータテーブル。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-table--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "border-t border-neutral-border-strong bg-neutral-bg-subtle font-bold";
 </script>

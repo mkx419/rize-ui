@@ -1,3 +1,10 @@
+<!--
+@component
+`Breadcrumb` — 現在位置の階層を示すパンくずリスト。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-breadcrumb--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "block";
 </script>

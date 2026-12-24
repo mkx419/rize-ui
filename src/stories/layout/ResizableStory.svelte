@@ -14,7 +14,7 @@
 </script>
 
 <div
-  class="h-64 max-w-xl overflow-hidden rounded-xl border border-neutral-border bg-neutral-bg-elevated"
+  class="h-64 max-w-xl overflow-hidden rounded-sm border border-neutral-border bg-neutral-bg-elevated"
 >
   <Resizable {orientation}>
     <ResizablePanel defaultSize={40} minSize={20}>

@@ -1,3 +1,11 @@
+<!--
+@component
+`Carousel` — スワイプ・ボタン・インジケータに対応するカルーセル。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/carousel
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-carousel--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "relative flex flex-col gap-3";
 </script>

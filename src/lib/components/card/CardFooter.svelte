@@ -1,3 +1,10 @@
+<!--
+@component
+`CardFooter` — ヘッダー・本文・フッターを構造化するフラットカード。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-card--flat
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "flex items-center justify-end gap-2 border-t border-neutral-border px-5 py-3.5";
 </script>

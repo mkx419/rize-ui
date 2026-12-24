@@ -6,7 +6,7 @@ const meta = {
   title: "Data Display/Badge",
   component: BadgeStory,
   argTypes: {
-    variant: { control: "select", options: ["subtle", "solid", "outline"] },
+    variant: { control: "select", options: ["subtle", "solid", "outline", "dot"] },
     color: {
       control: "select",
       options: ["neutral", "primary", "info", "success", "warning", "danger"],
@@ -23,10 +23,10 @@ type Story = StoryObj<typeof meta>;
 export const Playground: Story = {
   args: {
     mode: "playground",
-    variant: "outline",
+    variant: "dot",
     color: "primary",
     size: "md",
-    dot: true,
+    dot: false,
     label: "公開中",
   },
 };

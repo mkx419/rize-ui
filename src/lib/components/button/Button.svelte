@@ -1,3 +1,11 @@
+<!--
+@component
+`Button` — アクション実行用のボタンコンポーネント。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/button
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-button--playground
+-->
+
 <script lang="ts">
   import { Button as UiButton } from "@ui-sdk/svelte/button";
   import { onMount } from "svelte";

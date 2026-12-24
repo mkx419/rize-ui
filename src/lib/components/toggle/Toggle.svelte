@@ -1,12 +1,20 @@
+<!--
+@component
+`Toggle` — 押下状態を保持するトグルボタンおよびトグルグループ。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/toggle
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-toggle--single
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 
   const toggle = /* @__PURE__ */ tv({
     base: [
-      "inline-flex shrink-0 cursor-pointer select-none items-center justify-center gap-1.5 rounded-md border border-transparent font-bold transition-colors",
+      "inline-flex shrink-0 cursor-pointer select-none items-center justify-center gap-1.5 rounded-xs border border-transparent font-bold transition-colors",
       "hover:bg-neutral-bg-subtle",
       "data-pressed:bg-primary-bg data-pressed:text-primary-fg",
-      "data-disabled:pointer-events-none data-disabled:opacity-50",
+      "data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled",
     ],
     variants: {
       variant: {

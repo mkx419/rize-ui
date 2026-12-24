@@ -1,3 +1,10 @@
+<!--
+@component
+`TableHead` — 横スクロールラッパーと明確な罫線を備えたデータテーブル。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-table--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "px-4 py-3 text-start font-bold text-neutral-fg whitespace-nowrap";
 </script>

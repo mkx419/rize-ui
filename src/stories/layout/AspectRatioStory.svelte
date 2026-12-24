@@ -13,7 +13,7 @@
 <div class="max-w-md">
   <AspectRatio
     {ratio}
-    class="rounded-xl border border-neutral-border bg-neutral-bg-subtle"
+    class="rounded-sm border border-neutral-border bg-neutral-bg-subtle"
   >
     <div
       class="flex size-full flex-col items-center justify-center gap-2 text-neutral-fg-muted"

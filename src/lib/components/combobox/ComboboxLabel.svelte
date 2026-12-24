@@ -1,3 +1,11 @@
+<!--
+@component
+`ComboboxLabel` — 検索フィルタ付きで単一・複数選択を行えるコンボボックス。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/combobox
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-combobox--single
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "mb-1.5 block text-ui font-bold text-neutral-fg";
 </script>

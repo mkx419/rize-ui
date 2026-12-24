@@ -17,7 +17,7 @@
   <Collapsible
     {defaultOpen}
     {disabled}
-    class="rounded-xl border border-neutral-border bg-neutral-bg-elevated p-4"
+    class="rounded-sm border border-neutral-border bg-neutral-bg-elevated p-4"
   >
     <CollapsibleTrigger>申請に必要な添付書類を表示</CollapsibleTrigger>
     <CollapsiblePanel>

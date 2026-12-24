@@ -1,3 +1,11 @@
+<!--
+@component
+`TreeGroup` — 階層構造をキーボード操作で展開・選択できるツリービュー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/tree
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-tree--file-explorer
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "ms-4 flex flex-col gap-1 border-s border-neutral-border ps-2";
 </script>

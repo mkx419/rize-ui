@@ -1,3 +1,11 @@
+<!--
+@component
+`Switch` — 設定のオン／オフを切り替えるスイッチ。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/switch
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-switch--playground
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 
@@ -7,7 +15,7 @@
       "hover:border-neutral-fg",
       "data-checked:border-primary-solid data-checked:bg-primary-solid",
       "data-invalid:border-danger-border",
-      "data-disabled:cursor-not-allowed data-disabled:opacity-50",
+      "data-disabled:cursor-not-allowed data-disabled:border data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:hover:border-neutral-fg-disabled",
     ],
     variants: {
       size: {
@@ -23,8 +31,9 @@
 
   const switchThumb = /* @__PURE__ */ tv({
     base: [
-      "block rounded-full bg-neutral-fg shadow-xs transition-[translate,background-color] duration-150 motion-reduce:transition-none",
+      "block rounded-full bg-neutral-fg transition-[translate,background-color] duration-150 motion-reduce:transition-none",
       "data-checked:bg-primary-on-solid",
+      "in-data-disabled:bg-neutral-fg-disabled",
     ],
     variants: {
       size: {

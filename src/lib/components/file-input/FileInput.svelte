@@ -1,5 +1,13 @@
+<!--
+@component
+`FileInput` — ドラッグ＆ドロップ対応のドロップゾーンとファイル一覧を備えたファイル入力。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/file-input
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-fileinput--dropzone
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "flex w-full flex-col gap-3 data-disabled:opacity-60";
+  const BASE_CLASS = "flex w-full flex-col gap-3";
 </script>
 
 <script lang="ts">

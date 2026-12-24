@@ -1,3 +1,11 @@
+<!--
+@component
+`CommandShortcut` — キーボード主導で検索・アクション実行を行うコマンドパレット。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/command
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-command--palette
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "ms-auto font-mono text-caption text-neutral-fg-muted";
 </script>

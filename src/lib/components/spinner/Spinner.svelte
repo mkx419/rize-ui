@@ -1,3 +1,10 @@
+<!--
+@component
+`Spinner` — 処理中を示すアクセシブルなローディングスピナー。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-spinner--sizes
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 

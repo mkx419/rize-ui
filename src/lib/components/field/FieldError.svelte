@@ -1,3 +1,11 @@
+<!--
+@component
+`FieldError` — ラベル・補足文・エラー表示をフォーム入力へ関連付けるフィールド。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/field
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-field--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "flex items-start gap-1.5 text-caption font-bold text-danger-fg";
 </script>

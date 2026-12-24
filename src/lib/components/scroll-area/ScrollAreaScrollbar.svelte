@@ -1,3 +1,11 @@
+<!--
+@component
+`ScrollAreaScrollbar` — カスタムスクロールバーを備えたスクロール領域。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/scroll-area
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-scrollarea--vertical
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "pointer-events-none absolute flex touch-none select-none p-0.5 opacity-0 transition-opacity duration-150 data-[orientation=vertical]:inset-y-0 data-[orientation=vertical]:end-0 data-[orientation=vertical]:w-2.5 data-[orientation=horizontal]:inset-x-0 data-[orientation=horizontal]:bottom-0 data-[orientation=horizontal]:h-2.5 data-[orientation=horizontal]:flex-col data-visible:pointer-events-auto data-visible:opacity-100";
 </script>

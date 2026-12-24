@@ -16,7 +16,7 @@ const meta = {
     },
     size: {
       control: "select",
-      options: ["lg", "md", "sm"],
+      options: ["lg", "md", "sm", "icon-lg", "icon", "icon-sm"],
     },
     disabled: { control: "boolean" },
     label: { control: "text" },
@@ -33,6 +33,16 @@ export const Playground: Story = {
     size: "md",
     disabled: false,
     label: "申請する",
+  },
+};
+
+export const IconButton: Story = {
+  args: {
+    variant: "outline",
+    color: "neutral",
+    size: "icon",
+    disabled: false,
+    label: "設定を開く",
   },
 };
 

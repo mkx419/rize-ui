@@ -1,3 +1,11 @@
+<!--
+@component
+`MenuGroup` — 項目・チェックボックス・サブメニューに対応するドロップダウンメニュー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/menu
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-menu--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "flex flex-col gap-1 py-0.5";
 </script>

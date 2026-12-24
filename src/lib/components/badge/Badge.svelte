@@ -1,13 +1,21 @@
+<!--
+@component
+`Badge` — subtle / solid / outline / dot バリアントを備えたバッジ。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-badge--playground
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 
   const badge = /* @__PURE__ */ tv({
-    base: "inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full border border-transparent font-bold whitespace-nowrap",
+    base: "inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xs border border-transparent font-bold whitespace-nowrap",
     variants: {
       variant: {
         subtle: "",
         solid: "",
         outline: "bg-neutral-bg",
+        dot: "border-neutral-border bg-neutral-bg-subtle text-neutral-fg",
       },
       color: {
         neutral: "",
@@ -163,8 +171,8 @@
     ...rest
   }: Props = $props();
 
-  const resolvedVariant = $derived(variant ?? (dot ? "outline" : "subtle"));
-  const showDot = $derived(dot && resolvedVariant === "outline");
+  const resolvedVariant = $derived(variant ?? (dot ? "dot" : "subtle"));
+  const showDot = $derived(resolvedVariant === "dot" || dot);
 </script>
 
 <span

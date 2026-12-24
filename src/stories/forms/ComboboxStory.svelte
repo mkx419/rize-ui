@@ -35,7 +35,7 @@
     <Combobox multiple items={prefectures} bind:value={multiValue} {disabled}>
       <ComboboxLabel>対象都道府県（複数選択）</ComboboxLabel>
       <ComboboxChips
-        class="flex min-h-10 flex-wrap items-center gap-1.5 rounded-md border border-neutral-border-strong bg-neutral-bg px-2.5 py-1.5"
+        class="flex min-h-10 flex-wrap items-center gap-1.5 rounded-xs border border-neutral-border-strong bg-neutral-bg px-2.5 py-1.5"
       >
         {#each multiValue as code (code)}
           <ComboboxChip value={code}>

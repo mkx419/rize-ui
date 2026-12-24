@@ -1,8 +1,15 @@
+<!--
+@component
+`Alert` — 状態通知用のアラートコンポーネント。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-alert--playground
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 
   const alert = /* @__PURE__ */ tv({
-    base: "flex items-start gap-3 rounded-lg border p-4 text-ui",
+    base: "flex items-start gap-3 rounded-sm border p-4 text-ui",
     variants: {
       variant: {
         outline: "bg-neutral-bg",

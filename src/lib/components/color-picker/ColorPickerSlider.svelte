@@ -1,5 +1,13 @@
+<!--
+@component
+`ColorPickerSlider` — スペクトル領域・スライダー・テキスト入力を備えたカラーピッカー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/color-picker
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-colorpicker--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "relative h-3.5 w-full cursor-pointer touch-none rounded-full border border-neutral-border";
+  const BASE_CLASS = "relative h-3.5 w-full cursor-pointer touch-none rounded-xs border border-neutral-border";
 </script>
 
 <script lang="ts">
@@ -38,7 +46,7 @@
     {:else}
       <UiColorPickerSliderThumb
         style="background: var(--color-picker-color)"
-        class="top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white shadow-sm"
+        class="top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white outline-1 outline-neutral-fg/50"
       />
     {/if}
   {/snippet}

@@ -1,5 +1,13 @@
+<!--
+@component
+`DrawerContent` — 画面の上下左右から引き出すフラットなサイドシート／ドロワー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/drawer
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-drawer--right
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "flex flex-col gap-4 bg-neutral-bg-elevated p-6 text-neutral-fg shadow-xl data-[side=right]:h-dvh data-[side=right]:w-95 data-[side=right]:max-w-[90vw] data-[side=right]:rounded-s-xl data-[side=right]:border-s data-[side=right]:border-neutral-border-strong data-[side=left]:h-dvh data-[side=left]:w-95 data-[side=left]:max-w-[90vw] data-[side=left]:rounded-e-xl data-[side=left]:border-e data-[side=left]:border-neutral-border-strong data-[side=bottom]:max-h-[85dvh] data-[side=bottom]:w-full data-[side=bottom]:rounded-t-xl data-[side=bottom]:border-t data-[side=bottom]:border-neutral-border-strong data-[side=top]:max-h-[85dvh] data-[side=top]:w-full data-[side=top]:rounded-b-xl data-[side=top]:border-b data-[side=top]:border-neutral-border-strong";
+  const BASE_CLASS = "flex flex-col gap-4 bg-neutral-bg-elevated p-6 text-neutral-fg data-[side=right]:h-dvh data-[side=right]:w-95 data-[side=right]:max-w-[90vw] data-[side=right]:rounded-s-sm data-[side=right]:border-s data-[side=right]:border-neutral-border-strong data-[side=left]:h-dvh data-[side=left]:w-95 data-[side=left]:max-w-[90vw] data-[side=left]:rounded-e-sm data-[side=left]:border-e data-[side=left]:border-neutral-border-strong data-[side=bottom]:max-h-[85dvh] data-[side=bottom]:w-full data-[side=bottom]:rounded-t-sm data-[side=bottom]:border-t data-[side=bottom]:border-neutral-border-strong data-[side=top]:max-h-[85dvh] data-[side=top]:w-full data-[side=top]:rounded-b-sm data-[side=top]:border-b data-[side=top]:border-neutral-border-strong";
 </script>
 
 <script lang="ts">
@@ -40,7 +48,7 @@
     {#if showClose}
       <UiDrawerClose
         aria-label="ドロワーを閉じる"
-        class="absolute top-4 end-4 inline-flex size-8 cursor-pointer items-center justify-center rounded-md text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg"
+        class="absolute top-4 end-4 inline-flex size-8 cursor-pointer items-center justify-center rounded-xs text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg"
       >
         <X aria-hidden="true" class="size-4" />
       </UiDrawerClose>

@@ -27,6 +27,7 @@ const preview: Preview = {
       Component: ThemeDecorator,
       props: {
         theme: context.globals.theme === "dark" ? "dark" : "light",
+        storyTitle: context.title,
       },
     }),
   ],

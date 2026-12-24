@@ -1,3 +1,11 @@
+<!--
+@component
+`Rating` — 整数・半星評価とキーボード操作に対応するレーティング。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/rating
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-rating--default
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 
@@ -48,7 +56,7 @@
       {@render userChildren(state)}
     {:else}
       <UiRatingItem
-        class="relative inline-flex cursor-pointer items-center justify-center rounded-sm text-neutral-border-strong transition-transform hover:scale-110 data-filled:text-warning-solid data-partial:text-warning-solid motion-reduce:transition-none"
+        class="relative inline-flex cursor-pointer items-center justify-center rounded-xs text-neutral-border-strong transition-transform hover:scale-110 data-filled:text-warning-solid data-partial:text-warning-solid motion-reduce:transition-none"
       >
         {#snippet children(itemState)}
           <span class="relative inline-flex">

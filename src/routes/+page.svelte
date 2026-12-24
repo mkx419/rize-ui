@@ -209,7 +209,7 @@
     >
       <div class="flex items-center gap-3">
         <span
-          class="inline-flex size-8 items-center justify-center rounded-lg bg-primary-solid text-ui font-bold text-primary-on-solid"
+          class="inline-flex size-8 items-center justify-center rounded-xs bg-primary-solid text-ui font-bold text-primary-on-solid"
           aria-hidden="true"
         >
           R
@@ -254,11 +254,6 @@
       </Breadcrumb>
 
       <div class="flex flex-col gap-2">
-        <div class="flex flex-wrap items-center gap-2">
-          <Badge color="primary" variant="subtle">Svelte 5</Badge>
-          <Badge color="info" variant="subtle">@ui-sdk/svelte</Badge>
-          <Badge color="success" variant="subtle">APCA-W3 準拠設計</Badge>
-        </div>
         <h1 class="text-display font-bold text-neutral-fg">
           rize-ui コンポーネントライブラリ
         </h1>

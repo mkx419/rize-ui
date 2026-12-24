@@ -1,3 +1,11 @@
+<!--
+@component
+`AccordionItem` — 見出しトリガーで複数セクションを開閉するアコーディオン。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/accordion
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-accordion--single
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "flex flex-col";
 </script>

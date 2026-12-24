@@ -1,3 +1,11 @@
+<!--
+@component
+`StepperDescription` — 複数ステップの進行・完了状態とパネル切替を管理するステッパー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/stepper
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-stepper--horizontal
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "block text-caption text-neutral-fg-muted";
 </script>

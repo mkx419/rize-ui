@@ -1,3 +1,11 @@
+<!--
+@component
+`Avatar` — 画像とフォールバック表示を切り替えるアバター。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/avatar
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-avatar--playground
+-->
+
 <script module lang="ts">
   import { tv } from "#lib/utils.js";
 

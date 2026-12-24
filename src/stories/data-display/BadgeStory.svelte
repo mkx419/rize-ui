@@ -3,7 +3,7 @@
 
   interface Props {
     mode?: "playground" | "matrix" | "dot";
-    variant?: "subtle" | "solid" | "outline";
+    variant?: "subtle" | "solid" | "outline" | "dot";
     color?: "neutral" | "primary" | "info" | "success" | "warning" | "danger";
     size?: "md" | "sm";
     dot?: boolean;
@@ -27,13 +27,13 @@
     { key: "warning", label: "要確認" },
     { key: "danger", label: "差戻し" },
   ] as const;
-  const variants = ["subtle", "solid", "outline"] as const;
+  const variants = ["subtle", "solid", "outline", "dot"] as const;
 </script>
 
 {#if mode === "dot"}
   <div class="flex flex-wrap items-center gap-2">
     {#each colors as c (c.key)}
-      <Badge variant="outline" color={c.key} dot>{c.label}</Badge>
+      <Badge variant="dot" color={c.key}>{c.label}</Badge>
     {/each}
   </div>
 {:else if mode === "matrix"}

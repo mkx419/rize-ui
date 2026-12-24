@@ -15,7 +15,7 @@
   <Menubar aria-label="アプリケーションメニュー">
     <Menu>
       <MenuTrigger
-        class="inline-flex h-8 cursor-pointer items-center rounded-md px-3 text-ui font-medium text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-open:bg-neutral-bg-subtle"
+        class="inline-flex h-8 cursor-pointer items-center rounded-xs px-3 text-ui font-medium text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-open:bg-neutral-bg-subtle"
       >
         ファイル
       </MenuTrigger>
@@ -31,7 +31,7 @@
 
     <Menu>
       <MenuTrigger
-        class="inline-flex h-8 cursor-pointer items-center rounded-md px-3 text-ui font-medium text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-open:bg-neutral-bg-subtle"
+        class="inline-flex h-8 cursor-pointer items-center rounded-xs px-3 text-ui font-medium text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-open:bg-neutral-bg-subtle"
       >
         編集
       </MenuTrigger>
@@ -45,7 +45,7 @@
 
     <Menu>
       <MenuTrigger
-        class="inline-flex h-8 cursor-pointer items-center rounded-md px-3 text-ui font-medium text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-open:bg-neutral-bg-subtle"
+        class="inline-flex h-8 cursor-pointer items-center rounded-xs px-3 text-ui font-medium text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-open:bg-neutral-bg-subtle"
       >
         表示
       </MenuTrigger>

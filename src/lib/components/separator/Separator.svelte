@@ -1,3 +1,11 @@
+<!--
+@component
+`Separator` — 水平・垂直の 1px 区切り線。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/separator
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-separator--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "shrink-0 bg-neutral-border data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:w-px data-[orientation=vertical]:self-stretch";
 </script>

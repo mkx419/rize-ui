@@ -1,10 +1,17 @@
+<!--
+@component
+`CodeBlock` — Shiki ハイライト・行番号・コピー機能を備えたコードブロック。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-codeblock--with-header
+-->
+
 <script module lang="ts">
   const BASE_CLASS =
-    "relative overflow-hidden rounded-xl border border-neutral-border bg-neutral-bg-subtle text-neutral-fg";
+    "relative overflow-hidden rounded-sm border border-neutral-border bg-neutral-bg-subtle/40 text-neutral-fg";
   const HEADER_CLASS =
-    "flex items-center justify-between gap-2 border-b border-neutral-border bg-neutral-bg-elevated px-4 py-2";
+    "flex items-center justify-between gap-2 border-b border-neutral-border bg-neutral-bg-subtle/70 px-4 py-2";
   const COPY_BTN_CLASS =
-    "inline-flex h-7 shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-md border border-neutral-border bg-neutral-bg-elevated px-2.5 text-caption font-medium text-neutral-fg-muted transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle hover:text-neutral-fg";
+    "inline-flex h-7 shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-xs border border-neutral-border bg-neutral-bg px-2.5 text-caption font-medium text-neutral-fg-muted transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle hover:text-neutral-fg";
 </script>
 
 <script lang="ts">
@@ -52,6 +59,7 @@
   let copyTimer: ReturnType<typeof setTimeout> | undefined;
 
   const trimmedCode = $derived(code.replace(/^\n+|\n+$/g, ""));
+  const isSingleLine = $derived(!trimmedCode.includes("\n"));
   const hasHeader = $derived(Boolean(title) || showLang);
 
   $effect(() => {
@@ -117,7 +125,7 @@
         {/if}
         {#if showLang && lang !== "text"}
           <span
-            class="rounded-sm bg-neutral-bg-subtle px-1.5 py-0.5 font-mono text-caption text-neutral-fg-muted"
+            class="rounded-xs bg-neutral-bg-subtle px-1.5 py-0.5 font-mono text-caption text-neutral-fg-muted"
           >
             {lang}
           </span>
@@ -148,7 +156,11 @@
       data-slot="code-block-copy"
       data-copied={copied ? "" : undefined}
       aria-label={copied ? copiedLabel : `${copyLabel}: ${lang}`}
-      class={cn(COPY_BTN_CLASS, "absolute top-2.5 end-2.5 z-10 bg-neutral-bg-elevated/90 backdrop-blur-xs")}
+      class={cn(
+        COPY_BTN_CLASS,
+        "absolute end-2.5 z-10 bg-neutral-bg/90 backdrop-blur-xs",
+        isSingleLine ? "top-1/2 -translate-y-1/2" : "top-2.5",
+      )}
       onclick={handleCopy}
     >
       {#if copied}

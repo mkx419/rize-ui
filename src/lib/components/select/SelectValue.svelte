@@ -1,3 +1,11 @@
+<!--
+@component
+`SelectValue` — ポップアップリストから値を選ぶアクセシブルなセレクト。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/select
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-select--basic
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "block truncate data-placeholder:text-neutral-fg-muted";
 </script>

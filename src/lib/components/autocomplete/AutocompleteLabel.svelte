@@ -1,3 +1,11 @@
+<!--
+@component
+`AutocompleteLabel` — 自由入力を許容しながら候補をサジェストするオートコンプリート。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/autocomplete
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-autocomplete--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "mb-1.5 block text-ui font-bold text-neutral-fg";
 </script>

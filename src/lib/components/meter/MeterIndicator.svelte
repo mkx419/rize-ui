@@ -1,5 +1,13 @@
+<!--
+@component
+`MeterIndicator` — しきい値表示と未到達ハッチングトラックを備えたメーター。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/meter
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-meter--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "h-full rounded-full bg-primary-solid transition-[width,background-color] duration-200 motion-reduce:transition-none in-data-[optimum=optimum]:bg-success-solid in-data-[optimum=suboptimal]:bg-warning-solid in-data-[optimum=even-less-good]:bg-danger-solid";
+  const BASE_CLASS = "h-full bg-primary-solid transition-[width,background-color] duration-200 motion-reduce:transition-none in-data-[optimum=optimum]:bg-success-solid in-data-[optimum=suboptimal]:bg-warning-solid in-data-[optimum=even-less-good]:bg-danger-solid";
 </script>
 
 <script lang="ts">

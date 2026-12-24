@@ -1,3 +1,11 @@
+<!--
+@component
+`PopoverClose` — トリガー付近に補足 UI やフォームを重ねるポップオーバー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/popover
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-popover--default
+-->
+
 <script lang="ts">
   import { PopoverClose as UiPopoverClose } from "@ui-sdk/svelte/popover";
 

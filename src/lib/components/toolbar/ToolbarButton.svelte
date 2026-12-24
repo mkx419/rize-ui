@@ -1,3 +1,11 @@
+<!--
+@component
+`ToolbarButton` — ボタンやメニューを単一タブストップと矢印キー移動でまとめるツールバー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/toolbar
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-toolbar--horizontal
+-->
+
 <script lang="ts">
   import { ToolbarButton as UiToolbarButton } from "@ui-sdk/svelte/toolbar";
 

@@ -1,6 +1,14 @@
+<!--
+@component
+`Calendar` — locale="ja-JP" デフォルトで単一・複数・範囲選択に対応するカレンダー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/calendar
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-calendar--single
+-->
+
 <script module lang="ts">
   const BASE_CLASS =
-    "inline-flex flex-col gap-3 rounded-xl border border-neutral-border bg-neutral-bg-elevated p-4 text-neutral-fg";
+    "inline-flex flex-col gap-3 rounded-sm border border-neutral-border bg-neutral-bg-elevated p-4 text-neutral-fg";
 </script>
 
 <script lang="ts">

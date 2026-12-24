@@ -1,3 +1,11 @@
+<!--
+@component
+`ResizablePanel` — ポインター・キーボード双方で領域比率を変更できるリサイズパネル。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/resizable
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-resizable--horizontal
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "min-h-0 min-w-0 overflow-auto";
 </script>

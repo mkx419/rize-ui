@@ -1,5 +1,13 @@
+<!--
+@component
+`ProgressIndicator` — 確定値・不確定状態と未到達ハッチングトラックを備えたプログレスバー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/progress
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-progress--determinate
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "h-full rounded-full bg-primary-solid transition-[width] duration-200 motion-reduce:transition-none data-complete:bg-success-solid";
+  const BASE_CLASS = "h-full bg-primary-solid transition-[width] duration-200 motion-reduce:transition-none data-complete:bg-success-solid";
 </script>
 
 <script lang="ts">

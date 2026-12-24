@@ -1,6 +1,14 @@
+<!--
+@component
+`CarouselViewport` — スワイプ・ボタン・インジケータに対応するカルーセル。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/carousel
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-carousel--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS =
-    "rounded-xl [scrollbar-width:none] [&::-webkit-scrollbar]:hidden";
+    "rounded-sm [scrollbar-width:none] [&::-webkit-scrollbar]:hidden";
 </script>
 
 <script lang="ts">

@@ -1,3 +1,11 @@
+<!--
+@component
+`NavigationMenuContent` — サイトナビゲーションと展開パネルを管理するナビゲーションメニュー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/navigation-menu
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-navigationmenu--default
+-->
+
 <script lang="ts">
   import { NavigationMenuContent as UiNavigationMenuContent } from "@ui-sdk/svelte/navigation-menu";
 

@@ -1,3 +1,11 @@
+<!--
+@component
+`DrawerHeader` — 画面の上下左右から引き出すフラットなサイドシート／ドロワー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/drawer
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-drawer--right
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "flex flex-col gap-1.5 pe-8";
 </script>

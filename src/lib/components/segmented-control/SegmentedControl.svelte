@@ -1,5 +1,13 @@
+<!--
+@component
+`SegmentedControl` — 排他的な少数選択肢を切り替えるセグメントコントロール。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/segmented-control
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-segmentedcontrol--horizontal
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "relative isolate inline-flex items-center gap-0.5 rounded-lg border border-neutral-border bg-neutral-bg-subtle p-1 data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch data-disabled:opacity-50";
+  const BASE_CLASS = "relative isolate inline-flex items-center gap-0.5 rounded-sm border border-neutral-border bg-neutral-bg-subtle p-1 data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:[background-image:var(--pattern-hatch-soft)]";
 </script>
 
 <script lang="ts">
@@ -27,7 +35,7 @@
 >
   {#snippet children(state)}
     <UiSegmentedControlIndicator
-      class="pointer-events-none absolute -z-1 rounded-md border border-neutral-border bg-neutral-bg-elevated shadow-xs transition-[top,left,width,height] duration-200 motion-reduce:transition-none"
+      class="pointer-events-none absolute -z-1 rounded-xs border border-neutral-border bg-neutral-bg-elevated transition-[top,left,width,height] duration-200 motion-reduce:transition-none"
     />
     {@render userChildren?.(state)}
   {/snippet}

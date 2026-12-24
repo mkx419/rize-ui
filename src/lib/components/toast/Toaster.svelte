@@ -1,3 +1,11 @@
+<!--
+@component
+`Toaster` — ルートに配置して toast() 通知を描画するトースター。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/toast
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-toast--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "fixed bottom-4 end-4 z-50 data-[side=top]:top-4 data-[side=top]:bottom-auto data-[align=start]:start-4 data-[align=start]:end-auto data-[align=center]:inset-x-0 data-[align=center]:mx-auto";
 </script>
@@ -32,7 +40,7 @@
 <UiToastRegion class={cn(BASE_CLASS, className)} {...rest}>
   {#snippet children(item)}
     <UiToast
-      class="flex items-center gap-3 rounded-lg border border-neutral-border-strong bg-neutral-bg-elevated p-3.5 text-neutral-fg shadow-lg data-[type=success]:border-success-border data-[type=info]:border-info-border data-[type=warning]:border-warning-border data-[type=error]:border-danger-border"
+      class="flex items-center gap-3 rounded-sm border border-neutral-border-strong bg-neutral-bg-elevated p-3.5 text-neutral-fg data-[type=success]:border-success-border data-[type=info]:border-info-border data-[type=warning]:border-warning-border data-[type=error]:border-danger-border"
     >
       <CircleCheck
         data-show="success"
@@ -65,12 +73,12 @@
       </div>
       {#if item.action}
         <UiToastAction
-          class="inline-flex h-7 shrink-0 cursor-pointer items-center justify-center rounded-md bg-primary-solid px-2.5 text-caption leading-none font-bold whitespace-nowrap text-primary-on-solid transition-colors hover:bg-primary-solid-hover"
+          class="inline-flex h-7 shrink-0 cursor-pointer items-center justify-center rounded-xs bg-primary-solid px-2.5 text-caption leading-none font-bold whitespace-nowrap text-primary-on-solid transition-colors hover:bg-primary-solid-hover"
         />
       {/if}
       <UiToastClose
         aria-label="通知を閉じる"
-        class="inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-md text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg"
+        class="inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-xs text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg"
       >
         <X aria-hidden="true" class="size-3.5" />
       </UiToastClose>

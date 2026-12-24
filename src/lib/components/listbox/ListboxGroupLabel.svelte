@@ -1,3 +1,11 @@
+<!--
+@component
+`ListboxGroupLabel` — インライン表示のままキーボードで単一・複数選択できるリストボックス。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/listbox
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-listbox--single
+-->
+
 <script lang="ts">
   import { ListboxGroupLabel as UiListboxGroupLabel } from "@ui-sdk/svelte/listbox";
 

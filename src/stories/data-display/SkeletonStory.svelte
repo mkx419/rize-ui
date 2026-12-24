@@ -10,8 +10,8 @@
       <Skeleton class="h-3.5 w-1/2" />
     </div>
   </div>
-  <div class="flex flex-col gap-3 rounded-xl border border-neutral-border p-4">
-    <Skeleton class="h-32 w-full rounded-lg" />
+  <div class="flex flex-col gap-3 rounded-sm border border-neutral-border p-4">
+    <Skeleton class="h-32 w-full" />
     <Skeleton class="h-4 w-2/3" />
     <Skeleton class="h-3.5 w-full" />
     <Skeleton class="h-3.5 w-4/5" />

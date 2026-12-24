@@ -1,3 +1,11 @@
+<!--
+@component
+`Collapsible` — 単一セクションを開閉するコラプシブルパネル。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/collapsible
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-collapsible--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "flex flex-col";
 </script>

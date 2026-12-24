@@ -1,5 +1,12 @@
+<!--
+@component
+`BreadcrumbLink` — 現在位置の階層を示すパンくずリスト。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-breadcrumb--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "rounded-sm text-primary-fg underline underline-offset-4 transition-colors hover:text-primary-solid-hover";
+  const BASE_CLASS = "rounded-xs text-primary-fg underline underline-offset-4 transition-colors hover:text-primary-solid-hover";
 </script>
 
 <script lang="ts">

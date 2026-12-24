@@ -1,5 +1,13 @@
+<!--
+@component
+`NavigationMenuTrigger` — サイトナビゲーションと展開パネルを管理するナビゲーションメニュー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/navigation-menu
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-navigationmenu--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "inline-flex min-h-9 cursor-pointer select-none items-center gap-1.5 rounded-md px-3 py-1.5 text-ui font-medium text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-open:bg-neutral-bg-subtle data-disabled:pointer-events-none data-disabled:opacity-50";
+  const BASE_CLASS = "inline-flex min-h-9 cursor-pointer select-none items-center gap-1.5 rounded-xs border border-transparent px-3 py-1.5 text-ui font-medium text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-open:bg-neutral-bg-subtle data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled";
 </script>
 
 <script lang="ts">

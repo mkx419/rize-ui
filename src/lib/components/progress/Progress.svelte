@@ -1,3 +1,11 @@
+<!--
+@component
+`Progress` — 確定値・不確定状態と未到達ハッチングトラックを備えたプログレスバー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/progress
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-progress--determinate
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "flex w-full flex-col gap-1.5";
 </script>

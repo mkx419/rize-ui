@@ -11,7 +11,7 @@
 </script>
 
 <ScrollArea
-  class="h-64 w-72 rounded-xl border border-neutral-border bg-neutral-bg-elevated"
+  class="h-64 w-72 rounded-sm border border-neutral-border bg-neutral-bg-elevated"
 >
   <ScrollAreaViewport class="p-4">
     <ScrollAreaContent>

@@ -1,6 +1,5 @@
 <script lang="ts">
   import { Alert, AlertDescription, AlertTitle } from "#lib/components/alert/index.ts";
-  import { Badge } from "#lib/components/badge/index.ts";
   import { Button } from "#lib/components/button/index.ts";
   import {
     Card,
@@ -16,8 +15,8 @@
   const categories = [
     {
       name: "Actions",
-      count: 4,
-      items: "Button, SegmentedControl, Toggle, Toolbar",
+      count: 5,
+      items: "Button, ButtonGroup, SegmentedControl, Toggle, Toolbar",
     },
     {
       name: "Forms",
@@ -77,12 +76,6 @@ ${closeScript}
 
 <div class="mx-auto flex max-w-4xl flex-col gap-8 py-4">
   <header class="flex flex-col gap-3">
-    <div class="flex flex-wrap items-center gap-2">
-      <Badge color="primary">Svelte 5</Badge>
-      <Badge color="info">Tailwind CSS v4</Badge>
-      <Badge color="success">APCA-W3 検証済</Badge>
-      <Badge variant="outline" color="neutral" dot>Tree-Shakeable</Badge>
-    </div>
     <h1 class="text-display font-bold text-neutral-fg">rize-ui</h1>
     <p class="text-body text-neutral-fg-muted">
       <strong>@ui-sdk/svelte</strong> を土台に、<strong>shadcn/ui</strong> と
@@ -199,7 +192,7 @@ ${closeScript}
 
   <section class="flex flex-col gap-4">
     <h2 class="text-heading font-bold text-neutral-fg">コンポーネント一覧（全 62 UI + Head）</h2>
-    <div class="overflow-hidden rounded-xl border border-neutral-border">
+    <div class="overflow-hidden rounded-sm border border-neutral-border">
       <table class="w-full border-collapse text-start text-ui">
         <thead class="border-b border-neutral-border bg-neutral-bg-subtle">
           <tr>

@@ -1,5 +1,12 @@
+<!--
+@component
+`Empty` — データ未登録・検索結果 0 件を示すエンプティステート。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-empty--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "flex flex-col items-center justify-center gap-3 rounded-xl border border-dashed border-neutral-border-strong bg-neutral-bg-subtle/40 px-6 py-12 text-center";
+  const BASE_CLASS = "flex flex-col items-center justify-center gap-3 rounded-sm border border-dashed border-neutral-border-strong bg-neutral-bg-subtle/40 px-6 py-12 text-center";
 </script>
 
 <script lang="ts">

@@ -1,3 +1,11 @@
+<!--
+@component
+`FileInputTrigger` — ドラッグ＆ドロップ対応のドロップゾーンとファイル一覧を備えたファイル入力。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/file-input
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-fileinput--dropzone
+-->
+
 <script lang="ts">
   import { FileInputTrigger as UiFileInputTrigger } from "@ui-sdk/svelte/file-input";
 

@@ -1,5 +1,13 @@
+<!--
+@component
+`ColorPickerSwatch` — スペクトル領域・スライダー・テキスト入力を備えたカラーピッカー。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/color-picker
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-colorpicker--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "size-9 shrink-0 rounded-md border border-neutral-border-strong";
+  const BASE_CLASS = "size-9 shrink-0 rounded-xs border border-neutral-border-strong";
 </script>
 
 <script lang="ts">

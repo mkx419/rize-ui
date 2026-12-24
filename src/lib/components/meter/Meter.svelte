@@ -1,3 +1,11 @@
+<!--
+@component
+`Meter` — しきい値表示と未到達ハッチングトラックを備えたメーター。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/meter
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-meter--default
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "flex w-full flex-col gap-1.5";
 </script>

@@ -34,7 +34,7 @@
 
 <div class="max-w-lg">
   <Carousel aria-label="機能紹介スライド" {loop}>
-    <CarouselViewport class="rounded-xl border border-neutral-border">
+    <CarouselViewport class="rounded-sm border border-neutral-border">
       <CarouselContent>
         {#each slides as slide, i (slide.title)}
           <CarouselItem

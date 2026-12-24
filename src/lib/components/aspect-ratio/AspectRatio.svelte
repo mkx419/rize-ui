@@ -1,3 +1,10 @@
+<!--
+@component
+`AspectRatio` — コンテンツを指定のアスペクト比で保持するコンテナ。
+
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-aspectratio--widescreen
+-->
+
 <script module lang="ts">
   const BASE_CLASS = "relative w-full overflow-hidden";
 </script>

@@ -1,5 +1,13 @@
+<!--
+@component
+`CarouselNext` — スワイプ・ボタン・インジケータに対応するカルーセル。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/carousel
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-carousel--default
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "inline-flex size-9 cursor-pointer items-center justify-center rounded-full border border-neutral-border-strong bg-neutral-bg-elevated text-neutral-fg shadow-xs transition-colors hover:bg-neutral-bg-subtle data-disabled:pointer-events-none data-disabled:opacity-40";
+  const BASE_CLASS = "inline-flex size-9 cursor-pointer items-center justify-center rounded-xs border border-neutral-border-strong bg-neutral-bg-elevated text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled";
 </script>
 
 <script lang="ts">

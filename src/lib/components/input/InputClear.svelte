@@ -1,5 +1,13 @@
+<!--
+@component
+`InputClear` — テキスト入力およびアドオン構成用コンポーネント。
+
+- UI SDK: https://ui-sdk.dev/docs/svelte/components/input
+- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-input--playground
+-->
+
 <script module lang="ts">
-  const BASE_CLASS = "inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-sm text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg";
+  const BASE_CLASS = "inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded-xs text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg";
 </script>
 
 <script lang="ts">
