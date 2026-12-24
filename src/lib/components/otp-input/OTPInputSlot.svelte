@@ -9,7 +9,15 @@
 <script module lang="ts">
   import { DISABLED_SURFACE } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `relative flex size-11 items-center justify-center rounded-xs border border-neutral-border-strong bg-neutral-bg font-mono text-subhead font-bold text-neutral-fg transition-colors data-active:border-primary-border data-active:outline-[2.5px] data-active:outline-offset-2 data-active:outline-focus-ring data-active:ring-2 data-active:ring-neutral-bg data-filled:not-data-disabled:border-neutral-fg data-invalid:not-data-disabled:border-danger-border data-disabled:font-normal ${DISABLED_SURFACE}`;
+  const BASE_CLASS =
+    "relative flex size-11 items-center justify-center rounded-xs border border-neutral-border-strong bg-neutral-bg " +
+    "font-mono text-subhead font-bold text-neutral-fg transition-colors " +
+    "data-active:border-primary-border data-active:outline-[2.5px] data-active:outline-offset-2 data-active:outline-focus-ring " +
+    "data-active:ring-2 data-active:ring-neutral-bg " +
+    "data-filled:not-data-disabled:border-neutral-fg " +
+    "data-invalid:not-data-disabled:border-danger-border " +
+    "data-disabled:font-normal " +
+    DISABLED_SURFACE;
 </script>
 
 <script lang="ts">

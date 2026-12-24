@@ -9,7 +9,12 @@
 <script module lang="ts">
   import { DISABLED_CONTROL } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `min-h-9 w-full rounded-xs border border-neutral-border-strong bg-neutral-bg px-2.5 py-1.5 font-mono text-caption text-neutral-fg transition-colors hover:border-neutral-fg ${DISABLED_CONTROL} data-disabled:font-normal`;
+  const BASE_CLASS =
+    "min-h-9 w-full rounded-xs border border-neutral-border-strong bg-neutral-bg px-2.5 py-1.5 " +
+    "font-mono text-caption text-neutral-fg transition-colors " +
+    "hover:border-neutral-fg " +
+    "data-disabled:font-normal " +
+    DISABLED_CONTROL;
 </script>
 
 <script lang="ts">

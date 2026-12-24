@@ -9,7 +9,10 @@
 <script module lang="ts">
   import { IN_DISABLED_SURFACE } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `relative h-2 w-full rounded-xs border border-neutral-border bg-neutral-bg-subtle-hover data-[orientation=vertical]:h-full data-[orientation=vertical]:w-2 ${IN_DISABLED_SURFACE}`;
+  const BASE_CLASS =
+    "relative h-2 w-full rounded-xs border border-neutral-border bg-neutral-bg-subtle-hover " +
+    "data-[orientation=vertical]:h-full data-[orientation=vertical]:w-2 " +
+    IN_DISABLED_SURFACE;
 </script>
 
 <script lang="ts">

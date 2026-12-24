@@ -7,7 +7,11 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "w-24 min-w-0 flex-1 bg-transparent px-3 py-2 text-center font-mono text-ui text-neutral-fg outline-none shadow-none ring-0 placeholder:text-neutral-fg-muted data-disabled:cursor-not-allowed data-disabled:font-normal data-disabled:text-neutral-fg-disabled data-disabled:placeholder:text-neutral-fg-disabled";
+  const BASE_CLASS =
+    "w-24 min-w-0 flex-1 bg-transparent px-3 py-2 text-center font-mono text-ui text-neutral-fg " +
+    "outline-none shadow-none ring-0 placeholder:text-neutral-fg-muted " +
+    "data-disabled:cursor-not-allowed data-disabled:font-normal " +
+    "data-disabled:text-neutral-fg-disabled data-disabled:placeholder:text-neutral-fg-disabled";
 </script>
 
 <script lang="ts">

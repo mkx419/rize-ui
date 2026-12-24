@@ -7,7 +7,10 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "relative z-10 col-start-1 row-start-1 mt-1.5 mx-auto size-3 rounded-full border-2 border-neutral-border-strong bg-neutral-bg data-current:border-primary-solid data-current:bg-primary-solid data-complete:border-success-solid data-complete:bg-success-solid";
+  const BASE_CLASS =
+    "relative z-10 col-start-1 row-start-1 mt-1.5 mx-auto size-3 rounded-full border-2 border-neutral-border-strong bg-neutral-bg " +
+    "data-current:border-primary-solid data-current:bg-primary-solid " +
+    "data-complete:border-success-solid data-complete:bg-success-solid";
 </script>
 
 <script lang="ts">

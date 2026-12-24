@@ -7,7 +7,11 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-xs text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg data-disabled:pointer-events-none data-disabled:text-neutral-fg-disabled";
+  const BASE_CLASS =
+    "inline-flex size-7 shrink-0 cursor-pointer items-center justify-center rounded-xs " +
+    "text-neutral-fg-muted transition-colors " +
+    "hover:bg-neutral-bg-subtle hover:text-neutral-fg " +
+    "data-disabled:pointer-events-none data-disabled:text-neutral-fg-disabled";
 </script>
 
 <script lang="ts">

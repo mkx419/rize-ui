@@ -9,7 +9,12 @@
 <script module lang="ts">
   import { DISABLED_INTERACTIVE } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `flex flex-col items-center justify-center gap-2 rounded-sm border border-dashed border-neutral-border-strong bg-neutral-bg-subtle/40 px-6 py-8 text-center text-ui text-neutral-fg transition-colors data-dragging:border-primary-solid data-dragging:bg-primary-bg data-invalid:not-data-disabled:border-danger-border data-invalid:not-data-disabled:bg-danger-bg ${DISABLED_INTERACTIVE}`;
+  const BASE_CLASS =
+    "flex flex-col items-center justify-center gap-2 rounded-sm border border-dashed border-neutral-border-strong bg-neutral-bg-subtle/40 px-6 py-8 " +
+    "text-center text-ui text-neutral-fg transition-colors " +
+    "data-dragging:border-primary-solid data-dragging:bg-primary-bg " +
+    "data-invalid:not-data-disabled:border-danger-border data-invalid:not-data-disabled:bg-danger-bg " +
+    DISABLED_INTERACTIVE;
 </script>
 
 <script lang="ts">

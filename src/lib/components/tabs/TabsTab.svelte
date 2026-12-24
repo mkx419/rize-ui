@@ -24,15 +24,25 @@
           "-mb-px border-e-neutral-border px-4 py-2.5",
           "data-selected:not-data-disabled:border-b-neutral-bg",
           "data-selected:not-data-disabled:before:-inset-x-px data-selected:not-data-disabled:before:-top-px data-selected:not-data-disabled:before:h-0.5",
-          "data-[orientation=vertical]:mb-0 data-[orientation=vertical]:-me-px data-[orientation=vertical]:justify-start data-[orientation=vertical]:border-e-transparent data-[orientation=vertical]:border-b-neutral-border",
-          "data-[orientation=vertical]:data-selected:not-data-disabled:border-e-neutral-bg data-[orientation=vertical]:data-selected:not-data-disabled:border-b-neutral-border",
-          "data-[orientation=vertical]:data-selected:not-data-disabled:before:inset-x-auto data-[orientation=vertical]:data-selected:not-data-disabled:before:-inset-y-px data-[orientation=vertical]:data-selected:not-data-disabled:before:-start-px data-[orientation=vertical]:data-selected:not-data-disabled:before:h-auto data-[orientation=vertical]:data-selected:not-data-disabled:before:w-0.5",
+          "data-[orientation=vertical]:mb-0 data-[orientation=vertical]:-me-px data-[orientation=vertical]:justify-start " +
+            "data-[orientation=vertical]:border-e-transparent data-[orientation=vertical]:border-b-neutral-border",
+          "data-[orientation=vertical]:data-selected:not-data-disabled:border-e-neutral-bg " +
+            "data-[orientation=vertical]:data-selected:not-data-disabled:border-b-neutral-border",
+          "data-[orientation=vertical]:data-selected:not-data-disabled:before:inset-x-auto " +
+            "data-[orientation=vertical]:data-selected:not-data-disabled:before:-inset-y-px " +
+            "data-[orientation=vertical]:data-selected:not-data-disabled:before:-start-px " +
+            "data-[orientation=vertical]:data-selected:not-data-disabled:before:h-auto " +
+            "data-[orientation=vertical]:data-selected:not-data-disabled:before:w-0.5",
         ],
         pill: [
           "min-h-8 overflow-hidden rounded-xs px-3.5 py-1.5",
           "data-selected:not-data-disabled:border-neutral-border",
           "data-selected:not-data-disabled:before:inset-x-0 data-selected:not-data-disabled:before:top-0 data-selected:not-data-disabled:before:h-0.5",
-          "data-[orientation=vertical]:data-selected:not-data-disabled:before:inset-x-auto data-[orientation=vertical]:data-selected:not-data-disabled:before:inset-y-0 data-[orientation=vertical]:data-selected:not-data-disabled:before:start-0 data-[orientation=vertical]:data-selected:not-data-disabled:before:h-auto data-[orientation=vertical]:data-selected:not-data-disabled:before:w-0.5",
+          "data-[orientation=vertical]:data-selected:not-data-disabled:before:inset-x-auto " +
+            "data-[orientation=vertical]:data-selected:not-data-disabled:before:inset-y-0 " +
+            "data-[orientation=vertical]:data-selected:not-data-disabled:before:start-0 " +
+            "data-[orientation=vertical]:data-selected:not-data-disabled:before:h-auto " +
+            "data-[orientation=vertical]:data-selected:not-data-disabled:before:w-0.5",
         ],
       },
     },

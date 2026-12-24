@@ -7,7 +7,11 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "h-full bg-primary-solid transition-[width,background-color] duration-200 motion-reduce:transition-none in-data-[optimum=optimum]:bg-success-solid in-data-[optimum=suboptimal]:bg-warning-solid in-data-[optimum=even-less-good]:bg-danger-solid";
+  const BASE_CLASS =
+    "h-full bg-primary-solid transition-[width,background-color] duration-200 motion-reduce:transition-none " +
+    "in-data-[optimum=optimum]:bg-success-solid " +
+    "in-data-[optimum=suboptimal]:bg-warning-solid " +
+    "in-data-[optimum=even-less-good]:bg-danger-solid";
 </script>
 
 <script lang="ts">

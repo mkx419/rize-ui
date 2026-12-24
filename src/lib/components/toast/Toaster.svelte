@@ -7,7 +7,11 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "fixed bottom-4 end-4 z-50 data-[side=top]:top-4 data-[side=top]:bottom-auto data-[align=start]:start-4 data-[align=start]:end-auto data-[align=center]:inset-x-0 data-[align=center]:mx-auto";
+  const BASE_CLASS =
+    "fixed bottom-4 end-4 z-50 " +
+    "data-[side=top]:top-4 data-[side=top]:bottom-auto " +
+    "data-[align=start]:start-4 data-[align=start]:end-auto " +
+    "data-[align=center]:inset-x-0 data-[align=center]:mx-auto";
 </script>
 
 <script lang="ts">

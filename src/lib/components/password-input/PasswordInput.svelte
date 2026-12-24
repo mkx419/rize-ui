@@ -12,7 +12,15 @@
     DISABLED_CONTROL,
   } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `flex min-h-10 w-full items-center gap-1.5 rounded-xs border border-neutral-border-strong bg-neutral-bg px-3 text-ui text-neutral-fg transition-colors hover:border-neutral-fg ${COMPOSITE_INPUT_FOCUS_INPUT} data-invalid:not-data-disabled:border-danger-border ${DISABLED_CONTROL} data-disabled:font-normal`;
+  const BASE_CLASS =
+    "flex min-h-10 w-full items-center gap-1.5 rounded-xs border border-neutral-border-strong bg-neutral-bg px-3 " +
+    "text-ui text-neutral-fg transition-colors " +
+    "hover:border-neutral-fg " +
+    "data-invalid:not-data-disabled:border-danger-border " +
+    "data-disabled:font-normal " +
+    COMPOSITE_INPUT_FOCUS_INPUT +
+    " " +
+    DISABLED_CONTROL;
 </script>
 
 <script lang="ts">

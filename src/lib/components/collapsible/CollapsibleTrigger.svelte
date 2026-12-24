@@ -9,7 +9,11 @@
 <script module lang="ts">
   import { DISABLED_INTERACTIVE } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `inline-flex cursor-pointer items-center gap-2 rounded-xs border border-transparent px-2 py-1.5 text-ui font-bold text-primary-fg transition-colors hover:text-primary-solid-hover ${DISABLED_INTERACTIVE}`;
+  const BASE_CLASS =
+    "inline-flex cursor-pointer items-center gap-2 rounded-xs border border-transparent px-2 py-1.5 " +
+    "text-ui font-bold text-primary-fg transition-colors " +
+    "hover:text-primary-solid-hover " +
+    DISABLED_INTERACTIVE;
 </script>
 
 <script lang="ts">

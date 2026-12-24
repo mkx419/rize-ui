@@ -7,7 +7,10 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "size-6 cursor-pointer rounded-xs border border-neutral-border-strong transition-transform hover:scale-110 data-selected:ring-2 data-selected:ring-primary-solid data-selected:ring-offset-1 motion-reduce:transition-none";
+  const BASE_CLASS =
+    "size-6 cursor-pointer rounded-xs border border-neutral-border-strong transition-transform motion-reduce:transition-none " +
+    "hover:scale-110 " +
+    "data-selected:ring-2 data-selected:ring-primary-solid data-selected:ring-offset-1";
 </script>
 
 <script lang="ts">

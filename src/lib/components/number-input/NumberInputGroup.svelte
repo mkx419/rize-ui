@@ -12,7 +12,14 @@
     DISABLED_SURFACE,
   } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `inline-flex min-h-10 items-stretch overflow-hidden rounded-xs border border-neutral-border-strong bg-neutral-bg transition-colors hover:border-neutral-fg ${COMPOSITE_INPUT_FOCUS_INPUT} data-invalid:not-data-disabled:border-danger-border ${DISABLED_SURFACE} data-disabled:hover:border-neutral-fg-disabled`;
+  const BASE_CLASS =
+    "inline-flex min-h-10 items-stretch overflow-hidden rounded-xs border border-neutral-border-strong bg-neutral-bg transition-colors " +
+    "hover:border-neutral-fg " +
+    "data-invalid:not-data-disabled:border-danger-border " +
+    "data-disabled:hover:border-neutral-fg-disabled " +
+    COMPOSITE_INPUT_FOCUS_INPUT +
+    " " +
+    DISABLED_SURFACE;
 </script>
 
 <script lang="ts">

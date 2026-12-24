@@ -12,7 +12,19 @@
     DISABLED_CONTROL,
   } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `flex w-full items-center gap-1.5 rounded-xs border border-neutral-border-strong bg-neutral-bg px-3 text-ui text-neutral-fg transition-colors hover:border-neutral-fg ${COMPOSITE_INPUT_FOCUS_INPUT} has-[input[data-invalid]]:not-data-disabled:border-danger-border has-[input[data-invalid]:focus-visible]:outline-danger-border ${DISABLED_CONTROL} data-disabled:font-normal [&_[data-slot=input]]:min-h-9.5 [&_[data-slot=input]]:border-0 [&_[data-slot=input]]:bg-transparent [&_[data-slot=input]]:[background-image:none] [&_[data-slot=input]]:px-0 [&_[data-slot=input]]:shadow-none [&_[data-slot=input]]:outline-none [&_[data-slot=input]]:ring-0`;
+  const BASE_CLASS =
+    "flex w-full items-center gap-1.5 rounded-xs border border-neutral-border-strong bg-neutral-bg px-3 " +
+    "text-ui text-neutral-fg transition-colors " +
+    "hover:border-neutral-fg " +
+    "has-[input[data-invalid]]:not-data-disabled:border-danger-border " +
+    "has-[input[data-invalid]:focus-visible]:outline-danger-border " +
+    "data-disabled:font-normal " +
+    "[&_[data-slot=input]]:min-h-9.5 [&_[data-slot=input]]:border-0 [&_[data-slot=input]]:bg-transparent " +
+    "[&_[data-slot=input]]:[background-image:none] [&_[data-slot=input]]:px-0 " +
+    "[&_[data-slot=input]]:shadow-none [&_[data-slot=input]]:outline-none [&_[data-slot=input]]:ring-0 " +
+    COMPOSITE_INPUT_FOCUS_INPUT +
+    " " +
+    DISABLED_CONTROL;
 </script>
 
 <script lang="ts">

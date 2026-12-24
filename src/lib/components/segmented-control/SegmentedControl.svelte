@@ -9,7 +9,10 @@
 <script module lang="ts">
   import { DISABLED_SURFACE } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `relative isolate inline-flex items-center gap-0.5 rounded-sm border border-neutral-border bg-neutral-bg-subtle p-1 data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch ${DISABLED_SURFACE}`;
+  const BASE_CLASS =
+    "relative isolate inline-flex items-center gap-0.5 rounded-sm border border-neutral-border bg-neutral-bg-subtle p-1 " +
+    "data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch " +
+    DISABLED_SURFACE;
 </script>
 
 <script lang="ts">

@@ -7,7 +7,12 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "relative flex shrink-0 items-center justify-center bg-neutral-border transition-colors hover:bg-primary-border data-dragging:bg-primary-solid data-[orientation=horizontal]:w-1.5 data-[orientation=horizontal]:cursor-col-resize data-[orientation=vertical]:h-1.5 data-[orientation=vertical]:cursor-row-resize";
+  const BASE_CLASS =
+    "relative flex shrink-0 items-center justify-center bg-neutral-border transition-colors " +
+    "hover:bg-primary-border " +
+    "data-dragging:bg-primary-solid " +
+    "data-[orientation=horizontal]:w-1.5 data-[orientation=horizontal]:cursor-col-resize " +
+    "data-[orientation=vertical]:h-1.5 data-[orientation=vertical]:cursor-row-resize";
 </script>
 
 <script lang="ts">

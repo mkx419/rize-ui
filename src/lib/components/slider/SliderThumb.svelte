@@ -7,7 +7,13 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "absolute block size-5 rounded-full border-2 border-primary-solid bg-neutral-bg transition-transform hover:scale-110 data-dragging:scale-110 data-dragging:border-primary-solid-active has-[:focus-visible]:outline-[2.5px] has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-focus-ring has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-neutral-bg data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle";
+  const BASE_CLASS =
+    "absolute block size-5 rounded-full border-2 border-primary-solid bg-neutral-bg transition-transform " +
+    "hover:scale-110 " +
+    "data-dragging:scale-110 data-dragging:border-primary-solid-active " +
+    "has-[:focus-visible]:outline-[2.5px] has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-focus-ring " +
+    "has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-neutral-bg " +
+    "data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle";
 </script>
 
 <script lang="ts">
