@@ -13,7 +13,7 @@
     variants: {
       elevation: {
         flat: "shadow-none",
-        sm: "shadow-none",
+        sm: "shadow-none border-neutral-border-strong/60",
         md: "shadow-none border-neutral-border-strong",
       },
     },

@@ -38,7 +38,7 @@
     {:else}
       <UiColorPickerAreaThumb
         style="background: var(--color-picker-color)"
-        class="size-4 -translate-x-1/2 translate-y-1/2 rounded-full border-2 border-white outline-1 outline-neutral-fg/50"
+        class="size-4 -translate-x-1/2 translate-y-1/2 rounded-full border-2 border-white ring-1 ring-black/40"
       />
     {/if}
   {/snippet}

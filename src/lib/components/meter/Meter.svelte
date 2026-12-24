@@ -1,6 +1,6 @@
 <!--
 @component
-`Meter` — しきい値表示と未到達ハッチングトラックを備えたメーター。
+`Meter` — しきい値表示を備えたメーター。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/meter
 - Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-meter--default

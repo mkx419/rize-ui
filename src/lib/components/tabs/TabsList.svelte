@@ -10,7 +10,7 @@
   import { tv } from "#lib/utils.js";
 
   const tabsList = /* @__PURE__ */ tv({
-    base: "relative isolate inline-flex items-center bg-neutral-bg-subtle [background-image:var(--pattern-hatch-soft)] data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch",
+    base: "relative isolate inline-flex items-center bg-neutral-bg-subtle data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch",
     variants: {
       variant: {
         underline:

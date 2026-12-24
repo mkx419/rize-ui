@@ -7,7 +7,7 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "flex w-full items-start gap-2 data-[orientation=vertical]:flex-col";
+  const BASE_CLASS = "flex w-full items-center gap-2 data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-start";
 </script>
 
 <script lang="ts">

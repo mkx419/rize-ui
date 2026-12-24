@@ -37,13 +37,8 @@
   --overlay-backdrop: color-mix(in oklab, oklch(0.15 0.01 260) 45%, transparent);
   --focus-ring: oklch(0.5 0.2 260);
 
-  /* ultra-fine -45deg hatch patterns (inactive, unfilled, disabled) */
-  --pattern-hatch: repeating-linear-gradient(
-    -45deg,
-    color-mix(in oklab, var(--neutral-fg) 14%, transparent) 0 1px,
-    transparent 1px 6px
-  );
-  --pattern-hatch-soft: repeating-linear-gradient(
+  /* ultra-fine -45deg hatch pattern (disabled state only) */
+  --pattern-hatch-disabled: repeating-linear-gradient(
     -45deg,
     color-mix(in oklab, var(--neutral-fg) 7%, transparent) 0 1px,
     transparent 1px 6px
@@ -120,13 +115,8 @@
   --overlay-backdrop: color-mix(in oklab, oklch(0.08 0.01 260) 68%, transparent);
   --focus-ring: oklch(0.84 0.082 250);
 
-  /* ultra-fine -45deg hatch patterns (inactive, unfilled, disabled) */
-  --pattern-hatch: repeating-linear-gradient(
-    -45deg,
-    color-mix(in oklab, var(--neutral-fg) 18%, transparent) 0 1px,
-    transparent 1px 6px
-  );
-  --pattern-hatch-soft: repeating-linear-gradient(
+  /* ultra-fine -45deg hatch pattern (disabled state only) */
+  --pattern-hatch-disabled: repeating-linear-gradient(
     -45deg,
     color-mix(in oklab, var(--neutral-fg) 9%, transparent) 0 1px,
     transparent 1px 6px
@@ -273,16 +263,6 @@
   --text-caption: 0.75rem;
   --text-caption--line-height: 1.4;
   --text-caption--letter-spacing: 0.02em;
-
-  /* DADS Elevation shadows */
-  --shadow-1: 0 2px 8px 1px rgba(0, 0, 0, 0.1), 0 1px 5px 0 rgba(0, 0, 0, 0.25);
-  --shadow-2: 0 2px 12px 2px rgba(0, 0, 0, 0.1), 0 1px 6px 0 rgba(0, 0, 0, 0.25);
-  --shadow-3: 0 4px 16px 3px rgba(0, 0, 0, 0.1), 0 1px 6px 0 rgba(0, 0, 0, 0.25);
-  --shadow-4: 0 6px 20px 4px rgba(0, 0, 0, 0.1), 0 2px 6px 0 rgba(0, 0, 0, 0.25);
-  --shadow-5: 0 8px 24px 5px rgba(0, 0, 0, 0.12), 0 2px 10px 0 rgba(0, 0, 0, 0.28);
-  --shadow-6: 0 10px 30px 6px rgba(0, 0, 0, 0.12), 0 3px 12px 0 rgba(0, 0, 0, 0.28);
-  --shadow-7: 0 12px 36px 7px rgba(0, 0, 0, 0.14), 0 3px 14px 0 rgba(0, 0, 0, 0.28);
-  --shadow-8: 0 14px 40px 7px rgba(0, 0, 0, 0.14), 0 3px 16px 0 rgba(0, 0, 0, 0.28);
 
   /* default settings */
   --default-font-family: var(--font-sans);

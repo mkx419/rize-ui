@@ -10,7 +10,7 @@
   import { tv } from "#lib/utils.js";
 
   const rating = /* @__PURE__ */ tv({
-    base: "inline-flex items-center gap-1 data-disabled:opacity-50",
+    base: "inline-flex items-center gap-1 data-disabled:cursor-not-allowed",
   });
 
   const starSize = /* @__PURE__ */ tv({
@@ -56,14 +56,14 @@
       {@render userChildren(state)}
     {:else}
       <UiRatingItem
-        class="relative inline-flex cursor-pointer items-center justify-center rounded-xs text-neutral-border-strong transition-transform hover:scale-110 data-filled:text-warning-solid data-partial:text-warning-solid motion-reduce:transition-none"
+        class="relative inline-flex cursor-pointer items-center justify-center rounded-xs text-neutral-border-strong transition-transform hover:scale-110 data-filled:not-data-disabled:text-warning-solid data-partial:not-data-disabled:text-warning-solid data-disabled:pointer-events-none data-disabled:text-neutral-fg-disabled motion-reduce:transition-none"
       >
         {#snippet children(itemState)}
           <span class="relative inline-flex">
             <Star aria-hidden="true" class={starSize({ size })} />
             {#if itemState.fill > 0}
               <span
-                class="pointer-events-none absolute inset-0 overflow-hidden text-warning-solid"
+                class="pointer-events-none absolute inset-0 overflow-hidden text-warning-solid in-data-disabled:text-neutral-fg-disabled"
                 style={`width: ${itemState.fill * 100}%`}
               >
                 <Star

@@ -1,6 +1,6 @@
 <!--
 @component
-`Progress` — 確定値・不確定状態と未到達ハッチングトラックを備えたプログレスバー。
+`Progress` — 確定値・不確定状態に対応するプログレスバー。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/progress
 - Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-progress--determinate

@@ -1,12 +1,12 @@
 <!--
 @component
-`Skeleton` — 極細 -45度ハッチングで読み込み中を示すスケルトン。
+`Skeleton` — 読み込み中のプレースホルダーを示すスケルトン。
 
 - Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-skeleton--card-placeholder
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "animate-pulse rounded-xs border border-neutral-border bg-neutral-bg-subtle [background-image:var(--pattern-hatch)] motion-reduce:animate-none";
+  const BASE_CLASS = "animate-pulse rounded-xs bg-neutral-bg-subtle-hover motion-reduce:animate-none";
 </script>
 
 <script lang="ts">

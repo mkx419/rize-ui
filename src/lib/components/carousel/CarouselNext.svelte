@@ -7,7 +7,9 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "inline-flex size-9 cursor-pointer items-center justify-center rounded-xs border border-neutral-border-strong bg-neutral-bg-elevated text-neutral-fg transition-colors hover:bg-neutral-bg-subtle data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled";
+  import { DISABLED_INTERACTIVE } from "#lib/internal/styles.js";
+
+  const BASE_CLASS = `inline-flex size-9 cursor-pointer items-center justify-center rounded-xs border border-neutral-border-strong bg-neutral-bg-elevated text-neutral-fg transition-colors hover:bg-neutral-bg-subtle ${DISABLED_INTERACTIVE}`;
 </script>
 
 <script lang="ts">

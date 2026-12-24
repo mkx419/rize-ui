@@ -7,6 +7,7 @@
 -->
 
 <script module lang="ts">
+  import { DISABLED_CONTROL } from "#lib/internal/styles.js";
   import { tv } from "#lib/utils.js";
 
   const selectTrigger = /* @__PURE__ */ tv({
@@ -14,8 +15,8 @@
       "inline-flex w-full cursor-pointer items-center justify-between gap-2 rounded-xs border border-neutral-border-strong bg-neutral-bg text-start text-neutral-fg transition-colors",
       "hover:border-neutral-fg",
       "data-open:border-primary-border",
-      "data-invalid:border-danger-border",
-      "data-disabled:cursor-not-allowed data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled data-disabled:hover:border-neutral-fg-disabled",
+      "data-invalid:not-data-disabled:border-danger-border",
+      `${DISABLED_CONTROL} data-disabled:font-normal`,
     ],
     variants: {
       size: {

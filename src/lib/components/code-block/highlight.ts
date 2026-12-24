@@ -13,12 +13,24 @@ export const DEFAULT_CODE_THEMES: CodeBlockThemes = {
 const MAX_CACHE_SIZE = 200;
 const highlightCache = new Map<string, string>();
 
+function getCacheKey(code: string, lang: string, themes: CodeBlockThemes): string {
+  return `${themes.light}:${themes.dark}:${lang}\0${code}`;
+}
+
+export function getCachedHighlight(
+  code: string,
+  lang = "text",
+  themes: CodeBlockThemes = DEFAULT_CODE_THEMES,
+): string | null {
+  return highlightCache.get(getCacheKey(code, lang, themes)) ?? null;
+}
+
 export async function highlightCode(
   code: string,
   lang = "text",
   themes: CodeBlockThemes = DEFAULT_CODE_THEMES,
 ): Promise<string> {
-  const key = `${themes.light}:${themes.dark}:${lang}\0${code}`;
+  const key = getCacheKey(code, lang, themes);
   const cached = highlightCache.get(key);
   if (cached !== undefined) return cached;
 

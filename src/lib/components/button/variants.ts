@@ -1,10 +1,11 @@
+import { DISABLED_INTERACTIVE } from "#lib/internal/styles.js";
 import { tv } from "#lib/utils.js";
 
 export const buttonVariants = /* @__PURE__ */ tv({
   base: [
     "inline-flex shrink-0 cursor-pointer select-none items-center justify-center gap-1.5 rounded-xs border border-transparent font-bold transition-colors",
-    "active:not-data-disabled:translate-y-px",
-    "data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled",
+    "active:not-data-disabled:translate-y-px [[data-slot=button-group]>&]:active:translate-none",
+    DISABLED_INTERACTIVE,
     "data-pending:cursor-wait data-pending:opacity-80",
   ],
   variants: {

@@ -7,6 +7,7 @@
 -->
 
 <script module lang="ts">
+  import { DISABLED_INPUT } from "#lib/internal/styles.js";
   import { tv } from "#lib/utils.js";
 
   const input = /* @__PURE__ */ tv({
@@ -15,9 +16,9 @@
       "placeholder:text-neutral-fg-muted",
       "hover:border-neutral-fg",
       "focus-visible:border-primary-border",
-      "data-invalid:border-danger-border data-invalid:focus-visible:outline-danger-border",
+      "data-invalid:not-data-disabled:border-danger-border data-invalid:focus-visible:outline-danger-border",
       "data-readonly:bg-neutral-bg-subtle",
-      "data-disabled:cursor-not-allowed data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled data-disabled:placeholder:text-neutral-fg-disabled data-disabled:hover:border-neutral-fg-disabled",
+      DISABLED_INPUT,
     ],
     variants: {
       size: {

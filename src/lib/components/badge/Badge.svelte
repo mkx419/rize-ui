@@ -181,7 +181,12 @@
   {...rest}
 >
   {#if showDot}
-    <span aria-hidden="true" class={badgeDot({ color })}></span>
+    <span
+      aria-hidden="true"
+      class={resolvedVariant === "solid"
+        ? "size-1.5 shrink-0 rounded-full bg-current"
+        : badgeDot({ color })}
+    ></span>
   {/if}
   {@render children?.()}
 </span>

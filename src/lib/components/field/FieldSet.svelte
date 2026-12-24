@@ -7,7 +7,7 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "flex flex-col gap-4 border-0 p-0 data-disabled:opacity-60";
+  const BASE_CLASS = "flex flex-col gap-4 border-0 p-0 data-disabled:text-neutral-fg-disabled";
 </script>
 
 <script lang="ts">

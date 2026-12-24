@@ -22,6 +22,7 @@
   import { cn } from "#lib/utils.js";
   import {
     DEFAULT_CODE_THEMES,
+    getCachedHighlight,
     highlightCode,
     type CodeBlockThemes,
   } from "./highlight.js";
@@ -54,26 +55,36 @@
     ...rest
   }: Props = $props();
 
-  let highlightedHtml = $state<string | null>(null);
+  let asyncHighlight = $state<{ key: string; html: string } | null>(null);
   let copied = $state(false);
   let copyTimer: ReturnType<typeof setTimeout> | undefined;
 
   const trimmedCode = $derived(code.replace(/^\n+|\n+$/g, ""));
   const isSingleLine = $derived(!trimmedCode.includes("\n"));
   const hasHeader = $derived(Boolean(title) || showLang);
+  const highlightKey = $derived(`${themes.light}:${themes.dark}:${lang}\0${trimmedCode}`);
+  const highlightedHtml = $derived(
+    getCachedHighlight(trimmedCode, lang, themes) ??
+      (asyncHighlight?.key === highlightKey ? asyncHighlight.html : null),
+  );
 
   $effect(() => {
+    const key = highlightKey;
     const currentCode = trimmedCode;
     const currentLang = lang;
     const currentThemes = themes;
+    if (getCachedHighlight(currentCode, currentLang, currentThemes) !== null) {
+      return;
+    }
+
     let cancelled = false;
 
     void highlightCode(currentCode, currentLang, currentThemes)
       .then((html) => {
-        if (!cancelled) highlightedHtml = html;
+        if (!cancelled) asyncHighlight = { key, html };
       })
       .catch(() => {
-        if (!cancelled) highlightedHtml = null;
+        if (!cancelled && asyncHighlight?.key === key) asyncHighlight = null;
       });
 
     return () => {

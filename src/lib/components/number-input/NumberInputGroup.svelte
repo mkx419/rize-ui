@@ -7,7 +7,9 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "inline-flex min-h-10 items-stretch overflow-hidden rounded-xs border border-neutral-border-strong bg-neutral-bg transition-colors hover:border-neutral-fg has-[input:focus-visible]:border-primary-border has-[input:focus-visible]:outline-[2.5px] has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-focus-ring has-[input:focus-visible]:ring-2 has-[input:focus-visible]:ring-neutral-bg data-invalid:border-danger-border data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:hover:border-neutral-fg-disabled";
+  import { DISABLED_SURFACE } from "#lib/internal/styles.js";
+
+  const BASE_CLASS = `inline-flex min-h-10 items-stretch overflow-hidden rounded-xs border border-neutral-border-strong bg-neutral-bg transition-colors hover:border-neutral-fg has-[input:focus-visible]:border-primary-border has-[input:focus-visible]:outline-[2.5px] has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-focus-ring has-[input:focus-visible]:ring-2 has-[input:focus-visible]:ring-neutral-bg data-invalid:not-data-disabled:border-danger-border ${DISABLED_SURFACE} data-disabled:hover:border-neutral-fg-disabled`;
 </script>
 
 <script lang="ts">

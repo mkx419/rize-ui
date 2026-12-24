@@ -1,13 +1,13 @@
 <!--
 @component
-`MeterTrack` — しきい値表示と未到達ハッチングトラックを備えたメーター。
+`MeterTrack` — しきい値表示を備えたメーター。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/meter
 - Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-meter--default
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "relative h-2.5 w-full overflow-hidden rounded-xs border border-neutral-border bg-neutral-bg-subtle [background-image:var(--pattern-hatch)]";
+  const BASE_CLASS = "relative h-2.5 w-full overflow-hidden rounded-xs border border-neutral-border bg-neutral-bg-subtle";
 </script>
 
 <script lang="ts">

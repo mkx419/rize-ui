@@ -7,15 +7,16 @@
 -->
 
 <script module lang="ts">
+  import { DISABLED_CONTROL } from "#lib/internal/styles.js";
   import { tv } from "#lib/utils.js";
 
   const switchTrack = /* @__PURE__ */ tv({
     base: [
       "inline-flex shrink-0 cursor-pointer items-center rounded-full border-2 border-neutral-border-strong bg-neutral-bg-subtle p-0.5 transition-colors",
       "hover:border-neutral-fg",
-      "data-checked:border-primary-solid data-checked:bg-primary-solid",
-      "data-invalid:border-danger-border",
-      "data-disabled:cursor-not-allowed data-disabled:border data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:hover:border-neutral-fg-disabled",
+      "data-checked:not-data-disabled:border-primary-solid data-checked:not-data-disabled:bg-primary-solid",
+      "data-invalid:not-data-disabled:border-danger-border",
+      DISABLED_CONTROL,
     ],
     variants: {
       size: {
@@ -32,8 +33,8 @@
   const switchThumb = /* @__PURE__ */ tv({
     base: [
       "block rounded-full bg-neutral-fg transition-[translate,background-color] duration-150 motion-reduce:transition-none",
-      "data-checked:bg-primary-on-solid",
-      "in-data-disabled:bg-neutral-fg-disabled",
+      "data-checked:not-data-disabled:bg-primary-on-solid",
+      "data-disabled:bg-neutral-fg-disabled",
     ],
     variants: {
       size: {

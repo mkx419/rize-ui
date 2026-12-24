@@ -7,7 +7,9 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "flex w-64 flex-col gap-3 rounded-sm border border-neutral-border bg-neutral-bg-elevated p-3 text-neutral-fg data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)]";
+  import { DISABLED_SURFACE } from "#lib/internal/styles.js";
+
+  const BASE_CLASS = `flex w-64 flex-col gap-3 rounded-sm border border-neutral-border bg-neutral-bg-elevated p-3 text-neutral-fg ${DISABLED_SURFACE}`;
 </script>
 
 <script lang="ts">

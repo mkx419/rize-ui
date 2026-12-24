@@ -7,14 +7,15 @@
 -->
 
 <script module lang="ts">
+  import { DISABLED_INTERACTIVE } from "#lib/internal/styles.js";
   import { tv } from "#lib/utils.js";
 
   const toggle = /* @__PURE__ */ tv({
     base: [
       "inline-flex shrink-0 cursor-pointer select-none items-center justify-center gap-1.5 rounded-xs border border-transparent font-bold transition-colors",
       "hover:bg-neutral-bg-subtle",
-      "data-pressed:bg-primary-bg data-pressed:text-primary-fg",
-      "data-disabled:pointer-events-none data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:font-normal data-disabled:text-neutral-fg-disabled",
+      "data-pressed:not-data-disabled:bg-primary-bg data-pressed:not-data-disabled:text-primary-fg",
+      DISABLED_INTERACTIVE,
     ],
     variants: {
       variant: {

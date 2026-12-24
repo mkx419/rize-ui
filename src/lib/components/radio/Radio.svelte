@@ -7,14 +7,15 @@
 -->
 
 <script module lang="ts">
+  import { DISABLED_CONTROL } from "#lib/internal/styles.js";
   import { tv } from "#lib/utils.js";
 
   const radio = /* @__PURE__ */ tv({
     base: [
       "inline-flex shrink-0 cursor-pointer items-center justify-center rounded-full border-2 border-neutral-border-strong bg-neutral-bg transition-colors",
       "hover:border-neutral-fg",
-      "data-checked:border-primary-solid",
-      "data-disabled:cursor-not-allowed data-disabled:border data-disabled:border-dashed data-disabled:border-neutral-fg-disabled data-disabled:bg-neutral-bg-subtle data-disabled:[background-image:var(--pattern-hatch-soft)] data-disabled:hover:border-neutral-fg-disabled",
+      "data-checked:not-data-disabled:border-primary-solid",
+      DISABLED_CONTROL,
     ],
     variants: {
       size: {
