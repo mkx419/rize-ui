@@ -37,7 +37,7 @@ const preview: Preview = {
       storySort: {
         order: [
           "Foundations",
-          ["Introduction", "Color System"],
+          ["Introduction", "Color System (APCA)", "Typography"],
           "Actions",
           "Forms",
           "Layout",
