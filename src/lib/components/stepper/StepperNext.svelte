@@ -14,8 +14,7 @@
   import { cn } from "#lib/utils.js";
 
   let {
-    variant = "solid",
-    color = "primary",
+    variant = "primary",
     size,
     class: className,
     render,
@@ -25,6 +24,6 @@
 
 <UiStepperNext
   {render}
-  class={render ? className : cn(buttonVariants({ variant, color, size }), className)}
+  class={render ? className : cn(buttonVariants({ variant, size }), className)}
   {...rest}
 />

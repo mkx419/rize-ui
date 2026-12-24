@@ -18,19 +18,19 @@ export const UI_SDK_DOCS_BASE = "https://ui-sdk.dev/docs/svelte/components";
 const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   "Actions/Button": {
     summary:
-      "solid / subtle / outline / text の 4 バリアントと lg（モバイル・主要 CTA）/ md / sm / icon* サイズを備えたボタン。",
+      "primary / secondary / subtle / ghost / danger / danger-outline の 6 バリアントと lg / md / sm / xs / icon* サイズを備えたボタン。",
     importPath: 'import { Button } from "@mkx419/rize-ui/button";',
     uiSdkSlug: "button",
-    template: `<Button variant="solid" color="primary">申請する</Button>`,
+    template: `<Button variant="primary">申請する</Button>`,
   },
   "Actions/ButtonGroup": {
     summary:
       "複数のボタンやメニュートリガーを共有 1px ボーダーで隙間なく連結するグループコンテナ。",
     importPath: 'import { Button, ButtonGroup } from "@mkx419/rize-ui/button";',
     template: `<ButtonGroup aria-label="表示期間">
-  <Button variant="outline">日</Button>
-  <Button variant="outline">週</Button>
-  <Button variant="outline">月</Button>
+  <Button variant="secondary">日</Button>
+  <Button variant="secondary">週</Button>
+  <Button variant="secondary">月</Button>
 </ButtonGroup>`,
   },
   "Actions/SegmentedControl": {
@@ -589,15 +589,15 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
       'import { AlertDialog, AlertDialogClose, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger } from "@mkx419/rize-ui/alert-dialog";',
     uiSdkSlug: "alert-dialog",
     template: `<AlertDialog>
-  <AlertDialogTrigger variant="outline" color="danger">削除</AlertDialogTrigger>
+  <AlertDialogTrigger variant="danger-outline">削除</AlertDialogTrigger>
   <AlertDialogContent>
     <AlertDialogHeader>
       <AlertDialogTitle>削除しますか？</AlertDialogTitle>
       <AlertDialogDescription>この操作は取り消せません。</AlertDialogDescription>
     </AlertDialogHeader>
     <AlertDialogFooter>
-      <AlertDialogClose variant="outline">キャンセル</AlertDialogClose>
-      <AlertDialogClose variant="solid" color="danger">削除する</AlertDialogClose>
+      <AlertDialogClose variant="secondary">キャンセル</AlertDialogClose>
+      <AlertDialogClose variant="danger">削除する</AlertDialogClose>
     </AlertDialogFooter>
   </AlertDialogContent>
 </AlertDialog>`,
@@ -623,14 +623,14 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
       'import { Dialog, DialogClose, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from "@mkx419/rize-ui/dialog";',
     uiSdkSlug: "dialog",
     template: `<Dialog>
-  <DialogTrigger variant="solid" color="primary">開く</DialogTrigger>
+  <DialogTrigger variant="primary">開く</DialogTrigger>
   <DialogContent>
     <DialogHeader>
       <DialogTitle>設定を編集</DialogTitle>
       <DialogDescription>変更内容を保存します。</DialogDescription>
     </DialogHeader>
     <DialogFooter>
-      <DialogClose variant="outline">閉じる</DialogClose>
+      <DialogClose variant="secondary">閉じる</DialogClose>
     </DialogFooter>
   </DialogContent>
 </Dialog>`,
@@ -641,10 +641,10 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
       'import { Drawer, DrawerClose, DrawerContent, DrawerHeader, DrawerTitle, DrawerTrigger } from "@mkx419/rize-ui/drawer";',
     uiSdkSlug: "drawer",
     template: `<Drawer side="right">
-  <DrawerTrigger variant="outline">ドロワーを開く</DrawerTrigger>
+  <DrawerTrigger variant="secondary">ドロワーを開く</DrawerTrigger>
   <DrawerContent>
     <DrawerHeader><DrawerTitle>絞り込み</DrawerTitle></DrawerHeader>
-    <DrawerClose variant="outline">閉じる</DrawerClose>
+    <DrawerClose variant="secondary">閉じる</DrawerClose>
   </DrawerContent>
 </Drawer>`,
   },
@@ -664,7 +664,7 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
       'import { Menu, MenuContent, MenuItem, MenuSeparator, MenuTrigger } from "@mkx419/rize-ui/menu";',
     uiSdkSlug: "menu",
     template: `<Menu>
-  <MenuTrigger variant="outline">操作</MenuTrigger>
+  <MenuTrigger variant="secondary">操作</MenuTrigger>
   <MenuContent>
     <MenuItem value="edit">編集</MenuItem>
     <MenuSeparator />
@@ -691,7 +691,7 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
       'import { Tooltip, TooltipContent, TooltipTrigger } from "@mkx419/rize-ui/tooltip";',
     uiSdkSlug: "tooltip",
     template: `<Tooltip>
-  <TooltipTrigger variant="outline">詳細</TooltipTrigger>
+  <TooltipTrigger variant="secondary">詳細</TooltipTrigger>
   <TooltipContent>補足ヒント</TooltipContent>
 </Tooltip>`,
   },

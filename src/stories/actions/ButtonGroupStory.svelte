@@ -28,7 +28,7 @@
 {#if mode === "icons"}
   <ButtonGroup aria-label="テキスト配置">
     <Button
-      variant="outline"
+      variant="secondary"
       size={size === "sm" ? "icon-sm" : "icon"}
       aria-label="左揃え"
       onclick={() => toast("左揃え")}
@@ -36,7 +36,7 @@
       <AlignLeft aria-hidden="true" class={size === "sm" ? "size-3.5" : "size-4"} />
     </Button>
     <Button
-      variant="outline"
+      variant="secondary"
       size={size === "sm" ? "icon-sm" : "icon"}
       aria-label="中央揃え"
       onclick={() => toast("中央揃え")}
@@ -44,7 +44,7 @@
       <AlignCenter aria-hidden="true" class={size === "sm" ? "size-3.5" : "size-4"} />
     </Button>
     <Button
-      variant="outline"
+      variant="secondary"
       size={size === "sm" ? "icon-sm" : "icon"}
       aria-label="右揃え"
       onclick={() => toast("右揃え")}
@@ -56,8 +56,7 @@
   <div class="flex flex-wrap items-center gap-4">
     <ButtonGroup aria-label="保存操作">
       <Button
-        variant="solid"
-        color="primary"
+        variant="primary"
         {size}
         onclick={() => toast.success("保存しました")}
       >
@@ -65,8 +64,7 @@
       </Button>
       <Menu onAction={(action) => toast(`操作「${action}」を選択しました`)}>
         <MenuTrigger
-          variant="solid"
-          color="primary"
+          variant="primary"
           size={size === "sm" ? "icon-sm" : "icon"}
           aria-label="その他の保存方法"
           class="border-s-primary-on-solid/30"
@@ -84,7 +82,7 @@
 
     <ButtonGroup aria-label="アウトライン分割ボタン">
       <Button
-        variant="outline"
+        variant="secondary"
         {size}
         onclick={() => toast("エクスポートを開始しました")}
       >
@@ -92,7 +90,7 @@
       </Button>
       <Menu onAction={(action) => toast(`「${action}」で書き出します`)}>
         <MenuTrigger
-          variant="outline"
+          variant="secondary"
           size={size === "sm" ? "icon-sm" : "icon"}
           aria-label="出力形式を選択"
         >
@@ -107,15 +105,15 @@
   </div>
 {:else if mode === "vertical"}
   <ButtonGroup orientation="vertical" aria-label="ドキュメント操作">
-    <Button variant="outline" {size} class="justify-start">
+    <Button variant="secondary" {size} class="justify-start">
       <Pencil aria-hidden="true" class="size-4" />
       編集
     </Button>
-    <Button variant="outline" {size} class="justify-start">
+    <Button variant="secondary" {size} class="justify-start">
       <Copy aria-hidden="true" class="size-4" />
       複製
     </Button>
-    <Button variant="outline" color="danger" {size} class="justify-start">
+    <Button variant="danger-outline" {size} class="justify-start">
       <Trash2 aria-hidden="true" class="size-4" />
       削除
     </Button>
@@ -123,22 +121,22 @@
 {:else}
   <div class="flex flex-col items-start gap-4">
     <ButtonGroup aria-label="表示期間">
-      <Button variant="outline" {size}>日</Button>
-      <Button variant="outline" {size}>週</Button>
-      <Button variant="outline" {size}>月</Button>
-      <Button variant="outline" {size} disabled>年</Button>
+      <Button variant="secondary" {size}>日</Button>
+      <Button variant="secondary" {size}>週</Button>
+      <Button variant="secondary" {size}>月</Button>
+      <Button variant="secondary" {size} disabled>年</Button>
     </ButtonGroup>
 
     <ButtonGroup aria-label="操作アクション">
-      <Button variant="outline" size="sm">
+      <Button variant="secondary" size="sm">
         <Pencil aria-hidden="true" class="size-3.5" />
         編集
       </Button>
-      <Button variant="outline" size="sm">
+      <Button variant="secondary" size="sm">
         <Copy aria-hidden="true" class="size-3.5" />
         複製
       </Button>
-      <Button variant="outline" color="danger" size="sm">
+      <Button variant="danger-outline" size="sm">
         <Trash2 aria-hidden="true" class="size-3.5" />
         削除
       </Button>

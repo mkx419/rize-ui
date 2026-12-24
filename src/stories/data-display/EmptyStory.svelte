@@ -21,8 +21,8 @@
       検索条件を変更するか、新しいオンライン申請を作成してください。
     </EmptyDescription>
     <EmptyActions>
-      <Button variant="outline">条件をリセット</Button>
-      <Button>新規申請を作成</Button>
+      <Button variant="secondary">条件をリセット</Button>
+      <Button variant="primary">新規申請を作成</Button>
     </EmptyActions>
   </Empty>
 </div>

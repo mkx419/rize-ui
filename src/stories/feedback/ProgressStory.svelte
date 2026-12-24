@@ -34,10 +34,10 @@
 
   {#if !indeterminate}
     <div class="flex gap-2">
-      <Button size="sm" variant="outline" onclick={() => (current = Math.max(0, current - 15))}>
+      <Button size="sm" variant="secondary" onclick={() => (current = Math.max(0, current - 15))}>
         -15%
       </Button>
-      <Button size="sm" variant="outline" onclick={() => (current = Math.min(100, current + 15))}>
+      <Button size="sm" variant="secondary" onclick={() => (current = Math.min(100, current + 15))}>
         +15%
       </Button>
     </div>

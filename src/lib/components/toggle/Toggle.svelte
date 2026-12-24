@@ -12,7 +12,7 @@
 
   const toggle = /* @__PURE__ */ tv({
     base: [
-      "inline-flex shrink-0 cursor-pointer select-none items-center justify-center gap-1.5 rounded-xs border border-transparent font-bold transition-colors",
+      "inline-flex shrink-0 cursor-pointer select-none items-center justify-center gap-1.5 rounded-xs border border-transparent font-medium transition-colors",
       "hover:bg-neutral-bg-subtle",
       "data-pressed:not-data-disabled:bg-primary-bg data-pressed:not-data-disabled:text-primary-fg",
       DISABLED_INTERACTIVE,
@@ -21,8 +21,8 @@
       variant: {
         default: "bg-transparent text-neutral-fg",
         outline: [
-          "border-neutral-border-strong bg-neutral-bg text-neutral-fg",
-          "data-pressed:border-primary-border",
+          "border-neutral-border bg-neutral-bg text-neutral-fg hover:border-neutral-border-strong",
+          "data-pressed:not-data-disabled:border-primary-border",
         ],
       },
       size: {

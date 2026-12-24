@@ -9,7 +9,7 @@
 <script module lang="ts">
   import { DISABLED_CONTROL } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `inline-flex min-h-10 cursor-pointer select-none items-center justify-center gap-1 rounded-xs border border-neutral-border-strong bg-neutral-bg px-3 text-ui font-bold text-neutral-fg transition-colors hover:border-primary-border hover:bg-primary-bg hover:text-primary-fg ${DISABLED_CONTROL} data-disabled:font-normal data-disabled:hover:bg-neutral-bg-subtle data-disabled:hover:text-neutral-fg-disabled`;
+  const BASE_CLASS = `inline-flex min-h-10 cursor-pointer select-none items-center justify-center gap-1 rounded-xs border border-neutral-border bg-neutral-bg px-3 text-ui font-medium text-neutral-fg transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle ${DISABLED_CONTROL} data-disabled:font-normal data-disabled:hover:bg-neutral-bg-subtle data-disabled:hover:text-neutral-fg-disabled`;
 </script>
 
 <script lang="ts">

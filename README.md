@@ -62,7 +62,7 @@ pnpm add @mkx419/rize-ui cn
 </script>
 
 <DatePicker inputLabel="予約日" showHint bind:value={date} />
-<Button variant="solid" color="primary" onclick={() => toast.success("保存しました")}>
+<Button variant="primary" onclick={() => toast.success("保存しました")}>
   保存する
 </Button>
 ```

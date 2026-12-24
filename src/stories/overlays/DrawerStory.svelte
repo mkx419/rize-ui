@@ -20,7 +20,7 @@
 </script>
 
 <Drawer {side}>
-  <DrawerTrigger variant="outline">ドロワーを開く ({side})</DrawerTrigger>
+  <DrawerTrigger variant="secondary">ドロワーを開く ({side})</DrawerTrigger>
   <DrawerContent>
     <DrawerHeader>
       <DrawerTitle>絞り込み条件</DrawerTitle>
@@ -31,8 +31,8 @@
       <Input placeholder="申請番号・手続き名" />
     </Field>
     <DrawerFooter>
-      <DrawerClose variant="outline">閉じる</DrawerClose>
-      <DrawerClose variant="solid" color="primary">条件を適用</DrawerClose>
+      <DrawerClose variant="secondary">閉じる</DrawerClose>
+      <DrawerClose variant="primary">条件を適用</DrawerClose>
     </DrawerFooter>
   </DrawerContent>
 </Drawer>

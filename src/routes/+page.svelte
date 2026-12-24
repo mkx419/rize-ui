@@ -275,33 +275,33 @@
           <CardHeader>
             <CardTitle>Button</CardTitle>
             <CardDescription>
-              solid / subtle / outline / text の 4 バリアントと 3 サイズ構成
+              primary / secondary / subtle / ghost / danger / danger-outline の
+              6 バリアント構成
             </CardDescription>
           </CardHeader>
           <CardContent class="flex flex-col gap-4">
             <div class="flex flex-wrap items-center gap-2">
-              <Button variant="solid" color="primary" size="lg">
+              <Button variant="primary" size="lg">
                 申請する (lg)
               </Button>
-              <Button variant="solid" color="primary" size="md">
+              <Button variant="primary" size="md">
                 保存する (md)
               </Button>
-              <Button variant="solid" color="primary" size="sm">
+              <Button variant="primary" size="sm">
                 実行 (sm)
+              </Button>
+              <Button variant="secondary" size="xs">
+                コピー (xs)
               </Button>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-              <Button variant="solid" color="danger">削除する</Button>
-              <Button variant="subtle" color="neutral">下書き保存</Button>
-              <Button variant="subtle" color="primary">詳細を見る</Button>
-              <Button variant="subtle" color="danger">取り消す</Button>
-            </div>
-            <div class="flex flex-wrap items-center gap-2">
-              <Button variant="outline" color="neutral">キャンセル</Button>
-              <Button variant="outline" color="primary">編集</Button>
-              <Button variant="outline" color="danger">解除</Button>
-              <Button variant="text" color="primary">ヘルプ</Button>
-              <Button variant="solid" color="primary" disabled>無効状態</Button>
+              <Button variant="primary">Primary</Button>
+              <Button variant="secondary">キャンセル</Button>
+              <Button variant="subtle">下書き保存</Button>
+              <Button variant="ghost">ヘルプ</Button>
+              <Button variant="danger">削除する</Button>
+              <Button variant="danger-outline">解除</Button>
+              <Button variant="primary" disabled>無効状態</Button>
             </div>
           </CardContent>
         </Card>
@@ -506,10 +506,10 @@
             {/if}
 
             <div class="flex flex-wrap items-center justify-end gap-2">
-              <Button type="reset" variant="outline" color="neutral">
+              <Button type="reset" variant="secondary">
                 入力をリセット
               </Button>
-              <Button type="submit" variant="solid" color="primary">
+              <Button type="submit" variant="primary">
                 内容を確認して申請
               </Button>
             </div>
@@ -581,7 +581,7 @@
               <div class="flex items-center gap-2">
                 <Button
                   size="sm"
-                  variant="outline"
+                  variant="secondary"
                   onclick={() =>
                     (progressValue = Math.max(0, progressValue - 15))}
                 >
@@ -589,7 +589,7 @@
                 </Button>
                 <Button
                   size="sm"
-                  variant="outline"
+                  variant="secondary"
                   onclick={() =>
                     (progressValue = Math.min(100, progressValue + 15))}
                 >
@@ -614,7 +614,6 @@
               <Button
                 size="sm"
                 variant="subtle"
-                color="primary"
                 onclick={() =>
                   toast.info("お知らせ", {
                     description: "新しい通知が届いています。",
@@ -625,7 +624,6 @@
               <Button
                 size="sm"
                 variant="subtle"
-                color="neutral"
                 onclick={() =>
                   toast.success("保存しました", {
                     description: "設定変更が反映されました。",
@@ -639,8 +637,7 @@
               </Button>
               <Button
                 size="sm"
-                variant="subtle"
-                color="danger"
+                variant="danger-outline"
                 onclick={() =>
                   toast.error("送信に失敗しました", {
                     description: "ネットワーク接続を確認してください。",
@@ -660,7 +657,7 @@
       <Card>
         <CardContent class="flex flex-wrap items-center gap-3">
           <Dialog>
-            <DialogTrigger variant="solid" color="primary">
+            <DialogTrigger variant="primary">
               モーダルを開く
             </DialogTrigger>
             <DialogContent>
@@ -675,8 +672,8 @@
                 <Input defaultValue="優先対応案件" />
               </Field>
               <DialogFooter>
-                <DialogClose variant="outline">キャンセル</DialogClose>
-                <DialogClose variant="solid" color="primary">
+                <DialogClose variant="secondary">キャンセル</DialogClose>
+                <DialogClose variant="primary">
                   変更を保存
                 </DialogClose>
               </DialogFooter>
@@ -684,7 +681,7 @@
           </Dialog>
 
           <AlertDialog>
-            <AlertDialogTrigger variant="outline" color="danger">
+            <AlertDialogTrigger variant="danger-outline">
               下書きを削除
             </AlertDialogTrigger>
             <AlertDialogContent>
@@ -695,12 +692,11 @@
                 </AlertDialogDescription>
               </AlertDialogHeader>
               <AlertDialogFooter>
-                <AlertDialogClose variant="outline">
+                <AlertDialogClose variant="secondary">
                   編集に戻る
                 </AlertDialogClose>
                 <AlertDialogClose
-                  variant="solid"
-                  color="danger"
+                  variant="danger"
                   value="confirm"
                   data-agent-confirm="保存済みの下書きデータを完全に削除します"
                   onclick={() => {
@@ -715,7 +711,7 @@
           </AlertDialog>
 
           <Drawer side="right">
-            <DrawerTrigger variant="outline">
+            <DrawerTrigger variant="secondary">
               サイドドロワーを開く
             </DrawerTrigger>
             <DrawerContent>
@@ -736,8 +732,8 @@
                 </Field>
               </div>
               <DrawerFooter>
-                <DrawerClose variant="outline">閉じる</DrawerClose>
-                <DrawerClose variant="solid" color="primary">
+                <DrawerClose variant="secondary">閉じる</DrawerClose>
+                <DrawerClose variant="primary">
                   条件を適用
                 </DrawerClose>
               </DrawerFooter>
@@ -763,7 +759,7 @@
               toast.info(`操作「${value}」を実行しました`)
             }
           >
-            <MenuTrigger variant="outline">操作メニュー</MenuTrigger>
+            <MenuTrigger variant="secondary">操作メニュー</MenuTrigger>
             <MenuContent>
               <MenuGroup>
                 <MenuGroupLabel>ドキュメント操作</MenuGroupLabel>
@@ -782,7 +778,7 @@
           </Menu>
 
           <Tooltip>
-            <TooltipTrigger variant="text" color="primary">
+            <TooltipTrigger variant="ghost">
               ツールチップ確認
             </TooltipTrigger>
             <TooltipContent>

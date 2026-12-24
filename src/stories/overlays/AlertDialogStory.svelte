@@ -13,7 +13,7 @@
 </script>
 
 <AlertDialog>
-  <AlertDialogTrigger variant="outline" color="danger">下書きを削除</AlertDialogTrigger>
+  <AlertDialogTrigger variant="danger-outline">下書きを削除</AlertDialogTrigger>
   <AlertDialogContent>
     <AlertDialogHeader>
       <AlertDialogTitle>下書きを削除しますか？</AlertDialogTitle>
@@ -22,10 +22,9 @@
       </AlertDialogDescription>
     </AlertDialogHeader>
     <AlertDialogFooter>
-      <AlertDialogClose variant="outline">編集に戻る</AlertDialogClose>
+      <AlertDialogClose variant="secondary">編集に戻る</AlertDialogClose>
       <AlertDialogClose
-        variant="solid"
-        color="danger"
+        variant="danger"
         value="confirm"
         onclick={() => toast.warning("下書きを削除しました")}
       >

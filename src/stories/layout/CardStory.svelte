@@ -28,8 +28,8 @@
       </p>
     </CardContent>
     <CardFooter>
-      <Button variant="outline" size="sm">詳細を見る</Button>
-      <Button variant="solid" color="primary" size="sm">手続きを開始</Button>
+      <Button variant="secondary" size="sm">詳細を見る</Button>
+      <Button variant="primary" size="sm">手続きを開始</Button>
     </CardFooter>
   </Card>
 </div>

@@ -8,15 +8,11 @@ const meta = {
   argTypes: {
     variant: {
       control: "select",
-      options: ["solid", "subtle", "outline", "text"],
-    },
-    color: {
-      control: "select",
-      options: ["neutral", "primary", "danger"],
+      options: ["primary", "secondary", "subtle", "ghost", "danger", "danger-outline"],
     },
     size: {
       control: "select",
-      options: ["lg", "md", "sm", "icon-lg", "icon", "icon-sm"],
+      options: ["lg", "md", "sm", "xs", "icon-lg", "icon", "icon-sm", "icon-xs"],
     },
     disabled: { control: "boolean" },
     label: { control: "text" },
@@ -28,8 +24,7 @@ type Story = StoryObj<typeof meta>;
 
 export const Playground: Story = {
   args: {
-    variant: "solid",
-    color: "primary",
+    variant: "primary",
     size: "md",
     disabled: false,
     label: "申請する",
@@ -38,8 +33,7 @@ export const Playground: Story = {
 
 export const IconButton: Story = {
   args: {
-    variant: "outline",
-    color: "neutral",
+    variant: "secondary",
     size: "icon",
     disabled: false,
     label: "設定を開く",

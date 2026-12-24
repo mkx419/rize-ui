@@ -6,12 +6,13 @@
 -->
 
 <script module lang="ts">
+  import { buttonVariants } from "#lib/components/button/variants.js";
+
   const BASE_CLASS =
     "relative overflow-hidden rounded-sm border border-neutral-border bg-neutral-bg-subtle/40 text-neutral-fg";
   const HEADER_CLASS =
     "flex items-center justify-between gap-2 border-b border-neutral-border bg-neutral-bg-subtle/70 px-4 py-2";
-  const COPY_BTN_CLASS =
-    "inline-flex h-7 shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-xs border border-neutral-border bg-neutral-bg px-2.5 text-caption font-medium text-neutral-fg-muted transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle hover:text-neutral-fg";
+  const COPY_BTN_CLASS = `${buttonVariants({ variant: "secondary", size: "xs" })} text-neutral-fg-muted hover:text-neutral-fg`;
 </script>
 
 <script lang="ts">

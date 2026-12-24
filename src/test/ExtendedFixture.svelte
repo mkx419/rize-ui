@@ -226,9 +226,9 @@
   </Toolbar>
 
   <ButtonGroup aria-label="表示期間">
-    <Button variant="outline">日</Button>
-    <Button variant="outline">週</Button>
-    <Button variant="outline">月</Button>
+    <Button variant="secondary">日</Button>
+    <Button variant="secondary">週</Button>
+    <Button variant="secondary">月</Button>
   </ButtonGroup>
 
   <AspectRatio ratio={16 / 9}>

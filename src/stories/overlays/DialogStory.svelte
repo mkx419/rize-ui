@@ -20,7 +20,7 @@
 </script>
 
 <Dialog>
-  <DialogTrigger variant="solid" color="primary">モーダルを開く</DialogTrigger>
+  <DialogTrigger variant="primary">モーダルを開く</DialogTrigger>
   <DialogContent {showClose}>
     <DialogHeader>
       <DialogTitle>申請設定の編集</DialogTitle>
@@ -33,8 +33,8 @@
       <Input defaultValue="優先対応案件" />
     </Field>
     <DialogFooter>
-      <DialogClose variant="outline">キャンセル</DialogClose>
-      <DialogClose variant="solid" color="primary">変更を保存</DialogClose>
+      <DialogClose variant="secondary">キャンセル</DialogClose>
+      <DialogClose variant="primary">変更を保存</DialogClose>
     </DialogFooter>
   </DialogContent>
 </Dialog>

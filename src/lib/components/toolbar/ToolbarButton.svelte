@@ -14,8 +14,7 @@
   import { cn } from "#lib/utils.js";
 
   let {
-    variant = "text",
-    color = "neutral",
+    variant = "ghost",
     size = "sm",
     class: className,
     render,
@@ -25,6 +24,6 @@
 
 <UiToolbarButton
   {render}
-  class={render ? className : cn(buttonVariants({ variant, color, size }), className)}
+  class={render ? className : cn(buttonVariants({ variant, size }), className)}
   {...rest}
 />

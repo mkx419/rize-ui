@@ -69,7 +69,7 @@
 ${closeScript}
 
 <DatePicker inputLabel="予約日" showHint bind:value={date} />
-<Button variant="solid" color="primary" onclick={() => toast.success("保存しました")}>
+<Button variant="primary" onclick={() => toast.success("保存しました")}>
   保存する
 </Button>`;
 </script>
@@ -84,8 +84,7 @@ ${closeScript}
     </p>
     <div class="flex flex-wrap items-center gap-2 pt-1">
       <Button
-        variant="solid"
-        color="primary"
+        variant="primary"
         onclick={() =>
           toast.success("rize-ui へようこそ", {
             description: "左のサイドバーから各コンポーネントを試せます。",
@@ -94,7 +93,7 @@ ${closeScript}
         トースト通知を試す
       </Button>
       <Button
-        variant="outline"
+        variant="secondary"
         onclick={() => {
           navigator.clipboard?.writeText(installSnippet);
           toast("インストールコマンドをコピーしました");

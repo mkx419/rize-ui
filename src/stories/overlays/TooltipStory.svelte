@@ -14,7 +14,7 @@
 
 <div class="flex items-center justify-center p-16">
   <Tooltip>
-    <TooltipTrigger variant="outline">ホバーまたはフォーカス</TooltipTrigger>
+    <TooltipTrigger variant="secondary">ホバーまたはフォーカス</TooltipTrigger>
     <TooltipContent {side}>
       キーボードフォーカスおよびホバーで表示されます
     </TooltipContent>

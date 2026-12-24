@@ -18,7 +18,7 @@
 </script>
 
 <Menu onAction={(val) => toast.info(`操作「${val}」を実行しました`)}>
-  <MenuTrigger variant="outline">操作メニュー</MenuTrigger>
+  <MenuTrigger variant="secondary">操作メニュー</MenuTrigger>
   <MenuContent>
     <MenuGroup>
       <MenuGroupLabel>ドキュメント操作</MenuGroupLabel>

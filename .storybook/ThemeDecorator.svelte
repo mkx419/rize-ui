@@ -4,6 +4,7 @@
   import ExternalLink from "@lucide/svelte/icons/external-link";
   import type { Snippet } from "svelte";
 
+  import { buttonVariants } from "#lib/components/button/variants.js";
   import { CodeBlock } from "#lib/components/code-block/index.ts";
   import { Toaster } from "#lib/components/toast/index.ts";
   import { getStoryDocMeta, UI_SDK_DOCS_BASE } from "./story-meta.js";
@@ -88,7 +89,11 @@
             <button
               type="button"
               onclick={copyImport}
-              class="inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-xs border border-neutral-border bg-neutral-bg-subtle/60 px-2.5 font-mono text-caption text-neutral-fg-muted transition-colors hover:border-neutral-border-strong hover:text-neutral-fg"
+              class={buttonVariants({
+                variant: "subtle",
+                size: "xs",
+                class: "font-mono text-neutral-fg-muted hover:text-neutral-fg",
+              })}
               title="import 文をコピー"
             >
               {#if copiedImport}
@@ -105,7 +110,11 @@
                 href={uiSdkUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex h-7 items-center gap-1.5 rounded-xs border border-neutral-border bg-neutral-bg px-2.5 text-caption font-medium text-primary-fg transition-colors hover:border-primary-border hover:bg-primary-bg"
+                class={buttonVariants({
+                  variant: "secondary",
+                  size: "xs",
+                  class: "text-primary-fg hover:border-primary-border hover:bg-primary-bg",
+                })}
               >
                 <span>UI SDK Docs</span>
                 <ExternalLink aria-hidden="true" class="size-3.5" />
