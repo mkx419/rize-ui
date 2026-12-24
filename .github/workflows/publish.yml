@@ -33,14 +33,14 @@ jobs:
             exit 1
           fi
 
+      - name: Build and verify package
+        run: vp run build
+
       - name: Check formatting, lint, and types
         run: vp check
 
       - name: Run svelte-check
         run: vp run check
-
-      - name: Build and verify package
-        run: vp run build
 
       - name: Run tests
         run: vp test --run
