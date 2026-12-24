@@ -41,7 +41,7 @@
 </div>
 
 <style>
-  @layer components {
+  @layer utilities {
     :global(
       [data-slot="button-group"]
         > :is(button, a, [data-slot="button"], [data-slot="toggle"])
