@@ -46,13 +46,13 @@ jobs:
       - name: Run tests
         run: vp test --run
 
-      - name: Publish to npm via OIDC Trusted Publishing
+      - name: Stage publish to npm via OIDC Trusted Publishing
         run: |
           PKG_VERSION="$(node -p "require('./package.json').version")"
           if [[ "$PKG_VERSION" == *-* ]]; then
-            pnpm publish --access public --no-git-checks --provenance --tag next
+            pnpm stage publish --access public --no-git-checks --provenance --tag next
           else
-            pnpm publish --access public --no-git-checks --provenance
+            pnpm stage publish --access public --no-git-checks --provenance
           fi
 
       - name: Create GitHub Release
