@@ -121,7 +121,7 @@ ${closeScript}
         <CardDescription>知覚コントラストを数値検証済み</CardDescription>
       </CardHeader>
       <CardContent class="text-ui text-neutral-fg-muted">
-        ライト・ダーク双方で 100% sRGB ガモット内に収め、本文・補助文・枠線・フォーカスリングのすべてを APCA-W3 基準で設計しています。詳細は左メニューの
+        ライト・ダーク双方で sRGB 色域内に収め、本文・補助文・枠線・フォーカスリングのすべてを APCA-W3 基準で設計しています。詳細は左メニューの
         <strong>Foundations / Color System</strong> をご覧ください。
       </CardContent>
     </Card>
@@ -153,7 +153,7 @@ ${closeScript}
         <CardDescription>WAI-ARIA・キーボード・RTL・エージェント対応</CardDescription>
       </CardHeader>
       <CardContent class="text-ui text-neutral-fg-muted">
-        フォーカス管理・ロービングタブインデックス・スクリーンリーダー読み上げを
+        フォーカス管理・roving tabindex・スクリーンリーダー読み上げを
         <code class="font-mono">@ui-sdk/svelte</code> により標準装備しています。
       </CardContent>
     </Card>

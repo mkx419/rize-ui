@@ -34,7 +34,7 @@
     },
     {
       name: "Primary Subtle",
-      sample: "主要サトル表現 (primary-fg / primary-bg)",
+      sample: "Subtle 表現 (primary-fg / primary-bg)",
       boxClass: "bg-primary-bg text-primary-fg border-primary-border/30",
       lightLc: "Lc +77.8",
       darkLc: "Lc -73.0",
@@ -111,7 +111,7 @@
     <div class="flex flex-wrap gap-2">
       <Badge color="primary">OKLCH</Badge>
       <Badge color="success">APCA-W3 検証済</Badge>
-      <Badge color="info">100% sRGB ガモット内</Badge>
+      <Badge color="info">100% sRGB</Badge>
     </div>
     <h1 class="text-heading font-bold">カラーシステム &amp; APCA-W3 設計根拠</h1>
     <p class="text-ui text-neutral-fg-muted">
