@@ -22,8 +22,10 @@
   );
   const fullTemplate = $derived(
     meta
-      ? `<script lang="ts">\n  ${meta.importPath}\n</` +
-          `script>\n\n${meta.template}`
+      ? `<script lang="ts">\n${meta.importPath
+          .split("\n")
+          .map((line) => `  ${line}`)
+          .join("\n")}\n</` + `script>\n\n${meta.template}`
       : "",
   );
 
@@ -46,7 +48,19 @@
   async function copyImport() {
     if (!meta) return;
     try {
-      await navigator.clipboard?.writeText(meta.importPath);
+      if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(meta.importPath);
+      } else if (typeof document !== "undefined") {
+        const area = document.createElement("textarea");
+        area.value = meta.importPath;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.append(area);
+        area.select();
+        document.execCommand("copy");
+        area.remove();
+      }
       copiedImport = true;
       if (copyTimer !== undefined) clearTimeout(copyTimer);
       copyTimer = setTimeout(() => {

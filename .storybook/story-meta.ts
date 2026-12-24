@@ -93,7 +93,7 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
     template: `<Kbd>Ctrl</Kbd> + <Kbd>K</Kbd>`,
   },
   "Data Display/Meter": {
-    summary: "しきい値（low / high / optimum）と未到達ハッチングトラックを備えたメーター。",
+    summary: "しきい値（low / high / optimum）表示を備えたメーター。",
     importPath:
       'import { Meter, MeterIndicator, MeterLabel, MeterTrack, MeterValue } from "@mkx419/rize-ui/meter";',
     uiSdkSlug: "meter",
@@ -104,7 +104,7 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
 </Meter>`,
   },
   "Data Display/Skeleton": {
-    summary: "極細 -45度ハッチングで読み込み中のプレースホルダーを示すスケルトン。",
+    summary: "読み込み中のプレースホルダーを示すスケルトン。",
     importPath: 'import { Skeleton } from "@mkx419/rize-ui/skeleton";',
     template: `<Skeleton class="h-4 w-48" />`,
   },
@@ -152,7 +152,7 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
 </Alert>`,
   },
   "Feedback/Progress": {
-    summary: "確定値・不確定状態と未到達ハッチングトラックを備えたプログレスバー。",
+    summary: "確定値・不確定状態に対応するプログレスバー。",
     importPath:
       'import { Progress, ProgressIndicator, ProgressLabel, ProgressTrack, ProgressValue } from "@mkx419/rize-ui/progress";',
     uiSdkSlug: "progress",
@@ -169,7 +169,10 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   },
   "Feedback/Toast": {
     summary: "ルートに <Toaster /> を配置し toast() 関数で呼び出す通知システム。",
-    importPath: 'import { Toaster, toast } from "@mkx419/rize-ui/toast";',
+    importPath: [
+      'import { Button } from "@mkx419/rize-ui/button";',
+      'import { Toaster, toast } from "@mkx419/rize-ui/toast";',
+    ].join("\n"),
     uiSdkSlug: "toast",
     template: `<Toaster />
 <Button onclick={() => toast.success("保存しました")}>通知を表示</Button>`,
@@ -198,7 +201,10 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   },
   "Forms/Checkbox": {
     summary: "単体およびグループ選択・不確定状態に対応するチェックボックス。",
-    importPath: 'import { Checkbox, CheckboxGroup } from "@mkx419/rize-ui/checkbox";',
+    importPath: [
+      'import { Checkbox } from "@mkx419/rize-ui/checkbox";',
+      'import { Label } from "@mkx419/rize-ui/label";',
+    ].join("\n"),
     uiSdkSlug: "checkbox",
     template: `<Label>
   <Checkbox bind:checked />
@@ -247,8 +253,10 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   "Forms/Field": {
     summary:
       "ラベル・必須/任意バッジ・補足文・バリデーションエラーを関連付けるフィールドラッパー。",
-    importPath:
+    importPath: [
       'import { Field, FieldDescription, FieldError, FieldLabel } from "@mkx419/rize-ui/field";',
+      'import { Input } from "@mkx419/rize-ui/input";',
+    ].join("\n"),
     uiSdkSlug: "field",
     template: `<Field name="email">
   <FieldLabel requirement="required">メールアドレス</FieldLabel>
@@ -260,11 +268,15 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   "Forms/FileInput": {
     summary: "ドラッグ＆ドロップ対応のドロップゾーンとファイル一覧を備えたファイル入力。",
     importPath:
-      'import { FileInput, FileInputDropzone, FileInputList } from "@mkx419/rize-ui/file-input";',
+      'import { FileInput, FileInputDropzone, FileInputItem, FileInputList } from "@mkx419/rize-ui/file-input";',
     uiSdkSlug: "file-input",
-    template: `<FileInput bind:value>
+    template: `<FileInput bind:value={files}>
   <FileInputDropzone>ファイルをドロップまたは選択</FileInputDropzone>
-  <FileInputList />
+  <FileInputList>
+    {#each files as file, index (file.name + file.size)}
+      <FileInputItem {file} {index} />
+    {/each}
+  </FileInputList>
 </FileInput>`,
   },
   "Forms/Input": {
@@ -275,7 +287,10 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   },
   "Forms/Label": {
     summary: "Checkbox / Radio / Switch などのコントロールと組み合わせるインラインラベル。",
-    importPath: 'import { Label } from "@mkx419/rize-ui/label";',
+    importPath: [
+      'import { Checkbox } from "@mkx419/rize-ui/checkbox";',
+      'import { Label } from "@mkx419/rize-ui/label";',
+    ].join("\n"),
     uiSdkSlug: "label",
     template: `<Label>
   <Checkbox />
@@ -309,7 +324,7 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
     importPath:
       'import { OTPInput, OTPInputGroup, OTPInputSlot } from "@mkx419/rize-ui/otp-input";',
     uiSdkSlug: "otp-input",
-    template: `<OTPInput length={6} bind:value>
+    template: `<OTPInput maxLength={6} bind:value>
   <OTPInputGroup>
     {#each [0, 1, 2, 3, 4, 5] as index (index)}
       <OTPInputSlot {index} />
@@ -329,7 +344,10 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   },
   "Forms/Radio": {
     summary: "矢印キー移動とフォーム送信に対応するラジオボタン＆グループ。",
-    importPath: 'import { Radio, RadioGroup } from "@mkx419/rize-ui/radio";',
+    importPath: [
+      'import { Label } from "@mkx419/rize-ui/label";',
+      'import { Radio, RadioGroup } from "@mkx419/rize-ui/radio";',
+    ].join("\n"),
     uiSdkSlug: "radio",
     template: `<RadioGroup name="contact" bind:value>
   <Label><Radio value="email" />メール</Label>
@@ -372,7 +390,10 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   },
   "Forms/Switch": {
     summary: "設定の有効／無効を切り替えるスイッチ。",
-    importPath: 'import { Switch } from "@mkx419/rize-ui/switch";',
+    importPath: [
+      'import { Label } from "@mkx419/rize-ui/label";',
+      'import { Switch } from "@mkx419/rize-ui/switch";',
+    ].join("\n"),
     uiSdkSlug: "switch",
     template: `<Label>
   <Switch bind:checked />
@@ -490,7 +511,10 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   },
   "Navigation/Menubar": {
     summary: "複数メニューを水平に連結し矢印キーで横断できるメニューバー。",
-    importPath: 'import { Menubar } from "@mkx419/rize-ui/menubar";',
+    importPath: [
+      'import { Menu, MenuContent, MenuItem, MenuTrigger } from "@mkx419/rize-ui/menu";',
+      'import { Menubar } from "@mkx419/rize-ui/menubar";',
+    ].join("\n"),
     uiSdkSlug: "menubar",
     template: `<Menubar aria-label="アプリケーションメニュー">
   <Menu>
@@ -520,7 +544,7 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
     importPath:
       'import { Pagination, PaginationItem, PaginationLink, PaginationList, PaginationNext, PaginationPrevious } from "@mkx419/rize-ui/pagination";',
     uiSdkSlug: "pagination",
-    template: `<Pagination count={8} bind:page>
+    template: `<Pagination pageCount={8} bind:page>
   <PaginationList>
     <PaginationItem><PaginationPrevious /></PaginationItem>
     <PaginationItem><PaginationLink page={1}>1</PaginationLink></PaginationItem>
@@ -547,7 +571,7 @@ const RAW_META: Record<string, Omit<StoryDocMeta, "name" | "category">> = {
   },
   "Navigation/Tabs": {
     summary:
-      "非アクティブ側の沈んだハッチングトラックと、白抜き・太字・上辺 2px プライマリ線のアクティブタブで構成するタブ。",
+      "非アクティブ側のサブトル背景トラックと、白抜き・上辺 2px プライマリ線のアクティブタブで構成するタブ。",
     importPath: 'import { Tabs, TabsList, TabsPanel, TabsTab } from "@mkx419/rize-ui/tabs";',
     uiSdkSlug: "tabs",
     template: `<Tabs defaultValue="overview">

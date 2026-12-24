@@ -80,7 +80,7 @@ ${closeScript}
     <p class="text-body text-neutral-fg-muted">
       <strong>@ui-sdk/svelte</strong> を土台に、<strong>shadcn/ui</strong> と
       <strong>デジタル庁デザインシステム（DADS）</strong>
-      の設計思想を取り入れた汎用 Svelte 5 コンポーネントライブラリです。上部のツールバーからライト／ダークモードを切り替えながら全 62 種の UI コンポーネントとカラーシステムを確認できます。
+      の設計思想を取り入れた汎用 Svelte 5 コンポーネントライブラリです。上部のツールバーからライト／ダークモードを切り替えながら全 63 種の UI コンポーネントとカラーシステムを確認できます。
     </p>
     <div class="flex flex-wrap items-center gap-2 pt-1">
       <Button
@@ -191,7 +191,7 @@ ${closeScript}
   </section>
 
   <section class="flex flex-col gap-4">
-    <h2 class="text-heading font-bold text-neutral-fg">コンポーネント一覧（全 62 UI + Head）</h2>
+    <h2 class="text-heading font-bold text-neutral-fg">コンポーネント一覧（全 63 UI + Head）</h2>
     <div class="overflow-hidden rounded-sm border border-neutral-border">
       <table class="w-full border-collapse text-start text-ui">
         <thead class="border-b border-neutral-border bg-neutral-bg-subtle">
