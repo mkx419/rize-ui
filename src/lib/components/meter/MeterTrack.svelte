@@ -7,7 +7,9 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "relative h-2.5 w-full overflow-hidden rounded-xs border border-neutral-border bg-neutral-bg-subtle";
+  import { BAR_TRACK } from "#lib/internal/styles.js";
+
+  const BASE_CLASS = BAR_TRACK;
 </script>
 
 <script lang="ts">

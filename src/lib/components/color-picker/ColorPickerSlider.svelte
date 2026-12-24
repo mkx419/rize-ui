@@ -7,7 +7,10 @@
 -->
 
 <script module lang="ts">
+  import { COLOR_PICKER_THUMB } from "./styles.js";
+
   const BASE_CLASS = "relative h-3.5 w-full cursor-pointer touch-none rounded-xs border border-neutral-border";
+  const THUMB_CLASS = `top-1/2 -translate-y-1/2 ${COLOR_PICKER_THUMB}`;
 </script>
 
 <script lang="ts">
@@ -46,7 +49,7 @@
     {:else}
       <UiColorPickerSliderThumb
         style="background: var(--color-picker-color)"
-        class="top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white ring-1 ring-black/40"
+        class={THUMB_CLASS}
       />
     {/if}
   {/snippet}

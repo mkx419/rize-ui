@@ -7,7 +7,9 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "text-heading font-bold text-neutral-fg";
+  import { MODAL_TITLE } from "#lib/internal/styles.js";
+
+  const BASE_CLASS = MODAL_TITLE;
 </script>
 
 <script lang="ts">

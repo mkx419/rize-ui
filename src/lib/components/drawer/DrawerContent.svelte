@@ -7,6 +7,8 @@
 -->
 
 <script module lang="ts">
+  import { MODAL_CLOSE_BTN } from "#lib/internal/styles.js";
+
   const BASE_CLASS = "flex flex-col gap-4 bg-neutral-bg-elevated p-6 text-neutral-fg data-[side=right]:h-dvh data-[side=right]:w-95 data-[side=right]:max-w-[90vw] data-[side=right]:rounded-s-sm data-[side=right]:border-s data-[side=right]:border-neutral-border-strong data-[side=left]:h-dvh data-[side=left]:w-95 data-[side=left]:max-w-[90vw] data-[side=left]:rounded-e-sm data-[side=left]:border-e data-[side=left]:border-neutral-border-strong data-[side=bottom]:max-h-[85dvh] data-[side=bottom]:w-full data-[side=bottom]:rounded-t-sm data-[side=bottom]:border-t data-[side=bottom]:border-neutral-border-strong data-[side=top]:max-h-[85dvh] data-[side=top]:w-full data-[side=top]:rounded-b-sm data-[side=top]:border-b data-[side=top]:border-neutral-border-strong";
 </script>
 
@@ -46,10 +48,7 @@
     {/if}
     {@render userChildren?.(state)}
     {#if showClose}
-      <UiDrawerClose
-        aria-label="ドロワーを閉じる"
-        class="absolute top-4 end-4 inline-flex size-8 cursor-pointer items-center justify-center rounded-xs text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg"
-      >
+      <UiDrawerClose aria-label="ドロワーを閉じる" class={MODAL_CLOSE_BTN}>
         <X aria-hidden="true" class="size-4" />
       </UiDrawerClose>
     {/if}

@@ -7,7 +7,9 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "flex flex-col gap-1.5 pe-8";
+  import { MODAL_HEADER } from "#lib/internal/styles.js";
+
+  const BASE_CLASS = MODAL_HEADER;
 </script>
 
 <script lang="ts">

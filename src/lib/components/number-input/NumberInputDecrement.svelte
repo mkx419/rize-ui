@@ -7,9 +7,9 @@
 -->
 
 <script module lang="ts">
-  import { DISABLED_INTERACTIVE } from "#lib/internal/styles.js";
+  import { NUMBER_STEP_BTN } from "./styles.js";
 
-  const BASE_CLASS = `inline-flex w-9 shrink-0 cursor-pointer items-center justify-center border-e border-neutral-border text-neutral-fg transition-colors hover:bg-neutral-bg-subtle ${DISABLED_INTERACTIVE}`;
+  const BASE_CLASS = `border-e ${NUMBER_STEP_BTN}`;
 </script>
 
 <script lang="ts">

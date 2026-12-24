@@ -7,7 +7,9 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "mb-1.5 block text-ui font-bold text-neutral-fg";
+  import { FIELD_LABEL_BLOCK } from "#lib/internal/styles.js";
+
+  const BASE_CLASS = FIELD_LABEL_BLOCK;
 </script>
 
 <script lang="ts">

@@ -52,6 +52,9 @@ export const TEXT_INPUT_BOX =
 export const COMPOSITE_INPUT_FOCUS =
   "has-[:focus-visible]:border-primary-border has-[:focus-visible]:outline-[2.5px] has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-focus-ring has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-neutral-bg";
 
+export const COMPOSITE_INPUT_FOCUS_INPUT =
+  "has-[input:focus-visible]:border-primary-border has-[input:focus-visible]:outline-[2.5px] has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-focus-ring has-[input:focus-visible]:ring-2 has-[input:focus-visible]:ring-neutral-bg";
+
 export const COMPOSITE_INPUT_BOX =
   "inline-flex min-h-10 items-center rounded-xs border border-neutral-border-strong bg-neutral-bg px-3 text-ui text-neutral-fg transition-colors hover:border-neutral-fg data-invalid:not-data-disabled:border-danger-border " +
   DISABLED_CONTROL +
@@ -59,6 +62,28 @@ export const COMPOSITE_INPUT_BOX =
   IN_DISABLED_CONTROL +
   " " +
   COMPOSITE_INPUT_FOCUS;
+
+export const FIELD_LABEL_BLOCK = "mb-1.5 block text-ui font-bold text-neutral-fg";
+
+export const BAR_TRACK =
+  "relative h-2.5 w-full overflow-hidden rounded-xs border border-neutral-border bg-neutral-bg-subtle";
+
+export const MODAL_BACKDROP =
+  "fixed inset-0 bg-overlay-backdrop transition-opacity duration-200 data-starting-style:opacity-0 data-ending-style:opacity-0 data-ending-style:duration-150 motion-reduce:transition-none";
+
+export const MODAL_CONTENT =
+  "fixed inset-0 m-auto flex h-fit max-h-[calc(100dvh-32px)] flex-col gap-4 overflow-y-auto rounded-sm border border-neutral-border-strong bg-neutral-bg-elevated p-6 text-neutral-fg transition-[opacity,scale,translate] duration-200 ease-out motion-reduce:transition-none data-starting-style:translate-y-2 data-starting-style:scale-96 data-starting-style:opacity-0 data-ending-style:translate-y-2 data-ending-style:scale-96 data-ending-style:opacity-0 data-ending-style:duration-150";
+
+export const MODAL_CLOSE_BTN =
+  "absolute top-4 end-4 inline-flex size-8 cursor-pointer items-center justify-center rounded-xs text-neutral-fg-muted transition-colors hover:bg-neutral-bg-subtle hover:text-neutral-fg";
+
+export const MODAL_HEADER = "flex flex-col gap-1.5 pe-8";
+
+export const MODAL_TITLE = "text-heading font-bold text-neutral-fg";
+
+export const MODAL_DESCRIPTION = "text-ui text-neutral-fg-muted";
+
+export const MODAL_FOOTER = "flex flex-wrap items-center justify-end gap-2 pt-1";
 
 export const CALENDAR_NAV_BTN =
   "inline-flex size-8 cursor-pointer items-center justify-center rounded-xs border border-transparent text-neutral-fg transition-colors hover:bg-neutral-bg-subtle " +

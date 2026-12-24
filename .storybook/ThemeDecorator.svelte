@@ -7,6 +7,7 @@
   import { buttonVariants } from "#lib/components/button/variants.js";
   import { CodeBlock } from "#lib/components/code-block/index.ts";
   import { Toaster } from "#lib/components/toast/index.ts";
+  import { copyToClipboard } from "#lib/internal/clipboard.js";
   import { getStoryDocMeta, UI_SDK_DOCS_BASE } from "./story-meta.js";
 
   interface Props {
@@ -48,28 +49,13 @@
 
   async function copyImport() {
     if (!meta) return;
-    try {
-      if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(meta.importPath);
-      } else if (typeof document !== "undefined") {
-        const area = document.createElement("textarea");
-        area.value = meta.importPath;
-        area.setAttribute("readonly", "");
-        area.style.position = "fixed";
-        area.style.opacity = "0";
-        document.body.append(area);
-        area.select();
-        document.execCommand("copy");
-        area.remove();
-      }
-      copiedImport = true;
-      if (copyTimer !== undefined) clearTimeout(copyTimer);
-      copyTimer = setTimeout(() => {
-        copiedImport = false;
-      }, 1800);
-    } catch {
+    const ok = await copyToClipboard(meta.importPath);
+    copiedImport = ok;
+    if (!ok) return;
+    if (copyTimer !== undefined) clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => {
       copiedImport = false;
-    }
+    }, 1800);
   }
 </script>
 

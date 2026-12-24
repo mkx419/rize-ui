@@ -20,6 +20,7 @@
   import Copy from "@lucide/svelte/icons/copy";
   import type { HTMLAttributes } from "svelte/elements";
 
+  import { copyToClipboard } from "#lib/internal/clipboard.js";
   import { cn } from "#lib/utils.js";
   import {
     DEFAULT_CODE_THEMES,
@@ -100,29 +101,14 @@
   });
 
   async function handleCopy() {
-    try {
-      if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(trimmedCode);
-      } else if (typeof document !== "undefined") {
-        const area = document.createElement("textarea");
-        area.value = trimmedCode;
-        area.setAttribute("readonly", "");
-        area.style.position = "fixed";
-        area.style.opacity = "0";
-        document.body.append(area);
-        area.select();
-        document.execCommand("copy");
-        area.remove();
-      }
-      copied = true;
-      onCopy?.(trimmedCode);
-      if (copyTimer !== undefined) clearTimeout(copyTimer);
-      copyTimer = setTimeout(() => {
-        copied = false;
-      }, 2000);
-    } catch {
+    const ok = await copyToClipboard(trimmedCode);
+    copied = ok;
+    if (!ok) return;
+    onCopy?.(trimmedCode);
+    if (copyTimer !== undefined) clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => {
       copied = false;
-    }
+    }, 2000);
   }
 </script>
 

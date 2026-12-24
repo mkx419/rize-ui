@@ -7,9 +7,12 @@
 -->
 
 <script module lang="ts">
-  import { DISABLED_SURFACE } from "#lib/internal/styles.js";
+  import {
+    COMPOSITE_INPUT_FOCUS_INPUT,
+    DISABLED_SURFACE,
+  } from "#lib/internal/styles.js";
 
-  const BASE_CLASS = `inline-flex min-h-10 items-stretch overflow-hidden rounded-xs border border-neutral-border-strong bg-neutral-bg transition-colors hover:border-neutral-fg has-[input:focus-visible]:border-primary-border has-[input:focus-visible]:outline-[2.5px] has-[input:focus-visible]:outline-offset-2 has-[input:focus-visible]:outline-focus-ring has-[input:focus-visible]:ring-2 has-[input:focus-visible]:ring-neutral-bg data-invalid:not-data-disabled:border-danger-border ${DISABLED_SURFACE} data-disabled:hover:border-neutral-fg-disabled`;
+  const BASE_CLASS = `inline-flex min-h-10 items-stretch overflow-hidden rounded-xs border border-neutral-border-strong bg-neutral-bg transition-colors hover:border-neutral-fg ${COMPOSITE_INPUT_FOCUS_INPUT} data-invalid:not-data-disabled:border-danger-border ${DISABLED_SURFACE} data-disabled:hover:border-neutral-fg-disabled`;
 </script>
 
 <script lang="ts">

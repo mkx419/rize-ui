@@ -11,6 +11,7 @@
   import { CodeBlock } from "#lib/components/code-block/index.ts";
   import { Separator } from "#lib/components/separator/index.ts";
   import { toast } from "#lib/components/toast/index.ts";
+  import { copyToClipboard } from "#lib/internal/clipboard.js";
 
   const categories = [
     {
@@ -94,9 +95,10 @@ ${closeScript}
       </Button>
       <Button
         variant="secondary"
-        onclick={() => {
-          navigator.clipboard?.writeText(installSnippet);
-          toast("インストールコマンドをコピーしました");
+        onclick={async () => {
+          if (await copyToClipboard(installSnippet)) {
+            toast("インストールコマンドをコピーしました");
+          }
         }}
       >
         インストールコマンドをコピー

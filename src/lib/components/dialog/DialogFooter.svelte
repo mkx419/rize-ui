@@ -7,7 +7,9 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "flex flex-wrap items-center justify-end gap-2 pt-1";
+  import { MODAL_FOOTER } from "#lib/internal/styles.js";
+
+  const BASE_CLASS = MODAL_FOOTER;
 </script>
 
 <script lang="ts">

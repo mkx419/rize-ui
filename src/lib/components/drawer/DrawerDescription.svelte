@@ -7,7 +7,9 @@
 -->
 
 <script module lang="ts">
-  const BASE_CLASS = "text-ui text-neutral-fg-muted";
+  import { MODAL_DESCRIPTION } from "#lib/internal/styles.js";
+
+  const BASE_CLASS = MODAL_DESCRIPTION;
 </script>
 
 <script lang="ts">

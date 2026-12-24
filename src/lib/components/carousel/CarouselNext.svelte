@@ -7,9 +7,9 @@
 -->
 
 <script module lang="ts">
-  import { DISABLED_INTERACTIVE } from "#lib/internal/styles.js";
+  import { CAROUSEL_NAV_BTN } from "./styles.js";
 
-  const BASE_CLASS = `inline-flex size-9 cursor-pointer items-center justify-center rounded-xs border border-neutral-border-strong bg-neutral-bg-elevated text-neutral-fg transition-colors hover:bg-neutral-bg-subtle ${DISABLED_INTERACTIVE}`;
+  const BASE_CLASS = CAROUSEL_NAV_BTN;
 </script>
 
 <script lang="ts">
