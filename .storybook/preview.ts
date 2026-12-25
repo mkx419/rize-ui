@@ -28,6 +28,8 @@ const preview: Preview = {
       props: {
         theme: context.globals.theme === "dark" ? "dark" : "light",
         storyTitle: context.title,
+        storyName: context.name,
+        storyArgs: context.args,
       },
     }),
   ],

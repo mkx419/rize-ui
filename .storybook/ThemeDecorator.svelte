@@ -6,29 +6,36 @@
 
   import { buttonVariants } from "#lib/components/button/variants.js";
   import { CodeBlock } from "#lib/components/code-block/index.ts";
+  import {
+    SegmentedControl,
+    SegmentedControlItem,
+  } from "#lib/components/segmented-control/index.ts";
   import { Toaster } from "#lib/components/toast/index.ts";
   import { copyToClipboard } from "#lib/internal/clipboard.js";
   import { getStoryDocMeta, UI_SDK_DOCS_BASE } from "./story-meta.js";
+  import { getStorySource } from "./story-source.js";
 
   interface Props {
     theme?: "light" | "dark";
     storyTitle?: string;
+    storyName?: string;
+    storyArgs?: Record<string, unknown>;
     children?: Snippet;
   }
 
-  let { theme = "light", storyTitle, children }: Props = $props();
+  let { theme = "light", storyTitle, storyName, storyArgs, children }: Props = $props();
 
-  const meta = $derived(getStoryDocMeta(storyTitle));
+  const meta = $derived(
+    getStoryDocMeta(storyTitle, { storyName, args: storyArgs }),
+  );
+  const storySource = $derived(getStorySource(storyTitle));
   const uiSdkUrl = $derived(
     meta?.uiSdkSlug ? `${UI_SDK_DOCS_BASE}/${meta.uiSdkSlug}` : undefined,
   );
-  const fullTemplate = $derived(
-    meta
-      ? `<script lang="ts">\n${meta.importPath
-          .split("\n")
-          .map((line) => `  ${line}`)
-          .join("\n")}\n</` + `script>\n\n${meta.template}`
-      : "",
+
+  let codeTab = $state<string | null>("template");
+  const activeCode = $derived(
+    codeTab === "source" && storySource ? storySource : (meta?.code ?? ""),
   );
 
   let copiedImport = $state(false);
@@ -76,7 +83,7 @@
               type="button"
               onclick={copyImport}
               class={buttonVariants({
-                variant: "subtle",
+                variant: "secondary",
                 size: "xs",
                 class: "font-mono text-neutral-fg-muted hover:text-neutral-fg",
               })}
@@ -117,13 +124,22 @@
       </section>
 
       <section
-        aria-label="最小テンプレート"
+        aria-label="コード例"
         class="flex flex-col gap-2 border-t border-neutral-border pt-4"
       >
-        <h2 class="text-caption font-bold text-neutral-fg-muted">
-          最小テンプレート
-        </h2>
-        <CodeBlock code={fullTemplate} lang="svelte" />
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="text-caption font-bold text-neutral-fg-muted">
+            {codeTab === "source" ? "このストーリーのコード" : "最小テンプレート"}
+          </h2>
+
+          {#if storySource}
+            <SegmentedControl aria-label="コード表示切替" bind:value={codeTab}>
+              <SegmentedControlItem value="template">最小テンプレート</SegmentedControlItem>
+              <SegmentedControlItem value="source">ストーリー全文</SegmentedControlItem>
+            </SegmentedControl>
+          {/if}
+        </div>
+        <CodeBlock code={activeCode} lang="svelte" />
       </section>
     </div>
   {:else}
