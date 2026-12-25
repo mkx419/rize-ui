@@ -105,6 +105,15 @@ vp run build          # 静的ビルド + svelte-package + publint
 vp run build-storybook # Storybook 静的ビルド (storybook-static/)
 ```
 
+## 謝辞
+
+rize-ui は以下のプロジェクトの設計思想・基盤に大きく支えられています。開発・公開されている皆様に感謝いたします。
+
+- [shadcn/ui](https://ui.shadcn.com/) — コンポーザブルなコンポーネント設計と API・ドキュメント構成
+- [デジタル庁デザインシステム（DADS）](https://design.digital.go.jp/) — 日本語タイポグラフィ・フォーカス視認性・アクセシビリティ指針
+- [UI SDK](https://ui-sdk.dev/) (`@ui-sdk/svelte`) — WAI-ARIA・キーボード操作・フォーカス管理・エージェント対応のヘッドレス基盤
+- [Lucide](https://lucide.dev/) — 内蔵アイコンセット
+
 ## ライセンス
 
 [MIT](./LICENSE)
