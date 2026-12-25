@@ -161,18 +161,20 @@
       transition: none;
     }
 
+    @media (prefers-reduced-motion: reduce) {
+      :global([data-slot="toast"]) {
+        transition-property: opacity;
+      }
+    }
+  }
+
+  @layer utilities {
     :global([data-slot="toast"]:not([data-type="success"]) [data-show="success"]),
     :global([data-slot="toast"]:not([data-type="info"]) [data-show="info"]),
     :global([data-slot="toast"]:not([data-type="warning"]) [data-show="warning"]),
     :global([data-slot="toast"]:not([data-type="error"]) [data-show="error"]),
     :global([data-slot="toast"]:not([data-type="loading"]) [data-show="loading"]) {
       display: none;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      :global([data-slot="toast"]) {
-        transition-property: opacity;
-      }
     }
   }
 </style>

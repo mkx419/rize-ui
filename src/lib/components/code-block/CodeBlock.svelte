@@ -191,52 +191,56 @@
 </div>
 
 <style>
-  @layer components {
-    .body :global(.shiki) {
-      margin: 0;
-      overflow-x: auto;
-      background-color: transparent !important;
-      padding: 1rem;
-      font-family: var(--font-mono);
-      font-size: var(--text-ui);
-      line-height: 1.65;
-      tab-size: 2;
-    }
+  .body :global(.shiki) {
+    margin: 0;
+    overflow-x: auto;
+    background-color: transparent !important;
+    padding: 0.875rem 1rem;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    line-height: 1.65;
+    tab-size: 2;
+  }
 
-    .body[data-floating-copy] :global(.shiki) {
-      padding-inline-end: 6.25rem;
-    }
+  .body[data-line-numbers] :global(.shiki) {
+    padding-inline-start: 0.5rem;
+  }
 
-    .body :global(.shiki),
-    .body :global(.shiki span) {
-      color: var(--shiki-light, var(--neutral-fg));
-    }
+  .body[data-floating-copy] :global(.shiki) {
+    padding-inline-end: 6.25rem;
+  }
 
-    :global(.dark) .body :global(.shiki),
-    :global(.dark) .body :global(.shiki span) {
-      color: var(--shiki-dark, var(--neutral-fg));
-    }
+  .body :global(.shiki),
+  .body :global(.shiki span) {
+    color: var(--shiki-light, var(--neutral-fg));
+  }
 
-    .body :global(.shiki code) {
-      display: block;
-      min-width: max-content;
-      font-family: inherit;
-    }
+  :global(.dark) .body :global(.shiki),
+  :global(.dark) .body :global(.shiki span) {
+    color: var(--shiki-dark, var(--neutral-fg));
+  }
 
-    .body[data-line-numbers] :global(.shiki code) {
-      counter-reset: rize-code-line;
-    }
+  .body :global(.shiki code) {
+    display: block;
+    min-width: max-content;
+    font-family: inherit;
+  }
 
-    .body[data-line-numbers] :global(.shiki .line::before) {
-      counter-increment: rize-code-line;
-      content: counter(rize-code-line);
-      display: inline-block;
-      width: 2rem;
-      margin-inline-end: 1rem;
-      text-align: end;
-      color: var(--neutral-fg-disabled);
-      font-variant-numeric: tabular-nums;
-      user-select: none;
-    }
+  .body[data-line-numbers] :global(.shiki code) {
+    counter-reset: rize-code-line;
+  }
+
+  .body[data-line-numbers] :global(.shiki .line::before) {
+    counter-increment: rize-code-line;
+    content: counter(rize-code-line);
+    display: inline-block;
+    width: 2.5rem;
+    padding-inline-end: 0.875rem;
+    margin-inline-end: 1.25rem;
+    border-inline-end: 1px solid var(--neutral-border);
+    text-align: end;
+    color: var(--neutral-fg-disabled);
+    font-variant-numeric: tabular-nums;
+    user-select: none;
   }
 </style>
