@@ -3,12 +3,12 @@
 
   interface Props {
     size?: "sm" | "md" | "lg";
-    precision?: 1 | 0.5;
+    step?: 1 | 0.5;
     disabled?: boolean;
   }
 
-  let { size = "md", precision = 1, disabled = false }: Props = $props();
-  let value = $state<number>(3.5);
+  let { size = "md", step = 1, disabled = false }: Props = $props();
+  let value = $derived<number | null>(step === 0.5 ? 3.5 : 3);
 </script>
 
 <div class="flex flex-col items-start gap-2">
@@ -17,9 +17,11 @@
     aria-label="サービス満足度"
     max={5}
     {size}
-    {precision}
+    {step}
     {disabled}
     bind:value
   />
-  <p class="font-mono text-caption text-neutral-fg-muted">評価: {value} / 5</p>
+  <p class="font-mono text-caption text-neutral-fg-muted">
+    評価: {value ?? 0} / 5
+  </p>
 </div>

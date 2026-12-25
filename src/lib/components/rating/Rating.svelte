@@ -41,34 +41,37 @@
     size?: "sm" | "md" | "lg";
   }
 
+  const defaultValueLabel = (score: number, max: number) => `${max}段階中${score}`;
+
   let {
     value = $bindable(),
     size = "md",
+    getValueLabel = defaultValueLabel,
     class: className,
     children: userChildren,
     ...rest
   }: RatingProps = $props();
 </script>
 
-<UiRating bind:value class={cn(rating(), className)} {...rest}>
+<UiRating bind:value {getValueLabel} class={cn(rating(), className)} {...rest}>
   {#snippet children(state)}
     {#if userChildren}
       {@render userChildren(state)}
     {:else}
       <UiRatingItem
-        class="relative inline-flex cursor-pointer items-center justify-center rounded-xs text-neutral-border-strong transition-transform hover:scale-110 data-filled:not-data-disabled:text-warning-solid data-partial:not-data-disabled:text-warning-solid data-disabled:pointer-events-none data-disabled:text-neutral-fg-disabled motion-reduce:transition-none"
+        class="relative inline-flex cursor-pointer items-center justify-center rounded-xs text-neutral-border-strong transition-transform hover:scale-110 data-filled:not-data-disabled:text-warning-solid data-partial:not-data-disabled:text-warning-solid data-disabled:pointer-events-none data-disabled:text-neutral-fg-disabled data-readonly:cursor-default [&>[data-slot=rating-radio]]:cursor-pointer [&>[data-slot=rating-radio]]:rounded-xs data-disabled:[&>[data-slot=rating-radio]]:cursor-not-allowed data-readonly:[&>[data-slot=rating-radio]]:cursor-default motion-reduce:transition-none"
       >
         {#snippet children(itemState)}
           <span class="relative inline-flex">
             <Star aria-hidden="true" class={starSize({ size })} />
             {#if itemState.fill > 0}
               <span
-                class="pointer-events-none absolute inset-0 overflow-hidden text-warning-solid in-data-disabled:text-neutral-fg-disabled"
+                class="pointer-events-none absolute inset-y-0 start-0 overflow-hidden text-warning-solid in-data-disabled:text-neutral-fg-disabled"
                 style={`width: ${itemState.fill * 100}%`}
               >
                 <Star
                   aria-hidden="true"
-                  class={cn(starSize({ size }), "fill-current")}
+                  class={cn(starSize({ size }), "max-w-none fill-current")}
                 />
               </span>
             {/if}
