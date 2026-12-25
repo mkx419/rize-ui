@@ -19,7 +19,7 @@ import { Button } from "@mkx419/rize-ui/button";
 - **Do**: 破壊的操作の確認ボタンには Danger、一覧やツールバー上の削除トリガーには Danger Outline を使う。
 - **Do**: アイコンのみのボタン（size="icon*"）には必ず aria-label でアクセシブル名を付与する。
 - **Don't**: 同じ重要度に見せたい補助ボタンを複数すべて Primary にしない。
-- **Don't**: リンク遷移（ページ移動）に Button を使わず、意味に応じて <a> 要素を使う。
+- **Don't**: リンク遷移（ページ移動）には Button を使わず、意味に応じて <a> 要素を使う。
 
 | Prop | Type | Default | Description |
 | ---- | ---- | ------- | ----------- |
@@ -657,7 +657,7 @@ import { DatePicker, DatePickerClear, DatePickerContent, DatePickerHint, DatePic
 - **Do**: inputLabel で入力欄の名前を明示し、必要に応じて showHint で入力形式のヒントを表示する。
 - **Do**: 日本語環境ではデフォルトの locale="ja-JP" をそのまま使い、他言語対応時のみ props で上書きする。
 - **Don't**: キーボードからの直接入力を塞ぐような独自ラッパーを重ねない。
-- **Don't**: 日付範囲が必要なのに単一選択のまま 2 つ並べるのではなく、Calendar の mode="range" を検討する。
+- **Don't**: 日付範囲が必要なときに単一選択を 2 つ並べない（Calendar の mode="range" を検討する）。
 
 | Prop | Type | Default | Description |
 | ---- | ---- | ------- | ----------- |
@@ -696,7 +696,7 @@ import { Field, FieldDescription, FieldError, FieldGroup, FieldLabel, FieldLegen
 | Prop | Type | Default | Description |
 | ---- | ---- | ------- | ----------- |
 | `orientation` | `"vertical" \| "horizontal"` | `"vertical"` | ラベルとコントロールの配置方向。 |
-| `FieldLabel.requirement` | `"required" \| "optional"` | — | 「必須」または「任意」の補助ラベルを添えます。 |
+| `FieldLabel.requirement` | `"required" \| "optional"` | — | 「必須」または「任意」の補助ラベルを表示します。 |
 
 #### 必須・任意表示と補足文
 
@@ -800,7 +800,7 @@ import { FileInput, FileInputDropzone, FileInputItem, FileInputItemRemove, FileI
 
 ### Input
 
-テキスト入力、InputGroup（前後アドオン）、InputClear を提供します。
+テキスト入力と前後アドオン（InputGroup）・クリアボタン（InputClear）を備えた入力コンポーネント。
 
 ```ts
 import { Input, InputClear, InputGroup, createInputController } from "@mkx419/rize-ui/input";
@@ -1497,7 +1497,7 @@ import { Collapsible, CollapsiblePanel, CollapsibleTrigger, createCollapsibleCon
     <CollapsibleTrigger>リリースノート v0.2.0 の詳細を表示</CollapsibleTrigger>
     <CollapsiblePanel>
       <ul class="mt-3 flex flex-col gap-2 border-t border-neutral-border pt-3 text-ui text-neutral-fg-muted">
-        <li>1. OKLCH ベースのライト／ダークカラーシステムを追加</li>
+        <li>1. OKLCH ベースのライトモード・ダークモード対応カラーを追加</li>
         <li>2. キーボード操作とフォーカスリングの視認性を改善</li>
         <li>3. DatePicker・Combobox・Command など主要コンポーネントを追加</li>
       </ul>
@@ -1548,7 +1548,7 @@ import { Resizable, ResizableHandle, ResizablePanel, createResizableController, 
 
 ### ScrollArea
 
-ネイティブスクロールにカスタムスクロールバーを添えるスクロール領域。
+ネイティブスクロールにカスタムスクロールバーを組み合わせたスクロール領域。
 
 ```ts
 import { ScrollArea, ScrollAreaContent, ScrollAreaCorner, ScrollAreaScrollToEnd, ScrollAreaScrollbar, ScrollAreaThumb, ScrollAreaViewport, createScrollAreaController } from "@mkx419/rize-ui/scroll-area";
@@ -1725,7 +1725,7 @@ import { Carousel, CarouselContent, CarouselIndicator, CarouselIndicatorGroup, C
   const slides = [
     {
       title: "01. OKLCH + APCA-W3 カラートークン",
-      body: "ライト・ダーク双方で知覚コントラストを数値検証したセマンティックトークン。",
+      body: "ライトモード・ダークモード双方で知覚コントラストを数値検証したセマンティックトークン。",
     },
     {
       title: "02. WAI-ARIA 準拠の操作性",
@@ -1993,7 +1993,7 @@ import { Stepper, StepperDescription, StepperIndicator, StepperItem, StepperList
 
 ### Tabs
 
-Underline 型と Pill 型を切り替えられるタブコンポーネント。
+下線型（underline）とピル型（pill）を切り替えられるタブコンポーネント。
 
 ```ts
 import { Tabs, TabsList, TabsPanel, TabsTab, TabsTabIcon } from "@mkx419/rize-ui/tabs";
@@ -2004,7 +2004,7 @@ import { Tabs, TabsList, TabsPanel, TabsTab, TabsTabIcon } from "@mkx419/rize-ui
 | `TabsList.variant` | `"underline" \| "pill"` | `"underline"` | タブリストの表示スタイル。子要素の TabsTab にも自動継承されます。 |
 | `TabsTab.variant` | `"underline" \| "pill"` | `"underline"` | タブ個別の表示スタイル（省略時は親の TabsList の variant を継承）。 |
 
-#### Underline 型
+#### 下線型
 
 ```svelte
 <script lang="ts">
@@ -2031,7 +2031,7 @@ import { Tabs, TabsList, TabsPanel, TabsTab, TabsTabIcon } from "@mkx419/rize-ui
 </Tabs>
 ```
 
-#### Pill 型
+#### ピル型
 
 ```svelte
 <script lang="ts">
@@ -2148,7 +2148,7 @@ import { CodeBlock, DEFAULT_CODE_THEMES, highlightCode, type CodeBlockThemes } f
 | `copyable` | `boolean` | `true` | ワンクリックコピーボタンを表示します。 |
 | `copyLabel` | `string` | `"コピー"` | コピーボタンの通常時ラベル。 |
 | `copiedLabel` | `string` | `"コピー済み"` | コピー完了時の一時ラベル。 |
-| `themes` | `CodeBlockThemes` | `{ light: "github-light", dark: "github-dark" }` | ライト・ダークそれぞれの Shiki テーマ設定。 |
+| `themes` | `CodeBlockThemes` | `{ light: "github-light", dark: "github-dark" }` | ライトモード・ダークモードそれぞれの Shiki テーマ設定。 |
 | `onCopy` | `(code: string) => void` | — | コピー成功時に呼ばれるコールバック。 |
 
 #### ヘッダー・行番号・コピー付き

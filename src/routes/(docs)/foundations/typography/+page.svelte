@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-  <title>Typography — rize-ui</title>
+  <title>タイポグラフィ — rize-ui</title>
 </svelte:head>
 
 <Typography />

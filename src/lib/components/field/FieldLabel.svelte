@@ -18,7 +18,7 @@
 
 
   interface LabelProps extends Props<typeof UiFieldLabel> {
-    /** 「必須」または「任意」の補助ラベルを添えます。 */
+    /** 「必須」または「任意」の補助ラベルを表示します。 */
     requirement?: "required" | "optional";
   }
 

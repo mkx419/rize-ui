@@ -1,5 +1,6 @@
 <script lang="ts">
   import BestPractices from "../../../../docs/BestPractices.svelte";
+  import { CATEGORY_LABELS } from "../../../../docs/components-registry.js";
   import DemoPreview from "../../../../docs/DemoPreview.svelte";
   import DocPageHeader from "../../../../docs/DocPageHeader.svelte";
   import PropsTable from "../../../../docs/PropsTable.svelte";
@@ -14,7 +15,7 @@
 </svelte:head>
 
 <DocPageHeader
-  category={doc.category}
+  category={CATEGORY_LABELS[doc.category]}
   title={doc.name}
   description={doc.summary}
   importCode={doc.importCode}

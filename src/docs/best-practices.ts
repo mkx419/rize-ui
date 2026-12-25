@@ -7,7 +7,7 @@ export const BEST_PRACTICES: Record<string, BestPracticeGroup> = {
   colors: {
     do: [
       "意味のある状態（Primary / Danger / Success / Warning / Info）には必ずセマンティックトークンを使う。",
-      "スライド資料や外部ツールへ転用する場合は、ライト・ダークそれぞれの Hex 値を一貫して使う。",
+      "スライド資料や外部ツールへ転用する場合は、ライトモード・ダークモードそれぞれの Hex 値を一貫して使う。",
       "フォーカスリング（--focus-ring）や境界線（--neutral-border-strong）のコントラストを上書きで弱めない。",
     ],
     dont: [
@@ -35,7 +35,7 @@ export const BEST_PRACTICES: Record<string, BestPracticeGroup> = {
     ],
     dont: [
       "同じ重要度に見せたい補助ボタンを複数すべて Primary にしない。",
-      "リンク遷移（ページ移動）に Button を使わず、意味に応じて <a> 要素を使う。",
+      "リンク遷移（ページ移動）には Button を使わず、意味に応じて <a> 要素を使う。",
     ],
   },
   rating: {
@@ -66,7 +66,7 @@ export const BEST_PRACTICES: Record<string, BestPracticeGroup> = {
     ],
     dont: [
       "キーボードからの直接入力を塞ぐような独自ラッパーを重ねない。",
-      '日付範囲が必要なのに単一選択のまま 2 つ並べるのではなく、Calendar の mode="range" を検討する。',
+      '日付範囲が必要なときに単一選択を 2 つ並べない（Calendar の mode="range" を検討する）。',
     ],
   },
 };

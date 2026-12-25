@@ -1,6 +1,6 @@
 <!--
 @component
-`Input` — テキスト入力、InputGroup（前後アドオン）、InputClear を提供します。
+`Input` — テキスト入力と前後アドオン（InputGroup）・クリアボタン（InputClear）を備えた入力コンポーネント。
 
 - Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/input

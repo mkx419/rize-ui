@@ -1,6 +1,6 @@
 <!--
 @demo
-title: Pill 型
+title: ピル型
 order: 2
 -->
 

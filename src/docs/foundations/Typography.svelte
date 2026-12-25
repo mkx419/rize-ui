@@ -22,8 +22,8 @@
 
 <div class="flex flex-col gap-10">
   <header class="flex flex-col gap-2 border-b border-neutral-border pb-6">
-    <span class="font-mono text-caption text-neutral-fg-muted">Foundations</span>
-    <h1 class="text-display font-bold text-neutral-fg">Typography</h1>
+    <span class="font-mono text-caption text-neutral-fg-muted">基礎</span>
+    <h1 class="text-display font-bold text-neutral-fg">タイポグラフィ</h1>
     <p class="text-body text-neutral-fg-muted">
       日本語の可読性とリズムを重視し、6 段階のセマンティックトークン（<code class="font-mono">text-display</code> 〜
       <code class="font-mono">text-caption</code>）と
@@ -34,9 +34,9 @@
 
   <section class="flex flex-col gap-3">
     <div class="flex flex-col gap-1">
-      <h2 class="text-heading font-bold text-neutral-fg">セマンティックタイプスケール</h2>
+      <h2 class="text-heading font-bold text-neutral-fg">タイプスケール</h2>
       <p class="text-ui text-neutral-fg-muted">
-        各トークンはフォントサイズ・行高（line-height）・字間（letter-spacing: 0.02em）をセットで定義しています。同一テキストで段階ごとのサイズ差を比較できます。
+        各トークンはフォントサイズ・行高（line-height）・字間（letter-spacing: 0.02em）をセットで定義しています。
       </p>
     </div>
 
@@ -49,7 +49,7 @@
                 {item.cls}
               </code>
               <span class="font-mono text-caption text-neutral-fg-muted">
-                {item.size} · lh {item.lineHeight} · ls {item.letterSpacing}
+                {item.size} · 行高 {item.lineHeight} · 字間 {item.letterSpacing}
               </span>
             </div>
             <span class="text-caption text-neutral-fg-muted">{item.usage}</span>
@@ -134,17 +134,12 @@
   </section>
 
   <section class="flex flex-col gap-3">
-    <div class="flex flex-col gap-1">
-      <h2 class="text-heading font-bold text-neutral-fg">組み合わせ例</h2>
-      <p class="text-ui text-neutral-fg-muted">
-        見出し・本文・UI テキスト・補足を 1 つのカード内で組み合わせた際の視認バランスです。
-      </p>
-    </div>
+    <h2 class="text-heading font-bold text-neutral-fg">組み合わせ例</h2>
 
     <Card>
       <CardHeader>
         <span class="font-mono text-caption text-neutral-fg-muted">
-          WORKSPACE · #2026-0412
+          ワークスペース · #2026-0412
         </span>
         <CardTitle>ワークスペースのプラン変更</CardTitle>
         <CardDescription>

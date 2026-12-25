@@ -70,7 +70,7 @@
               class: "text-primary-fg hover:border-primary-border hover:bg-primary-bg",
             })}
           >
-            <span>UI SDK Docs</span>
+            <span>UI SDK</span>
             <ExternalLink aria-hidden="true" class="size-3.5" />
           </a>
         {/if}

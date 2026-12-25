@@ -71,7 +71,7 @@
             </DrawerTrigger>
             <DrawerContent class="overflow-y-auto">
               <DrawerHeader>
-                <DrawerTitle>rize-ui Docs</DrawerTitle>
+                <DrawerTitle>rize-ui</DrawerTitle>
               </DrawerHeader>
               <nav aria-label="ドキュメントメニュー" class="flex flex-col gap-5 py-2">
                 {#each DOC_NAV as group (group.label)}

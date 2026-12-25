@@ -48,7 +48,7 @@
     /** コピー完了時の一時ラベル。 */
     copiedLabel?: string;
     /**
-     * ライト・ダークそれぞれの Shiki テーマ設定。
+     * ライトモード・ダークモードそれぞれの Shiki テーマ設定。
      * @default { light: "github-light", dark: "github-dark" }
      */
     themes?: CodeBlockThemes;

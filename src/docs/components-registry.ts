@@ -39,6 +39,16 @@ export const COMPONENT_CATEGORIES: ComponentCategory[] = [
   "Overlays",
 ];
 
+export const CATEGORY_LABELS: Record<ComponentCategory, string> = {
+  Actions: "アクション",
+  Forms: "フォーム",
+  Layout: "レイアウト",
+  Navigation: "ナビゲーション",
+  "Data Display": "データ表示",
+  Feedback: "フィードバック",
+  Overlays: "オーバーレイ",
+};
+
 export const COMPONENTS_REGISTRY: ComponentDocDef[] = (
   generatedComponents as ComponentDocDef[]
 ).map((comp) => ({

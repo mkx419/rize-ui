@@ -9,7 +9,7 @@
     practice: BestPracticeGroup;
   }
 
-  let { title = "ベストプラクティス", practice }: Props = $props();
+  let { title = "使い分けの指針", practice }: Props = $props();
 </script>
 
 <section class="flex flex-col gap-3">
@@ -19,7 +19,7 @@
     <div class="rounded-sm border border-neutral-border bg-neutral-bg-elevated p-5">
       <h3 class="flex items-center gap-2 text-ui font-bold text-success-fg">
         <Check aria-hidden="true" class="size-4 shrink-0" />
-        <span>推奨（Do）</span>
+        <span>推奨</span>
       </h3>
       <ul class="mt-3 flex flex-col gap-2 text-ui text-neutral-fg">
         {#each practice.do as item (item)}
@@ -34,7 +34,7 @@
     <div class="rounded-sm border border-neutral-border bg-neutral-bg-elevated p-5">
       <h3 class="flex items-center gap-2 text-ui font-bold text-danger-fg">
         <X aria-hidden="true" class="size-4 shrink-0" />
-        <span>避けること（Don't）</span>
+        <span>避けること</span>
       </h3>
       <ul class="mt-3 flex flex-col gap-2 text-ui text-neutral-fg">
         {#each practice.dont as item (item)}

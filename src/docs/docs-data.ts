@@ -1,4 +1,8 @@
-import { COMPONENT_CATEGORIES, COMPONENTS_REGISTRY } from "./components-registry.js";
+import {
+  CATEGORY_LABELS,
+  COMPONENT_CATEGORIES,
+  COMPONENTS_REGISTRY,
+} from "./components-registry.js";
 import type { DocRouteHref } from "./paths.js";
 
 export interface DocNavItem {
@@ -15,35 +19,35 @@ export interface DocNavGroup {
 
 export const DOC_NAV: DocNavGroup[] = [
   {
-    label: "Foundations",
+    label: "基礎",
     items: [
       {
-        title: "Introduction",
+        title: "はじめに",
         href: "/",
         summary: "インストール・クイックスタート・謝辞",
-        keywords: ["getting started", "install", "はじめに"],
+        keywords: ["introduction", "getting started", "install", "foundations"],
       },
       {
-        title: "Color System",
+        title: "カラー",
         href: "/foundations/colors/",
-        summary: "OKLCH + APCA-W3 カラー設計と Hex コピー",
-        keywords: ["oklch", "apca", "hex", "palette", "dark", "色"],
+        summary: "OKLCH・APCA-W3 にもとづくカラー設計",
+        keywords: ["color system", "colors", "oklch", "apca", "hex", "palette", "dark", "色"],
       },
       {
-        title: "Typography",
+        title: "タイポグラフィ",
         href: "/foundations/typography/",
         summary: "6 段階セマンティックタイプスケール",
-        keywords: ["font", "scale", "weight", "dads", "文字"],
+        keywords: ["typography", "font", "scale", "weight", "dads", "文字"],
       },
     ],
   },
   ...COMPONENT_CATEGORIES.map((category): DocNavGroup => ({
-    label: category,
+    label: CATEGORY_LABELS[category],
     items: COMPONENTS_REGISTRY.filter((c) => c.category === category).map((c): DocNavItem => ({
       title: c.name,
       href: `/components/${c.slug}/`,
       summary: c.summary,
-      keywords: [c.slug, category.toLowerCase()],
+      keywords: [c.slug, category.toLowerCase(), CATEGORY_LABELS[category]],
     })),
   })),
 ];

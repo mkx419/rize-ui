@@ -354,7 +354,7 @@ export const DARK_COLORS: Record<string, ColorValueDef> = {
 
 export const CONTRAST_PAIRS: ContrastPairDef[] = [
   {
-    name: "Neutral Body",
+    name: "本文テキスト",
     sample: "本文テキスト (neutral-fg / neutral-bg)",
     fgToken: "neutral-fg",
     bgToken: "neutral-bg",
@@ -362,7 +362,7 @@ export const CONTRAST_PAIRS: ContrastPairDef[] = [
     minAbsLc: 90,
   },
   {
-    name: "Neutral Muted",
+    name: "補足テキスト",
     sample: "補足テキスト (neutral-fg-muted / neutral-bg-subtle)",
     fgToken: "neutral-fg-muted",
     bgToken: "neutral-bg-subtle",
@@ -370,7 +370,7 @@ export const CONTRAST_PAIRS: ContrastPairDef[] = [
     minAbsLc: 60,
   },
   {
-    name: "Primary Solid",
+    name: "主要アクション（塗り）",
     sample: "主要アクション (primary-on-solid / primary-solid)",
     fgToken: "primary-on-solid",
     bgToken: "primary-solid",
@@ -378,7 +378,7 @@ export const CONTRAST_PAIRS: ContrastPairDef[] = [
     minAbsLc: 60,
   },
   {
-    name: "Primary Subtle",
+    name: "強調・リンク（薄背景）",
     sample: "強調・リンク (primary-fg / primary-bg)",
     fgToken: "primary-fg",
     bgToken: "primary-bg",
@@ -386,7 +386,7 @@ export const CONTRAST_PAIRS: ContrastPairDef[] = [
     minAbsLc: 60,
   },
   {
-    name: "Danger Solid",
+    name: "破壊的操作（塗り）",
     sample: "破壊的操作 (danger-on-solid / danger-solid)",
     fgToken: "danger-on-solid",
     bgToken: "danger-solid",
@@ -394,7 +394,7 @@ export const CONTRAST_PAIRS: ContrastPairDef[] = [
     minAbsLc: 60,
   },
   {
-    name: "Danger Subtle",
+    name: "エラー通知（薄背景）",
     sample: "エラー通知 (danger-fg / danger-bg)",
     fgToken: "danger-fg",
     bgToken: "danger-bg",
@@ -402,7 +402,7 @@ export const CONTRAST_PAIRS: ContrastPairDef[] = [
     minAbsLc: 60,
   },
   {
-    name: "Success Solid",
+    name: "完了・成功（塗り）",
     sample: "完了・成功 (success-on-solid / success-solid)",
     fgToken: "success-on-solid",
     bgToken: "success-solid",
@@ -410,7 +410,7 @@ export const CONTRAST_PAIRS: ContrastPairDef[] = [
     minAbsLc: 60,
   },
   {
-    name: "Warning Solid",
+    name: "注意・警告（塗り）",
     sample: "注意・警告 (warning-on-solid / warning-solid)",
     fgToken: "warning-on-solid",
     bgToken: "warning-solid",
@@ -418,7 +418,7 @@ export const CONTRAST_PAIRS: ContrastPairDef[] = [
     minAbsLc: 60,
   },
   {
-    name: "Info Solid",
+    name: "情報・案内（塗り）",
     sample: "情報・案内 (info-on-solid / info-solid)",
     fgToken: "info-on-solid",
     bgToken: "info-solid",

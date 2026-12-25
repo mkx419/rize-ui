@@ -1,6 +1,6 @@
 <!--
 @component
-`ScrollArea` — ネイティブスクロールにカスタムスクロールバーを添えるスクロール領域。
+`ScrollArea` — ネイティブスクロールにカスタムスクロールバーを組み合わせたスクロール領域。
 
 - Category: Layout
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/scroll-area

@@ -1,6 +1,6 @@
 <!--
 @component
-`Tabs` — Underline 型と Pill 型を切り替えられるタブコンポーネント。
+`Tabs` — 下線型（underline）とピル型（pill）を切り替えられるタブコンポーネント。
 
 - Category: Navigation
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/tabs

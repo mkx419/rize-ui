@@ -15,7 +15,7 @@
     rows: PropRow[];
   }
 
-  let { title = "Props", rows }: Props = $props();
+  let { title = "プロパティ", rows }: Props = $props();
 </script>
 
 <section class="flex flex-col gap-3">
@@ -23,7 +23,7 @@
   <Table>
     <TableHeader>
       <TableRow>
-        <TableHead>Prop</TableHead>
+        <TableHead>名前</TableHead>
         <TableHead>型</TableHead>
         <TableHead>デフォルト</TableHead>
         <TableHead>説明</TableHead>

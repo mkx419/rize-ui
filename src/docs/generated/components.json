@@ -312,7 +312,7 @@
         "name": "requirement",
         "component": "FieldLabel",
         "type": "\"required\" | \"optional\"",
-        "description": "「必須」または「任意」の補助ラベルを添えます。"
+        "description": "「必須」または「任意」の補助ラベルを表示します。"
       }
     ]
   },
@@ -335,7 +335,7 @@
     "slug": "input",
     "name": "Input",
     "category": "Forms",
-    "summary": "テキスト入力、InputGroup（前後アドオン）、InputClear を提供します。",
+    "summary": "テキスト入力と前後アドオン（InputGroup）・クリアボタン（InputClear）を備えた入力コンポーネント。",
     "importCode": "import { Input, InputClear, InputGroup, createInputController } from \"@mkx419/rize-ui/input\";",
     "uiSdkSlug": "input",
     "demos": [
@@ -711,7 +711,7 @@
     "slug": "scroll-area",
     "name": "ScrollArea",
     "category": "Layout",
-    "summary": "ネイティブスクロールにカスタムスクロールバーを添えるスクロール領域。",
+    "summary": "ネイティブスクロールにカスタムスクロールバーを組み合わせたスクロール領域。",
     "importCode": "import { ScrollArea, ScrollAreaContent, ScrollAreaCorner, ScrollAreaScrollToEnd, ScrollAreaScrollbar, ScrollAreaThumb, ScrollAreaViewport, createScrollAreaController } from \"@mkx419/rize-ui/scroll-area\";",
     "uiSdkSlug": "scroll-area",
     "demos": [
@@ -852,17 +852,17 @@
     "slug": "tabs",
     "name": "Tabs",
     "category": "Navigation",
-    "summary": "Underline 型と Pill 型を切り替えられるタブコンポーネント。",
+    "summary": "下線型（underline）とピル型（pill）を切り替えられるタブコンポーネント。",
     "importCode": "import { Tabs, TabsList, TabsPanel, TabsTab, TabsTabIcon } from \"@mkx419/rize-ui/tabs\";",
     "uiSdkSlug": "tabs",
     "demos": [
       {
         "name": "tabs/basic",
-        "title": "Underline 型"
+        "title": "下線型"
       },
       {
         "name": "tabs/pill",
-        "title": "Pill 型"
+        "title": "ピル型"
       }
     ],
     "props": [
@@ -1008,7 +1008,7 @@
         "name": "themes",
         "type": "CodeBlockThemes",
         "default": "{ light: \"github-light\", dark: \"github-dark\" }",
-        "description": "ライト・ダークそれぞれの Shiki テーマ設定。"
+        "description": "ライトモード・ダークモードそれぞれの Shiki テーマ設定。"
       },
       {
         "name": "onCopy",

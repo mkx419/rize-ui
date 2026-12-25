@@ -1,6 +1,6 @@
 <!--
 @demo
-title: Underline 型
+title: 下線型
 order: 1
 -->
 

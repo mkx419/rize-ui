@@ -266,8 +266,8 @@
           rize-ui コンポーネントライブラリ
         </h1>
         <p class="max-w-180 text-body text-neutral-fg-muted">
-          UI SDK の堅牢なアクセシビリティと振る舞いを土台に、shadcn/ui
-          のコンポーザブルな設計とデジタル庁デザインシステムの明瞭な視認性・操作性を融合した
+          UI SDK の堅牢なアクセシビリティと振る舞いをベースに、shadcn/ui
+          のコンポーザブルな設計とデジタル庁デザインシステムの明瞭な視認性・操作性を取り入れた
           Svelte 5 コンポーネント集です。
         </p>
       </div>
@@ -303,7 +303,7 @@
               </Button>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-              <Button variant="primary">Primary</Button>
+              <Button variant="primary">主要操作</Button>
               <Button variant="secondary">キャンセル</Button>
               <Button variant="ghost">ヘルプ</Button>
               <Button variant="danger">削除する</Button>
@@ -571,7 +571,7 @@
               <Badge color="success">完了</Badge>
               <Badge color="warning">要確認</Badge>
               <Badge color="danger">エラー</Badge>
-              <Badge color="primary" variant="solid">NEW</Badge>
+              <Badge color="primary" variant="solid">新着</Badge>
               <Badge color="danger" variant="outline">重要</Badge>
             </div>
 
@@ -626,7 +626,7 @@
                     description: "新しい通知が届いています。",
                   })}
               >
-                Info トースト
+                情報トースト
               </Button>
               <Button
                 size="sm"
@@ -640,7 +640,7 @@
                     },
                   })}
               >
-                Success トースト
+                成功トースト
               </Button>
               <Button
                 size="sm"
@@ -650,7 +650,7 @@
                     description: "ネットワーク接続を確認してください。",
                   })}
               >
-                Error トースト
+                エラートースト
               </Button>
             </div>
           </CardContent>
@@ -807,9 +807,9 @@
       <div class="grid gap-5 desktop:grid-cols-2">
         <Card>
           <CardHeader>
-            <CardTitle>Tabs（Underline / Pill）</CardTitle>
+            <CardTitle>Tabs（下線 / ピル）</CardTitle>
             <CardDescription>
-              DADS アンダーライン型と shadcn ピル型を切り替え可能
+              下線型とピル型を切り替え可能
             </CardDescription>
           </CardHeader>
           <CardContent class="flex flex-col gap-6">

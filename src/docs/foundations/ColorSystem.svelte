@@ -28,20 +28,15 @@
 
 <div class="flex flex-col gap-10">
   <header class="flex flex-col gap-2 border-b border-neutral-border pb-6">
-    <span class="font-mono text-caption text-neutral-fg-muted">Foundations</span>
-    <h1 class="text-display font-bold text-neutral-fg">Color System</h1>
+    <span class="font-mono text-caption text-neutral-fg-muted">基礎</span>
+    <h1 class="text-display font-bold text-neutral-fg">カラー</h1>
     <p class="text-body text-neutral-fg-muted">
-      すべてのカラートークンは OKLCH の知覚均等性と APCA-W3 のコントラスト基準（Lc 値）に基づいて設計し、元データから Tailwind CSS 定義と sRGB Hex 値を自動生成しています。PowerPoint や Figma などの資料作成にもそのまま転用できるよう、各トークンの Hex 値をワンクリックでコピーできます。
+      すべてのカラートークンは OKLCH の知覚均等性と APCA-W3 のコントラスト基準（Lc 値）にもとづいて設計し、元データから Tailwind CSS 定義と sRGB Hex 値を自動生成しています。
     </p>
   </header>
 
   <section class="flex flex-col gap-3">
-    <div class="flex flex-col gap-1">
-      <h2 class="text-heading font-bold text-neutral-fg">セマンティックトークン一覧（Hex コピー対応）</h2>
-      <p class="text-ui text-neutral-fg-muted">
-        各トークンの Light / Dark それぞれの Hex 値ボタンをクリックするとクリップボードへコピーします。
-      </p>
-    </div>
+    <h2 class="text-heading font-bold text-neutral-fg">セマンティックトークン</h2>
 
     <div class="overflow-x-auto rounded-sm border border-neutral-border bg-neutral-bg-elevated">
       <table class="w-full border-collapse text-start text-ui">
@@ -49,8 +44,8 @@
           <tr>
             <th class="px-4 py-2.5 text-start font-bold">トークン</th>
             <th class="px-4 py-2.5 text-start font-bold">用途</th>
-            <th class="px-4 py-2.5 text-start font-bold">Light (Hex)</th>
-            <th class="px-4 py-2.5 text-start font-bold">Dark (Hex)</th>
+            <th class="px-4 py-2.5 text-start font-bold">ライトモード</th>
+            <th class="px-4 py-2.5 text-start font-bold">ダークモード</th>
           </tr>
         </thead>
         <tbody class="divide-y divide-neutral-border">
@@ -75,7 +70,7 @@
                   type="button"
                   onclick={() => copyHex(`${item.token}:light`, item.lightHex)}
                   class="inline-flex cursor-pointer items-center gap-1.5 rounded-xs border border-neutral-border bg-neutral-bg px-2 py-1 font-mono text-caption text-neutral-fg transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle"
-                  title="Light の Hex 値をコピー"
+                  title="ライトモードの Hex 値をコピー"
                 >
                   <span
                     class="inline-block size-3 rounded-xs border border-neutral-border"
@@ -95,7 +90,7 @@
                   type="button"
                   onclick={() => copyHex(`${item.token}:dark`, item.darkHex)}
                   class="inline-flex cursor-pointer items-center gap-1.5 rounded-xs border border-neutral-border bg-neutral-bg px-2 py-1 font-mono text-caption text-neutral-fg transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle"
-                  title="Dark の Hex 値をコピー"
+                  title="ダークモードの Hex 値をコピー"
                 >
                   <span
                     class="inline-block size-3 rounded-xs border border-neutral-border"
@@ -119,9 +114,9 @@
 
   <section class="flex flex-col gap-3">
     <div class="flex flex-col gap-1">
-      <h2 class="text-heading font-bold text-neutral-fg">チャートカラー（グラフ・スライド用）</h2>
+      <h2 class="text-heading font-bold text-neutral-fg">チャートカラー</h2>
       <p class="text-ui text-neutral-fg-muted">
-        色覚多様性に配慮した 8 色のカテゴリカルパレットです。グラフ作成や PowerPoint の図表にそのままコピペして使えます。
+        色覚多様性に配慮した 8 色のカテゴリカルパレットです。
       </p>
     </div>
 
@@ -149,9 +144,9 @@
 
   <section class="flex flex-col gap-3">
     <div class="flex flex-col gap-1">
-      <h2 class="text-heading font-bold text-neutral-fg">コントラスト検証ペア（APCA-W3）</h2>
+      <h2 class="text-heading font-bold text-neutral-fg">コントラスト検証（APCA-W3）</h2>
       <p class="text-ui text-neutral-fg-muted">
-        ヘッダーのテーマ切替でライト／ダーク双方の視認性を確認できます。すべての前景・背景ペアは <code class="font-mono">colorjs.io</code> で自動検証しています。
+        すべての前景・背景ペアは <code class="font-mono">colorjs.io</code> で自動検証しています。
       </p>
     </div>
 
@@ -161,14 +156,14 @@
           <div class="flex flex-wrap items-center justify-between gap-2">
             <span class="text-ui font-bold text-neutral-fg">{item.name}</span>
             <span class="font-mono text-caption text-neutral-fg-muted">
-              目標 {item.target} · Light {item.lightLcFormatted} / Dark {item.darkLcFormatted}
+              目標 {item.target} · ライトモード {item.lightLcFormatted} / ダークモード {item.darkLcFormatted}
             </span>
           </div>
           <div class="rounded-xs border px-4 py-3 text-ui font-bold {item.boxClass}">
             {item.sample}
           </div>
           <p class="font-mono text-caption text-neutral-fg-muted">
-            Light: {item.lightHexPair} · Dark: {item.darkHexPair}
+            ライトモード: {item.lightHexPair} · ダークモード: {item.darkHexPair}
           </p>
         </div>
       {/each}
@@ -185,10 +180,10 @@
 
     <div class="flex flex-wrap items-center gap-4 rounded-sm border border-neutral-border bg-neutral-bg-elevated p-6">
       <div class="rounded-xs border-2 border-neutral-border-strong px-4 py-2 text-ui">
-        Control Border (border-strong)
+        コントロール枠線（border-strong）
       </div>
       <div class="rounded-xs bg-primary-solid px-4 py-2 text-ui font-bold text-primary-on-solid outline-[2.5px] outline-offset-2 outline-focus-ring ring-2 ring-neutral-bg">
-        Focus Ring プレビュー
+        フォーカスリング
       </div>
     </div>
   </section>

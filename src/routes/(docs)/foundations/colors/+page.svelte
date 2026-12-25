@@ -5,7 +5,7 @@
 </script>
 
 <svelte:head>
-  <title>Color System — rize-ui</title>
+  <title>カラー — rize-ui</title>
 </svelte:head>
 
 <ColorSystem />
