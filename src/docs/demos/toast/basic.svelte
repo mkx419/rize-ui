@@ -1,0 +1,55 @@
+<!--
+@demo
+title: 通知バリエーション
+-->
+
+<script lang="ts">
+  import { Button } from "#lib/components/button/index.ts";
+  import { toast } from "#lib/components/toast/index.ts";
+
+  function triggerPromise() {
+    toast.promise(new Promise<void>((resolve) => setTimeout(resolve, 1200)), {
+      loading: "ファイルを送信しています...",
+      success: "ファイルの送信が完了しました",
+      error: "送信に失敗しました",
+    });
+  }
+</script>
+
+<div class="flex flex-wrap gap-2">
+  <Button
+    variant="secondary"
+    onclick={() => toast("イベントを作成しました", { description: "2026年12月28日 10:00" })}
+  >
+    標準
+  </Button>
+  <Button
+    variant="secondary"
+    onclick={() => toast.info("お知らせ", { description: "新しいバージョンが利用可能です。" })}
+  >
+    お知らせ
+  </Button>
+  <Button
+    variant="secondary"
+    onclick={() =>
+      toast.success("保存しました", {
+        description: "設定変更を反映しました。",
+        action: { label: "元に戻す", onAction: () => toast("変更を元に戻しました") },
+      })}
+  >
+    完了 + アクション
+  </Button>
+  <Button
+    variant="secondary"
+    onclick={() => toast.warning("容量の上限に近づいています")}
+  >
+    警告
+  </Button>
+  <Button
+    variant="danger-outline"
+    onclick={() => toast.error("送信に失敗しました")}
+  >
+    エラー
+  </Button>
+  <Button variant="primary" onclick={triggerPromise}>非同期処理</Button>
+</div>

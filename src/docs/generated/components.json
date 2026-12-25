@@ -1,0 +1,1390 @@
+[
+  {
+    "slug": "button",
+    "name": "Button",
+    "category": "Actions",
+    "summary": "Primary / Secondary / Ghost の 3 段階の強調度と、破壊的操作用の Danger / Danger Outline を備えたボタン。",
+    "importCode": "import { Button } from \"@mkx419/rize-ui/button\";",
+    "uiSdkSlug": "button",
+    "demos": [
+      {
+        "name": "button/variants",
+        "title": "バリアント",
+        "description": "画面内の主要アクションは Primary を 1 つに絞り、補助操作には Secondary / Ghost を使います。"
+      },
+      {
+        "name": "button/sizes",
+        "title": "サイズとアイコンボタン",
+        "description": "アイコンのみのボタンには必ず aria-label でアクセシブル名を付与してください。"
+      }
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "type": "\"primary\" | \"secondary\" | \"ghost\" | \"danger\" | \"danger-outline\"",
+        "default": "\"secondary\"",
+        "description": "強調度と意味に応じた視覚バリアント。"
+      },
+      {
+        "name": "size",
+        "type": "\"lg\" | \"md\" | \"sm\" | \"xs\" | \"icon-lg\" | \"icon\" | \"icon-sm\" | \"icon-xs\"",
+        "default": "\"md\"",
+        "description": "高さ・余白、および正方形のアイコンボタンサイズ。"
+      }
+    ]
+  },
+  {
+    "slug": "button-group",
+    "name": "ButtonGroup",
+    "category": "Actions",
+    "summary": "複数のボタンやメニュートリガーを共有 1px ボーダーで隙間なく連結するコンテナ。",
+    "importCode": "import { ButtonGroup } from \"@mkx419/rize-ui/button\";",
+    "demos": [
+      {
+        "name": "button-group/basic",
+        "title": "基本のグループ"
+      },
+      {
+        "name": "button-group/split",
+        "title": "分割ボタン（Menu 連携）"
+      }
+    ],
+    "props": [
+      {
+        "name": "orientation",
+        "type": "\"horizontal\" | \"vertical\"",
+        "default": "\"horizontal\"",
+        "description": "ボタンを連結する方向。"
+      }
+    ]
+  },
+  {
+    "slug": "segmented-control",
+    "name": "SegmentedControl",
+    "category": "Actions",
+    "summary": "表示形式の切替など、排他的な少数選択肢を並べるセグメントコントロール。",
+    "importCode": "import { SegmentedControl, SegmentedControlItem } from \"@mkx419/rize-ui/segmented-control\";",
+    "uiSdkSlug": "segmented-control",
+    "demos": [
+      {
+        "name": "segmented-control/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "toggle",
+    "name": "Toggle",
+    "category": "Actions",
+    "summary": "オン／オフの押下状態を保持するトグルボタンおよびトグルグループ。",
+    "importCode": "import { Toggle, ToggleGroup, ToggleIcon } from \"@mkx419/rize-ui/toggle\";",
+    "uiSdkSlug": "toggle",
+    "demos": [
+      {
+        "name": "toggle/basic",
+        "title": "単体トグル"
+      },
+      {
+        "name": "toggle/group",
+        "title": "トグルグループ"
+      }
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "type": "\"default\" | \"outline\"",
+        "default": "\"default\"",
+        "description": "トグルボタンの視覚スタイル。"
+      },
+      {
+        "name": "size",
+        "type": "\"lg\" | \"md\" | \"sm\"",
+        "default": "\"md\"",
+        "description": "トグルボタンの高さ・余白サイズ。"
+      }
+    ]
+  },
+  {
+    "slug": "toolbar",
+    "name": "Toolbar",
+    "category": "Actions",
+    "summary": "ボタン・トグル・メニューを単一タブストップと矢印キー移動でまとめるツールバー。",
+    "importCode": "import { Toolbar, ToolbarButton, ToolbarGroup, ToolbarInput, ToolbarLink, ToolbarSeparator, createToolbarController } from \"@mkx419/rize-ui/toolbar\";",
+    "uiSdkSlug": "toolbar",
+    "demos": [
+      {
+        "name": "toolbar/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "autocomplete",
+    "name": "Autocomplete",
+    "category": "Forms",
+    "summary": "自由入力を許容しながら候補をサジェストするオートコンプリート。",
+    "importCode": "import { Autocomplete, AutocompleteClear, AutocompleteContent, AutocompleteEmpty, AutocompleteGroup, AutocompleteGroupLabel, AutocompleteInput, AutocompleteItem, AutocompleteLabel, AutocompleteList, AutocompleteSeparator, createAutocompleteController } from \"@mkx419/rize-ui/autocomplete\";",
+    "uiSdkSlug": "autocomplete",
+    "demos": [
+      {
+        "name": "autocomplete/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "calendar",
+    "name": "Calendar",
+    "category": "Forms",
+    "summary": "locale=\"ja-JP\" デフォルトで単一・複数・範囲選択に対応するカレンダー。",
+    "importCode": "import { Calendar, CalendarDay, CalendarGrid, CalendarHeading, CalendarMonthSelect, CalendarNext, CalendarPrevious, CalendarWeekday, CalendarWeekdays, CalendarWeeks, CalendarYearSelect, createCalendarController, type CalendarValue } from \"@mkx419/rize-ui/calendar\";",
+    "uiSdkSlug": "calendar",
+    "demos": [
+      {
+        "name": "calendar/basic",
+        "title": "単一選択"
+      },
+      {
+        "name": "calendar/range",
+        "title": "範囲選択（mode=\"range\"）"
+      }
+    ],
+    "props": [
+      {
+        "name": "locale",
+        "type": "string",
+        "default": "\"ja-JP\"",
+        "description": "年月・曜日表示のロケール。"
+      }
+    ]
+  },
+  {
+    "slug": "checkbox",
+    "name": "Checkbox",
+    "category": "Forms",
+    "summary": "単体およびグループ選択・不確定状態に対応するチェックボックス。",
+    "importCode": "import { Checkbox, CheckboxGroup, createCheckboxController, createCheckboxGroupController, type CheckedState } from \"@mkx419/rize-ui/checkbox\";",
+    "uiSdkSlug": "checkbox",
+    "demos": [
+      {
+        "name": "checkbox/basic",
+        "title": "単体・不確定状態"
+      },
+      {
+        "name": "checkbox/group",
+        "title": "全選択付きグループ"
+      }
+    ],
+    "props": [
+      {
+        "name": "size",
+        "type": "\"lg\" | \"md\" | \"sm\"",
+        "default": "\"md\"",
+        "description": "チェックボックスのサイズ。"
+      },
+      {
+        "name": "orientation",
+        "component": "CheckboxGroup",
+        "type": "\"vertical\" | \"horizontal\"",
+        "default": "\"vertical\"",
+        "description": "項目の並び方向。"
+      }
+    ]
+  },
+  {
+    "slug": "color-picker",
+    "name": "ColorPicker",
+    "category": "Forms",
+    "summary": "スペクトル領域・スライダー・プリセット・テキスト入力を備えたカラーピッカー。",
+    "importCode": "import { ColorPicker, ColorPickerArea, ColorPickerAreaCanvas, ColorPickerAreaThumb, ColorPickerChannelInput, ColorPickerEyeDropper, ColorPickerInput, ColorPickerSlider, ColorPickerSliderThumb, ColorPickerSwatch, ColorPickerSwatchItem, ColorPickerSwatches, createColorPickerController } from \"@mkx419/rize-ui/color-picker\";",
+    "uiSdkSlug": "color-picker",
+    "demos": [
+      {
+        "name": "color-picker/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "combobox",
+    "name": "Combobox",
+    "category": "Forms",
+    "summary": "検索フィルタ付きで単一・複数選択（チップ表示対応）を行えるコンボボックス。",
+    "importCode": "import { Combobox, ComboboxChip, ComboboxChips, ComboboxClear, ComboboxContent, ComboboxEmpty, ComboboxGroup, ComboboxGroupLabel, ComboboxInput, ComboboxItem, ComboboxLabel, ComboboxList, ComboboxSeparator, ComboboxTrigger, ComboboxValue, createComboboxController } from \"@mkx419/rize-ui/combobox\";",
+    "uiSdkSlug": "combobox",
+    "demos": [
+      {
+        "name": "combobox/basic",
+        "title": "単一選択"
+      },
+      {
+        "name": "combobox/multiple",
+        "title": "複数選択（チップ表示）"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "date-input",
+    "name": "DateInput",
+    "category": "Forms",
+    "summary": "locale=\"ja-JP\"（YYYY/MM/DD）デフォルトのセグメント日付入力。",
+    "importCode": "import { DateInput, DateInputSegment, createDateInputController } from \"@mkx419/rize-ui/date-input\";",
+    "uiSdkSlug": "date-input",
+    "demos": [
+      {
+        "name": "date-input/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": [
+      {
+        "name": "locale",
+        "type": "string",
+        "default": "\"ja-JP\"",
+        "description": "年月日の並び順・区切り文字を決めるロケール。"
+      }
+    ]
+  },
+  {
+    "slug": "date-picker",
+    "name": "DatePicker",
+    "category": "Forms",
+    "summary": "直接入力とカレンダーポップオーバーを組み合わせた日付ピッカー（locale=\"ja-JP\" デフォルト）。",
+    "importCode": "import { DatePicker, DatePickerClear, DatePickerContent, DatePickerHint, DatePickerInput, DatePickerPreset, DatePickerTrigger, createDatePickerController, type DatePickerValue } from \"@mkx419/rize-ui/date-picker\";",
+    "uiSdkSlug": "date-picker",
+    "demos": [
+      {
+        "name": "date-picker/basic",
+        "title": "基本の使い方",
+        "description": "キーボード入力とカレンダー選択の両方に対応します。"
+      }
+    ],
+    "props": [
+      {
+        "name": "inputLabel",
+        "type": "string",
+        "description": "テキスト入力欄に付与する aria-label。"
+      },
+      {
+        "name": "showHint",
+        "type": "boolean",
+        "default": "false",
+        "description": "入力形式のヒントテキストを入力欄の下に表示します。"
+      },
+      {
+        "name": "locale",
+        "type": "string",
+        "default": "\"ja-JP\"",
+        "description": "日付フォーマットとカレンダー表記のロケール。"
+      }
+    ]
+  },
+  {
+    "slug": "field",
+    "name": "Field",
+    "category": "Forms",
+    "summary": "ラベル・必須/任意表示・補足文・バリデーションエラーを関連付けるフィールドラッパー。",
+    "importCode": "import { Field, FieldDescription, FieldError, FieldGroup, FieldLabel, FieldLegend, FieldSet } from \"@mkx419/rize-ui/field\";",
+    "uiSdkSlug": "field",
+    "demos": [
+      {
+        "name": "field/basic",
+        "title": "必須・任意表示と補足文"
+      },
+      {
+        "name": "field/invalid",
+        "title": "エラー状態"
+      }
+    ],
+    "props": [
+      {
+        "name": "orientation",
+        "type": "\"vertical\" | \"horizontal\"",
+        "default": "\"vertical\"",
+        "description": "ラベルとコントロールの配置方向。"
+      },
+      {
+        "name": "requirement",
+        "component": "FieldLabel",
+        "type": "\"required\" | \"optional\"",
+        "description": "「必須」または「任意」の補助ラベルを添えます。"
+      }
+    ]
+  },
+  {
+    "slug": "file-input",
+    "name": "FileInput",
+    "category": "Forms",
+    "summary": "ドラッグ＆ドロップ対応のドロップゾーンとファイル一覧を備えたファイル入力。",
+    "importCode": "import { FileInput, FileInputDropzone, FileInputItem, FileInputItemRemove, FileInputList, FileInputTrigger, createFileInputController, formatFileSize, relativePath } from \"@mkx419/rize-ui/file-input\";",
+    "uiSdkSlug": "file-input",
+    "demos": [
+      {
+        "name": "file-input/basic",
+        "title": "ドロップゾーン"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "input",
+    "name": "Input",
+    "category": "Forms",
+    "summary": "テキスト入力、InputGroup（前後アドオン）、InputClear を提供します。",
+    "importCode": "import { Input, InputClear, InputGroup, createInputController } from \"@mkx419/rize-ui/input\";",
+    "uiSdkSlug": "input",
+    "demos": [
+      {
+        "name": "input/basic",
+        "title": "サイズと無効状態"
+      },
+      {
+        "name": "input/group",
+        "title": "InputGroup とクリアボタン"
+      }
+    ],
+    "props": [
+      {
+        "name": "size",
+        "type": "\"lg\" | \"md\" | \"sm\"",
+        "default": "\"md\"",
+        "description": "入力欄の高さ・余白サイズ。"
+      }
+    ]
+  },
+  {
+    "slug": "label",
+    "name": "Label",
+    "category": "Forms",
+    "summary": "Checkbox / Radio / Switch / Input と組み合わせるインラインラベル。",
+    "importCode": "import { Label } from \"@mkx419/rize-ui/label\";",
+    "uiSdkSlug": "label",
+    "demos": [
+      {
+        "name": "label/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "listbox",
+    "name": "Listbox",
+    "category": "Forms",
+    "summary": "インライン表示のままキーボードで単一・複数選択できるリストボックス。",
+    "importCode": "import { Listbox, ListboxGroup, ListboxGroupLabel, ListboxItem, ListboxItemIcon, ListboxSeparator, createListboxController } from \"@mkx419/rize-ui/listbox\";",
+    "uiSdkSlug": "listbox",
+    "demos": [
+      {
+        "name": "listbox/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "number-input",
+    "name": "NumberInput",
+    "category": "Forms",
+    "summary": "locale=\"ja-JP\" と増減ステッパーを備えた数値入力。",
+    "importCode": "import { NumberInput, NumberInputControl, NumberInputDecrement, NumberInputGroup, NumberInputIncrement, NumberInputScrubArea, NumberInputScrubAreaCursor, createNumberInputController } from \"@mkx419/rize-ui/number-input\";",
+    "uiSdkSlug": "number-input",
+    "demos": [
+      {
+        "name": "number-input/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": [
+      {
+        "name": "locale",
+        "type": "string",
+        "default": "\"ja-JP\"",
+        "description": "数値フォーマット（桁区切り・小数点等）のロケール。"
+      }
+    ]
+  },
+  {
+    "slug": "otp-input",
+    "name": "OTPInput",
+    "category": "Forms",
+    "summary": "1 桁ずつフォーカス移動・ペースト分割に対応するワンタイムコード入力。",
+    "importCode": "import { OTPInput, OTPInputGroup, OTPInputSeparator, OTPInputSlot, createOTPInputController } from \"@mkx419/rize-ui/otp-input\";",
+    "uiSdkSlug": "otp-input",
+    "demos": [
+      {
+        "name": "otp-input/basic",
+        "title": "6 桁コード入力"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "password-input",
+    "name": "PasswordInput",
+    "category": "Forms",
+    "summary": "表示／非表示トグルを内蔵したパスワード入力。",
+    "importCode": "import { PasswordInput, PasswordInputControl, PasswordInputToggle, createPasswordInputController } from \"@mkx419/rize-ui/password-input\";",
+    "uiSdkSlug": "password-input",
+    "demos": [
+      {
+        "name": "password-input/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "radio",
+    "name": "Radio",
+    "category": "Forms",
+    "summary": "矢印キー移動とフォーム送信に対応するラジオボタン＆グループ。",
+    "importCode": "import { Radio, RadioGroup, createRadioGroupController } from \"@mkx419/rize-ui/radio\";",
+    "uiSdkSlug": "radio",
+    "demos": [
+      {
+        "name": "radio/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": [
+      {
+        "name": "size",
+        "type": "\"lg\" | \"md\" | \"sm\"",
+        "default": "\"md\"",
+        "description": "ラジオボタンのサイズ。"
+      },
+      {
+        "name": "orientation",
+        "component": "RadioGroup",
+        "type": "\"vertical\" | \"horizontal\"",
+        "default": "\"vertical\"",
+        "description": "ラジオ項目の並び方向。"
+      }
+    ]
+  },
+  {
+    "slug": "rating",
+    "name": "Rating",
+    "category": "Forms",
+    "summary": "整数・半星（0.5 刻み）評価とキーボード操作に対応するレーティング。",
+    "importCode": "import { Rating, RatingItem, createRatingController } from \"@mkx419/rize-ui/rating\";",
+    "uiSdkSlug": "rating",
+    "demos": [
+      {
+        "name": "rating/basic",
+        "title": "基本（1 刻み）",
+        "description": "矢印キーでもスコアを切り替えられます。"
+      },
+      {
+        "name": "rating/half-steps",
+        "title": "0.5 刻み（半星評価）",
+        "description": "step={0.5} を指定すると、各星の左半分・右半分が個別のラジオとして選択できます。"
+      }
+    ],
+    "props": [
+      {
+        "name": "size",
+        "type": "\"sm\" | \"md\" | \"lg\"",
+        "default": "\"md\"",
+        "description": "星アイコンのサイズ。"
+      },
+      {
+        "name": "getValueLabel",
+        "type": "(score: number, max: number) => string",
+        "default": "(score, max) => `${max}段階中${score}`",
+        "description": "各スコアのスクリーンリーダー用ラベル生成関数。"
+      }
+    ]
+  },
+  {
+    "slug": "select",
+    "name": "Select",
+    "category": "Forms",
+    "summary": "ポップアップリストから値を選ぶアクセシブルなセレクト。",
+    "importCode": "import { Select, SelectContent, SelectGroup, SelectGroupLabel, SelectItem, SelectLabel, SelectSeparator, SelectTrigger, SelectValue, createSelectController, type ListData } from \"@mkx419/rize-ui/select\";",
+    "uiSdkSlug": "select",
+    "demos": [
+      {
+        "name": "select/basic",
+        "title": "基本の使い方"
+      },
+      {
+        "name": "select/grouped",
+        "title": "グループ付き"
+      }
+    ],
+    "props": [
+      {
+        "name": "size",
+        "component": "SelectTrigger",
+        "type": "\"lg\" | \"md\" | \"sm\"",
+        "default": "\"md\"",
+        "description": "セレクトトリガーの高さ・余白サイズ。"
+      }
+    ]
+  },
+  {
+    "slug": "slider",
+    "name": "Slider",
+    "category": "Forms",
+    "summary": "単一値・範囲選択・キーボード操作に対応するスライダー。",
+    "importCode": "import { Slider, SliderControl, SliderIndicator, SliderThumb, SliderTrack, SliderValue } from \"@mkx419/rize-ui/slider\";",
+    "uiSdkSlug": "slider",
+    "demos": [
+      {
+        "name": "slider/basic",
+        "title": "単一スライダー"
+      },
+      {
+        "name": "slider/range",
+        "title": "範囲スライダー"
+      }
+    ],
+    "props": [
+      {
+        "name": "locale",
+        "type": "string",
+        "default": "\"ja-JP\"",
+        "description": "値・単位フォーマットのロケール。"
+      }
+    ]
+  },
+  {
+    "slug": "switch",
+    "name": "Switch",
+    "category": "Forms",
+    "summary": "設定の有効／無効を切り替えるスイッチ。",
+    "importCode": "import { Switch, createSwitchController } from \"@mkx419/rize-ui/switch\";",
+    "uiSdkSlug": "switch",
+    "demos": [
+      {
+        "name": "switch/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": [
+      {
+        "name": "size",
+        "type": "\"lg\" | \"md\" | \"sm\"",
+        "default": "\"md\"",
+        "description": "スイッチのサイズ。"
+      }
+    ]
+  },
+  {
+    "slug": "textarea",
+    "name": "Textarea",
+    "category": "Forms",
+    "summary": "autoResize やバリデーション状態に対応する複数行テキスト入力。",
+    "importCode": "import { Textarea } from \"@mkx419/rize-ui/textarea\";",
+    "uiSdkSlug": "textarea",
+    "demos": [
+      {
+        "name": "textarea/basic",
+        "title": "自動リサイズ・文字数カウント"
+      }
+    ],
+    "props": [
+      {
+        "name": "size",
+        "type": "\"lg\" | \"md\" | \"sm\"",
+        "default": "\"md\"",
+        "description": "テキストエリアの文字サイズ・余白サイズ。"
+      }
+    ]
+  },
+  {
+    "slug": "time-input",
+    "name": "TimeInput",
+    "category": "Forms",
+    "summary": "locale=\"ja-JP\"・24 時間表記デフォルトのセグメント時刻入力。",
+    "importCode": "import { TimeInput, TimeInputSegment, createTimeInputController } from \"@mkx419/rize-ui/time-input\";",
+    "uiSdkSlug": "time-input",
+    "demos": [
+      {
+        "name": "time-input/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": [
+      {
+        "name": "locale",
+        "type": "string",
+        "default": "\"ja-JP\"",
+        "description": "時刻フォーマットのロケール。"
+      },
+      {
+        "name": "hourCycle",
+        "type": "12 | 24",
+        "default": "24",
+        "description": "12 時間 / 24 時間表記の指定。"
+      }
+    ]
+  },
+  {
+    "slug": "aspect-ratio",
+    "name": "AspectRatio",
+    "category": "Layout",
+    "summary": "メディアやプレースホルダーを指定のアスペクト比で保つコンテナ。",
+    "importCode": "import { AspectRatio } from \"@mkx419/rize-ui/aspect-ratio\";",
+    "demos": [
+      {
+        "name": "aspect-ratio/basic",
+        "title": "16:9 コンテナ"
+      }
+    ],
+    "props": [
+      {
+        "name": "ratio",
+        "type": "number",
+        "default": "16 / 9",
+        "description": "横幅に対する高さの比率（例: `16 / 9`, `4 / 3`, `1`）。"
+      }
+    ]
+  },
+  {
+    "slug": "card",
+    "name": "Card",
+    "category": "Layout",
+    "summary": "ヘッダー・本文・フッターを構造化するフラットなサーフェスカード。",
+    "importCode": "import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from \"@mkx419/rize-ui/card\";",
+    "demos": [
+      {
+        "name": "card/basic",
+        "title": "基本の構成"
+      }
+    ],
+    "props": [
+      {
+        "name": "elevation",
+        "type": "\"flat\" | \"sm\" | \"md\"",
+        "default": "\"flat\"",
+        "description": "枠線のコントラスト強度。"
+      }
+    ]
+  },
+  {
+    "slug": "collapsible",
+    "name": "Collapsible",
+    "category": "Layout",
+    "summary": "単一セクションを開閉するコラプシブルパネル。",
+    "importCode": "import { Collapsible, CollapsiblePanel, CollapsibleTrigger, createCollapsibleController } from \"@mkx419/rize-ui/collapsible\";",
+    "uiSdkSlug": "collapsible",
+    "demos": [
+      {
+        "name": "collapsible/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "resizable",
+    "name": "Resizable",
+    "category": "Layout",
+    "summary": "ポインター・キーボード双方で領域比率を変更できるリサイズパネル。",
+    "importCode": "import { Resizable, ResizableHandle, ResizablePanel, createResizableController, resizableStorageKey } from \"@mkx419/rize-ui/resizable\";",
+    "uiSdkSlug": "resizable",
+    "demos": [
+      {
+        "name": "resizable/basic",
+        "title": "水平分割パネル"
+      }
+    ],
+    "props": [
+      {
+        "name": "withHandle",
+        "component": "ResizableHandle",
+        "type": "boolean",
+        "default": "true",
+        "description": "ハンドル中央にグリップアイコンを表示します。"
+      }
+    ]
+  },
+  {
+    "slug": "scroll-area",
+    "name": "ScrollArea",
+    "category": "Layout",
+    "summary": "ネイティブスクロールにカスタムスクロールバーを添えるスクロール領域。",
+    "importCode": "import { ScrollArea, ScrollAreaContent, ScrollAreaCorner, ScrollAreaScrollToEnd, ScrollAreaScrollbar, ScrollAreaThumb, ScrollAreaViewport, createScrollAreaController } from \"@mkx419/rize-ui/scroll-area\";",
+    "uiSdkSlug": "scroll-area",
+    "demos": [
+      {
+        "name": "scroll-area/basic",
+        "title": "縦スクロール領域"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "separator",
+    "name": "Separator",
+    "category": "Layout",
+    "summary": "水平・垂直の 1px 区切り線（アクセシビリティ属性対応）。",
+    "importCode": "import { Separator } from \"@mkx419/rize-ui/separator\";",
+    "uiSdkSlug": "separator",
+    "demos": [
+      {
+        "name": "separator/basic",
+        "title": "水平・垂直区切り線"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "accordion",
+    "name": "Accordion",
+    "category": "Navigation",
+    "summary": "見出しトリガーで複数セクションを開閉できるアコーディオン。",
+    "importCode": "import { Accordion, AccordionItem, AccordionPanel, AccordionTrigger } from \"@mkx419/rize-ui/accordion\";",
+    "uiSdkSlug": "accordion",
+    "demos": [
+      {
+        "name": "accordion/basic",
+        "title": "よくある質問（FAQ）"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "breadcrumb",
+    "name": "Breadcrumb",
+    "category": "Navigation",
+    "summary": "現在位置の階層を示すパンくずリスト。",
+    "importCode": "import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from \"@mkx419/rize-ui/breadcrumb\";",
+    "demos": [
+      {
+        "name": "breadcrumb/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": [
+      {
+        "name": "aria-label",
+        "type": "string",
+        "default": "\"現在位置\"",
+        "description": "パンくずナビゲーションのアクセシブル名。"
+      }
+    ]
+  },
+  {
+    "slug": "carousel",
+    "name": "Carousel",
+    "category": "Navigation",
+    "summary": "スワイプ・ボタン・インジケータに対応するカルーセル。",
+    "importCode": "import { Carousel, CarouselContent, CarouselIndicator, CarouselIndicatorGroup, CarouselItem, CarouselNext, CarouselPlayToggle, CarouselPrevious, CarouselViewport, createCarouselController } from \"@mkx419/rize-ui/carousel\";",
+    "uiSdkSlug": "carousel",
+    "demos": [
+      {
+        "name": "carousel/basic",
+        "title": "ループ付きカルーセル"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "menubar",
+    "name": "Menubar",
+    "category": "Navigation",
+    "summary": "複数メニューを水平に連結し矢印キーで横断できるメニューバー。",
+    "importCode": "import { Menubar, createMenubarController } from \"@mkx419/rize-ui/menubar\";",
+    "uiSdkSlug": "menubar",
+    "demos": [
+      {
+        "name": "menubar/basic",
+        "title": "アプリケーションメニュー"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "navigation-menu",
+    "name": "NavigationMenu",
+    "category": "Navigation",
+    "summary": "サイトナビゲーションと展開パネルを管理するナビゲーションメニュー。",
+    "importCode": "import { NavigationMenu, NavigationMenuContent, NavigationMenuIndicator, NavigationMenuItem, NavigationMenuLink, NavigationMenuLinkIcon, NavigationMenuList, NavigationMenuTrigger, NavigationMenuViewport, createNavigationMenuController } from \"@mkx419/rize-ui/navigation-menu\";",
+    "uiSdkSlug": "navigation-menu",
+    "demos": [
+      {
+        "name": "navigation-menu/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "pagination",
+    "name": "Pagination",
+    "category": "Navigation",
+    "summary": "ページ番号・前後移動・省略記号を備えたページネーション。",
+    "importCode": "import { Pagination, PaginationEllipsis, PaginationItem, PaginationLink, PaginationList, PaginationNext, PaginationPrevious, createPaginationController } from \"@mkx419/rize-ui/pagination\";",
+    "uiSdkSlug": "pagination",
+    "demos": [
+      {
+        "name": "pagination/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "stepper",
+    "name": "Stepper",
+    "category": "Navigation",
+    "summary": "複数ステップの進行・完了状態とパネル切替を管理するステッパー。",
+    "importCode": "import { Stepper, StepperDescription, StepperIndicator, StepperItem, StepperList, StepperNext, StepperPanel, StepperPrevious, StepperSeparator, StepperTitle, StepperTrigger, createStepperController } from \"@mkx419/rize-ui/stepper\";",
+    "uiSdkSlug": "stepper",
+    "demos": [
+      {
+        "name": "stepper/basic",
+        "title": "水平ステッパー"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "tabs",
+    "name": "Tabs",
+    "category": "Navigation",
+    "summary": "Underline 型と Pill 型を切り替えられるタブコンポーネント。",
+    "importCode": "import { Tabs, TabsList, TabsPanel, TabsTab, TabsTabIcon } from \"@mkx419/rize-ui/tabs\";",
+    "uiSdkSlug": "tabs",
+    "demos": [
+      {
+        "name": "tabs/basic",
+        "title": "Underline 型"
+      },
+      {
+        "name": "tabs/pill",
+        "title": "Pill 型"
+      }
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "component": "TabsList",
+        "type": "\"underline\" | \"pill\"",
+        "default": "\"underline\"",
+        "description": "タブリストの表示スタイル。子要素の TabsTab にも自動継承されます。"
+      },
+      {
+        "name": "variant",
+        "component": "TabsTab",
+        "type": "\"underline\" | \"pill\"",
+        "default": "\"underline\"",
+        "description": "タブ個別の表示スタイル（省略時は親の TabsList の variant を継承）。"
+      }
+    ]
+  },
+  {
+    "slug": "avatar",
+    "name": "Avatar",
+    "category": "Data Display",
+    "summary": "画像とフォールバック表示を切り替えるプロフィール用アバター。",
+    "importCode": "import { Avatar, AvatarFallback, AvatarImage } from \"@mkx419/rize-ui/avatar\";",
+    "uiSdkSlug": "avatar",
+    "demos": [
+      {
+        "name": "avatar/basic",
+        "title": "サイズ一覧"
+      }
+    ],
+    "props": [
+      {
+        "name": "size",
+        "type": "\"lg\" | \"md\" | \"sm\"",
+        "default": "\"md\"",
+        "description": "アバターの直径と文字サイズ。"
+      }
+    ]
+  },
+  {
+    "slug": "badge",
+    "name": "Badge",
+    "category": "Data Display",
+    "summary": "テーブル行やカード内の状態（公開中・処理中・完了・エラーなど）を識別するステータスバッジ。",
+    "importCode": "import { Badge } from \"@mkx419/rize-ui/badge\";",
+    "demos": [
+      {
+        "name": "badge/status",
+        "title": "ステータス表現",
+        "description": "一覧テーブルなど密度が高い画面では dot バリアントを使うと視覚ノイズを抑えられます。"
+      }
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "type": "\"subtle\" | \"solid\" | \"outline\" | \"dot\"",
+        "default": "\"subtle\"",
+        "description": "視覚スタイル。高密度な一覧では dot を推奨します。"
+      },
+      {
+        "name": "color",
+        "type": "\"neutral\" | \"primary\" | \"info\" | \"success\" | \"warning\" | \"danger\"",
+        "default": "\"neutral\"",
+        "description": "状態の意味に対応するセマンティックカラー。"
+      },
+      {
+        "name": "size",
+        "type": "\"md\" | \"sm\"",
+        "default": "\"md\"",
+        "description": "バッジの余白サイズ。"
+      },
+      {
+        "name": "dot",
+        "type": "boolean",
+        "default": "false",
+        "description": "ステータスドットを表示します（variant 省略時は variant=\"dot\" になります）。"
+      }
+    ]
+  },
+  {
+    "slug": "code-block",
+    "name": "CodeBlock",
+    "category": "Data Display",
+    "summary": "Shiki ハイライト・行番号ガター・ワンクリックコピーを備えたコードブロック。",
+    "importCode": "import { CodeBlock, DEFAULT_CODE_THEMES, highlightCode, type CodeBlockThemes } from \"@mkx419/rize-ui/code-block\";",
+    "demos": [
+      {
+        "name": "code-block/basic",
+        "title": "ヘッダー・行番号・コピー付き"
+      }
+    ],
+    "props": [
+      {
+        "name": "code",
+        "type": "string",
+        "required": true,
+        "description": "表示・ハイライト対象のソースコード。"
+      },
+      {
+        "name": "lang",
+        "type": "string",
+        "default": "\"text\"",
+        "description": "Shiki のシンタックスハイライト言語名（例: `\"ts\"`, `\"svelte\"`, `\"bash\"`）。"
+      },
+      {
+        "name": "title",
+        "type": "string",
+        "description": "ヘッダーバーに表示するファイル名やタイトル。"
+      },
+      {
+        "name": "showLang",
+        "type": "boolean",
+        "default": "false",
+        "description": "ヘッダーバーに言語バッジを表示します。"
+      },
+      {
+        "name": "showLineNumbers",
+        "type": "boolean",
+        "default": "false",
+        "description": "左側に行番号ガターを表示します。"
+      },
+      {
+        "name": "copyable",
+        "type": "boolean",
+        "default": "true",
+        "description": "ワンクリックコピーボタンを表示します。"
+      },
+      {
+        "name": "copyLabel",
+        "type": "string",
+        "default": "\"コピー\"",
+        "description": "コピーボタンの通常時ラベル。"
+      },
+      {
+        "name": "copiedLabel",
+        "type": "string",
+        "default": "\"コピー済み\"",
+        "description": "コピー完了時の一時ラベル。"
+      },
+      {
+        "name": "themes",
+        "type": "CodeBlockThemes",
+        "default": "{ light: \"github-light\", dark: \"github-dark\" }",
+        "description": "ライト・ダークそれぞれの Shiki テーマ設定。"
+      },
+      {
+        "name": "onCopy",
+        "type": "(code: string) => void",
+        "description": "コピー成功時に呼ばれるコールバック。"
+      }
+    ]
+  },
+  {
+    "slug": "empty",
+    "name": "Empty",
+    "category": "Data Display",
+    "summary": "検索結果 0 件やデータ未登録時を示すエンプティステート。",
+    "importCode": "import { Empty, EmptyActions, EmptyDescription, EmptyIcon, EmptyTitle } from \"@mkx419/rize-ui/empty\";",
+    "demos": [
+      {
+        "name": "empty/basic",
+        "title": "基本の構成"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "kbd",
+    "name": "Kbd",
+    "category": "Data Display",
+    "summary": "キーボードショートカットや操作キーを示すインライン表記。",
+    "importCode": "import { Kbd } from \"@mkx419/rize-ui/kbd\";",
+    "demos": [
+      {
+        "name": "kbd/basic",
+        "title": "ショートカット表記"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "meter",
+    "name": "Meter",
+    "category": "Data Display",
+    "summary": "しきい値（low / high / optimum）表示を備えたメーター。",
+    "importCode": "import { Meter, MeterIndicator, MeterLabel, MeterTrack, MeterValue } from \"@mkx419/rize-ui/meter\";",
+    "uiSdkSlug": "meter",
+    "demos": [
+      {
+        "name": "meter/basic",
+        "title": "しきい値付きメーター"
+      }
+    ],
+    "props": [
+      {
+        "name": "low",
+        "type": "number",
+        "description": "低水準域の上限しきい値（`data-optimum` 判定に使用）。"
+      },
+      {
+        "name": "high",
+        "type": "number",
+        "description": "高水準域の下限しきい値（`data-optimum` 判定に使用）。"
+      },
+      {
+        "name": "optimum",
+        "type": "number",
+        "description": "最適とみなす基準値（`data-optimum` の状態色を決定）。"
+      },
+      {
+        "name": "min",
+        "type": "number",
+        "default": "0",
+        "description": "メーターの最小値。"
+      },
+      {
+        "name": "max",
+        "type": "number",
+        "default": "100",
+        "description": "メーターの最大値。"
+      },
+      {
+        "name": "locale",
+        "type": "string",
+        "default": "\"ja-JP\"",
+        "description": "数値・パーセント表記のロケール。"
+      }
+    ]
+  },
+  {
+    "slug": "skeleton",
+    "name": "Skeleton",
+    "category": "Data Display",
+    "summary": "読み込み中のプレースホルダーを示すスケルトン。",
+    "importCode": "import { Skeleton } from \"@mkx419/rize-ui/skeleton\";",
+    "demos": [
+      {
+        "name": "skeleton/basic",
+        "title": "カードプレースホルダー"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "table",
+    "name": "Table",
+    "category": "Data Display",
+    "summary": "横スクロールラッパーと明確な罫線を備えたデータテーブル。",
+    "importCode": "import { Table, TableBody, TableCaption, TableCell, TableFooter, TableHead, TableHeader, TableRow } from \"@mkx419/rize-ui/table\";",
+    "demos": [
+      {
+        "name": "table/basic",
+        "title": "請求履歴テーブル"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "timeline",
+    "name": "Timeline",
+    "category": "Data Display",
+    "summary": "進捗履歴やイベントを時系列に表示するタイムライン。",
+    "importCode": "import { Timeline, TimelineConnector, TimelineDescription, TimelineItem, TimelineMarker, TimelineTime, TimelineTitle, createTimelineController } from \"@mkx419/rize-ui/timeline\";",
+    "uiSdkSlug": "timeline",
+    "demos": [
+      {
+        "name": "timeline/basic",
+        "title": "注文・配送履歴"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "tree",
+    "name": "Tree",
+    "category": "Data Display",
+    "summary": "階層構造をキーボード操作で展開・選択できるツリービュー。",
+    "importCode": "import { Tree, TreeGroup, TreeItem, TreeItemCheckbox, TreeItemIndicator, TreeItemLabel, createTreeController } from \"@mkx419/rize-ui/tree\";",
+    "uiSdkSlug": "tree",
+    "demos": [
+      {
+        "name": "tree/basic",
+        "title": "ファイルツリー"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "alert",
+    "name": "Alert",
+    "category": "Feedback",
+    "summary": "info / success / warning / danger / neutral の状態通知アラート。",
+    "importCode": "import { Alert, AlertDescription, AlertTitle } from \"@mkx419/rize-ui/alert\";",
+    "demos": [
+      {
+        "name": "alert/basic",
+        "title": "セマンティックカラー一覧"
+      }
+    ],
+    "props": [
+      {
+        "name": "variant",
+        "type": "\"outline\" | \"subtle\"",
+        "default": "\"outline\"",
+        "description": "枠線重視（outline）か淡い背景付き（subtle）かの視覚スタイル。"
+      },
+      {
+        "name": "color",
+        "type": "\"neutral\" | \"info\" | \"success\" | \"warning\" | \"danger\"",
+        "default": "\"info\"",
+        "description": "通知の意味に応じたセマンティックカラー。danger / warning 時は role=\"alert\" を自動付与します。"
+      }
+    ]
+  },
+  {
+    "slug": "progress",
+    "name": "Progress",
+    "category": "Feedback",
+    "summary": "確定値・不確定状態に対応するプログレスバー。",
+    "importCode": "import { Progress, ProgressIndicator, ProgressLabel, ProgressTrack, ProgressValue } from \"@mkx419/rize-ui/progress\";",
+    "uiSdkSlug": "progress",
+    "demos": [
+      {
+        "name": "progress/basic",
+        "title": "確定プログレスバー"
+      }
+    ],
+    "props": [
+      {
+        "name": "locale",
+        "type": "string",
+        "default": "\"ja-JP\"",
+        "description": "進捗値・パーセント表記のロケール。"
+      }
+    ]
+  },
+  {
+    "slug": "spinner",
+    "name": "Spinner",
+    "category": "Feedback",
+    "summary": "処理中を示すアクセシブルなローディングスピナー。",
+    "importCode": "import { Spinner } from \"@mkx419/rize-ui/spinner\";",
+    "demos": [
+      {
+        "name": "spinner/basic",
+        "title": "サイズとボタン内表示"
+      }
+    ],
+    "props": [
+      {
+        "name": "size",
+        "type": "\"sm\" | \"md\" | \"lg\"",
+        "default": "\"md\"",
+        "description": "スピナーアイコンのサイズ。"
+      },
+      {
+        "name": "label",
+        "type": "string",
+        "default": "\"読み込み中\"",
+        "description": "スクリーンリーダー向けに読み上げる状態ラベル（`aria-label`）。"
+      }
+    ]
+  },
+  {
+    "slug": "toast",
+    "name": "Toast",
+    "category": "Feedback",
+    "summary": "ルートに <Toaster /> を配置し toast() 関数で呼び出す通知システム。",
+    "importCode": "import { Toaster, createToaster, toast } from \"@mkx419/rize-ui/toast\";",
+    "uiSdkSlug": "toast",
+    "demos": [
+      {
+        "name": "toast/basic",
+        "title": "通知バリエーション"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "alert-dialog",
+    "name": "AlertDialog",
+    "category": "Overlays",
+    "summary": "破壊的操作などの確認に特化したモーダルダイアログ。",
+    "importCode": "import { AlertDialog, AlertDialogClose, AlertDialogContent, AlertDialogDescription, AlertDialogFooter, AlertDialogHeader, AlertDialogTitle, AlertDialogTrigger, createAlertDialogController, createConfirm } from \"@mkx419/rize-ui/alert-dialog\";",
+    "uiSdkSlug": "alert-dialog",
+    "demos": [
+      {
+        "name": "alert-dialog/basic",
+        "title": "削除確認ダイアログ"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "command",
+    "name": "Command",
+    "category": "Overlays",
+    "summary": "キーボード主導で検索・アクション実行を行えるコマンドパレット。",
+    "importCode": "import { Command, CommandEmpty, CommandGroup, CommandGroupLabel, CommandInput, CommandItem, CommandItemIcon, CommandList, CommandPage, CommandSeparator, CommandShortcut, CommandStatus, createCommandController } from \"@mkx419/rize-ui/command\";",
+    "uiSdkSlug": "command",
+    "demos": [
+      {
+        "name": "command/basic",
+        "title": "コマンドパレット"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "dialog",
+    "name": "Dialog",
+    "category": "Overlays",
+    "summary": "フォーカストラップと背景不活性化を備えたモーダルダイアログ。",
+    "importCode": "import { Dialog, DialogClose, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger, createDialogController } from \"@mkx419/rize-ui/dialog\";",
+    "uiSdkSlug": "dialog",
+    "demos": [
+      {
+        "name": "dialog/basic",
+        "title": "基本のモーダル"
+      }
+    ],
+    "props": [
+      {
+        "name": "showClose",
+        "component": "DialogContent",
+        "type": "boolean",
+        "default": "true",
+        "description": "右上に閉じる（×）ボタンを表示します。"
+      }
+    ]
+  },
+  {
+    "slug": "drawer",
+    "name": "Drawer",
+    "category": "Overlays",
+    "summary": "画面の上下左右から引き出すフラットなサイドシート／ドロワー。",
+    "importCode": "import { Drawer, DrawerClose, DrawerContent, DrawerDescription, DrawerFooter, DrawerHeader, DrawerTitle, DrawerTrigger, createDrawerController } from \"@mkx419/rize-ui/drawer\";",
+    "uiSdkSlug": "drawer",
+    "demos": [
+      {
+        "name": "drawer/basic",
+        "title": "サイドドロワー"
+      }
+    ],
+    "props": [
+      {
+        "name": "showClose",
+        "component": "DrawerContent",
+        "type": "boolean",
+        "default": "true",
+        "description": "右上に閉じる（×）ボタンを表示します。"
+      }
+    ]
+  },
+  {
+    "slug": "hover-card",
+    "name": "HoverCard",
+    "category": "Overlays",
+    "summary": "ホバーやフォーカスで補足情報をプレビュー表示するホバーカード。",
+    "importCode": "import { HoverCard, HoverCardArrow, HoverCardContent, HoverCardTrigger, createHoverCardController } from \"@mkx419/rize-ui/hover-card\";",
+    "uiSdkSlug": "hover-card",
+    "demos": [
+      {
+        "name": "hover-card/basic",
+        "title": "プロフィールプレビュー"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "menu",
+    "name": "Menu",
+    "category": "Overlays",
+    "summary": "項目・チェックボックス・サブメニューに対応するドロップダウンメニュー。",
+    "importCode": "import { Menu, MenuCheckboxItem, MenuContent, MenuGroup, MenuGroupLabel, MenuItem, MenuItemIcon, MenuRadioGroup, MenuRadioItem, MenuSeparator, MenuSub, MenuSubContent, MenuSubTrigger, MenuTrigger, createMenuController, type MenuData } from \"@mkx419/rize-ui/menu\";",
+    "uiSdkSlug": "menu",
+    "demos": [
+      {
+        "name": "menu/basic",
+        "title": "ドロップダウンメニュー"
+      }
+    ],
+    "props": [
+      {
+        "name": "color",
+        "component": "MenuItem",
+        "type": "\"neutral\" | \"danger\"",
+        "default": "\"neutral\"",
+        "description": "メニュー項目の意味カラー。削除などの破壊的操作には danger を使います。"
+      }
+    ]
+  },
+  {
+    "slug": "popover",
+    "name": "Popover",
+    "category": "Overlays",
+    "summary": "トリガー付近にリッチな補足 UI や操作フォームを重ねるポップオーバー。",
+    "importCode": "import { Popover, PopoverClose, PopoverContent, PopoverDescription, PopoverTitle, PopoverTrigger, createPopoverController } from \"@mkx419/rize-ui/popover\";",
+    "uiSdkSlug": "popover",
+    "demos": [
+      {
+        "name": "popover/basic",
+        "title": "クイックヘルプ"
+      }
+    ],
+    "props": []
+  },
+  {
+    "slug": "tooltip",
+    "name": "Tooltip",
+    "category": "Overlays",
+    "summary": "ホバーとキーボードフォーカスで短いヒントを表示するツールチップ。",
+    "importCode": "import { Tooltip, TooltipContent, TooltipShortcut, TooltipTrigger } from \"@mkx419/rize-ui/tooltip\";",
+    "uiSdkSlug": "tooltip",
+    "demos": [
+      {
+        "name": "tooltip/basic",
+        "title": "基本の使い方"
+      }
+    ],
+    "props": []
+  }
+]

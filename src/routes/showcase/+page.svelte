@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { docHref } from "../../docs/paths.js";
+
   import {
     Accordion,
     AccordionItem,
@@ -223,6 +225,12 @@
       </div>
 
       <div class="flex items-center gap-4">
+        <a
+          href={docHref("/")}
+          class="rounded-xs border border-neutral-border px-3 py-1.5 text-caption font-medium text-neutral-fg transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle"
+        >
+          ドキュメント
+        </a>
         <Field orientation="horizontal" class="items-center gap-2">
           <Switch
             checked={darkMode}

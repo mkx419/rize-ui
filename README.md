@@ -2,14 +2,15 @@
 
 **Svelte 5** + **Tailwind CSS v4** + **[@ui-sdk/svelte](https://ui-sdk.dev)** をベースに、**shadcn/ui** と **デジタル庁デザインシステム（DADS）** を参考にして構築した汎用 UI コンポーネントライブラリです。
 
-- **Storybook（ドキュメント＆デモ）**: https://mkx419.github.io/rize-ui/
+- **ドキュメント＆デモ**: https://mkx419.github.io/rize-ui/
+- **llms.txt**: https://mkx419.github.io/rize-ui/llms.txt
 
 ## 主な特徴
 
 - **全 63 コンポーネント**: フォーム・選択・レイアウト・ナビゲーション・データ表示・オーバーレイ・フィードバックまで汎用 UI を網羅。
 - **OKLCH + APCA-W3 検証済みカラーシステム**: sRGB 色域内でライト／ダーク両対応の知覚コントラストを数値検証。非重複 2 層フォーカスリングを採用。
 - **日本仕様デフォルト**: `Calendar`・`DatePicker`・`DateInput`・`TimeInput`（24時間表記）・`NumberInput`・`Meter`・`Progress`・`Slider` で `locale="ja-JP"` をデフォルト設定（props で上書き可能）。
-- **アクセシビリティ＆エージェント対応**: WAI-ARIA 準拠・キーボード操作・RTL 対応・`@ui-sdk/svelte/agent` による操作に対応。
+- **アクセシビリティ＆エージェント対応**: WAI-ARIA 準拠・キーボード操作・RTL 対応・`@ui-sdk/svelte/agent` に加え、ベストプラクティスと単一ソースコード例を同梱した Agent Skill（`skills/rize-ui/`）と `/llms.txt` を提供。
 - **ツリーシェイキング最適化**: `"sideEffects": ["*.css"]` と全 63 コンポーネントのサブパス export を提供。ルート import でもサブパス import でも未使用コンポーネントを完全に除去します。
 - **Lucide アイコン統一**: すべての内蔵アイコンに `@lucide/svelte/icons/*` を採用。
 
@@ -88,21 +89,21 @@ document.documentElement.classList.toggle("dark", isDark);
 | **Overlays**     | `AlertDialog`, `Command`, `Dialog`, `Drawer`, `HoverCard`, `Menu`, `Popover`, `Tooltip`                                                                                                                                                                               |
 | **Utility**      | `Head`, `cn`, `tv` (`@mkx419/rize-ui/utils`)                                                                                                                                                                                                                          |
 
-詳細な使い方・インタラクティブなデモ・APCA カラー設計根拠は [Storybook](https://mkx419.github.io/rize-ui/) を参照してください。
+詳細な使い方・インタラクティブなデモ・APCA カラー設計根拠（Hex コピー対応）は [ドキュメントサイト](https://mkx419.github.io/rize-ui/) を参照してください。
 
 ## 開発コマンド
 
 このプロジェクトは [Vite+](https://viteplus.dev/) (`vp`) を使用しています。
 
 ```bash
-vp install            # 依存関係のインストール
-vp run storybook      # Storybook を起動 (http://localhost:6006)
-vp run dev            # ショーケースアプリを起動
-vp check              # フォーマット・Lint・型チェック
-vp run check          # svelte-check 実行
-vp test --run         # ユニット・アクセシビリティ・ツリーシェイキングテスト
-vp run build          # 静的ビルド + svelte-package + publint
-vp run build-storybook # Storybook 静的ビルド (storybook-static/)
+vp install              # 依存関係のインストール
+vp run dev              # ドキュメント＆デモサイトを起動 (http://localhost:5173)
+vp run tokens:generate  # カラートークン CSS・ドキュメント JSON を再生成
+vp run skills:generate  # skills/rize-ui/ (SKILL.md + references) を再生成
+vp check                # フォーマット・Lint・型チェック
+vp run check            # svelte-check 実行
+vp test --run           # ユニット・トークン（sRGB/APCA）・ツリーシェイキングテスト
+vp run build            # 静的ドキュメントビルド + svelte-package + publint
 ```
 
 ## 謝辞

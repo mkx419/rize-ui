@@ -13,6 +13,7 @@ export default defineConfig({
     options: { typeAware: true, typeCheck: true },
   },
   fmt: {
+    ignorePatterns: ["skills/rize-ui/**"],
     sortTailwindcss: {
       stylesheet: "./src/routes/layout.css",
     },
@@ -29,6 +30,9 @@ export default defineConfig({
           filename.split(/[/\\]/).includes("node_modules") ? undefined : true,
       },
       adapter: adapter(),
+      paths: {
+        base: (process.env.BASE_PATH ?? "") as "" | `/${string}`,
+      },
     }),
     cn({
       content: ["./src/**/*.{js,ts,svelte}"],

@@ -1,10 +1,10 @@
 import { flushSync, mount, unmount, type Component } from "svelte";
 import { afterEach, describe, expect, it, vi } from "vite-plus/test";
 
-import Page from "../routes/+page.svelte";
+import ShowcasePage from "../routes/showcase/+page.svelte";
 import CustomBehaviorFixture from "./CustomBehaviorFixture.svelte";
 
-const storyModules = import.meta.glob<{ default: Component }>("../stories/**/*Story.svelte", {
+const demoModules = import.meta.glob<{ default: Component }>("../docs/demos/**/*.svelte", {
   eager: true,
 });
 
@@ -102,8 +102,8 @@ describe("rize-ui custom behaviors and wrapper defaults", () => {
 });
 
 describe("rize-ui strict-mode smoke mount", () => {
-  it("mounts all 63 component stories and showcase page under __UI_SDK_STRICT__", async () => {
-    const entries = Object.entries(storyModules);
+  it("mounts all single-source component demos and showcase page under __UI_SDK_STRICT__", async () => {
+    const entries = Object.entries(demoModules);
     expect(entries.length).toBeGreaterThanOrEqual(63);
 
     for (const [path, mod] of entries) {
@@ -118,7 +118,7 @@ describe("rize-ui strict-mode smoke mount", () => {
 
     const pageContainer = document.createElement("div");
     document.body.append(pageContainer);
-    const pageInstance = mount(Page, { target: pageContainer });
+    const pageInstance = mount(ShowcasePage, { target: pageContainer });
     flushSync();
     expect(pageContainer.querySelector("main")).toBeTruthy();
     await unmount(pageInstance);
