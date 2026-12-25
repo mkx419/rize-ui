@@ -35,4 +35,6 @@ vite.config.ts.timestamp-*
 /.agents/skills/svelte-core-bestpractices
 /.agents/skills/svelte-mcp-feedback
 /.agents/skills/ui-sdk
+/.agents/skills/yomiyasu
 # skills:end
+/.yomiyasu

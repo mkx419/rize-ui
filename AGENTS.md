@@ -1,7 +1,7 @@
 ## Project Configuration
 
 - **Language**: TypeScript
-- **Package Manager**: npm
+- **Package Manager**: pnpm
 - **Add-ons**: tailwindcss, devtools, sveltekit-adapter, ai-tools
 
 ---
@@ -65,3 +65,12 @@ release. Add a tool name to select part of the graph. For example, run
 - [ ] If setup, runtime, or package-manager behavior looks wrong, run `vp env doctor` and include its output when asking for help.
 
 <!--VITE PLUS END-->
+
+## rize-ui 開発ルール
+
+- **自動生成と Single Source of Truth**: `tokens/design-tokens.ts`、`src/lib/components/**` の `@component` / JSDoc、`src/docs/demos/**` を変更したら `vp run generate` を実行し、`tokens.generated.css`・`tokens.json`・`components.json`・`skills/rize-ui/` を再生成する（生成物は直接編集しない）。
+- **日本語ドキュメントと `yomiyasu`**: `README.md` やドキュメントの日本語文章を作成・更新するときは `yomiyasu` スキルを使って推敲する。
+- **表記ルール**: 固有名詞・API 名・トークン名以外の見出しやラベルは日本語で書く。「ライトモード」「ダークモード」と表記し、UI を見ればわかる操作説明は書かない。
+- **コンポーネント設計**: `Button` は 5 バリアント（`primary` / `secondary` / `ghost` / `danger` / `danger-outline`）に保ち、`Badge` は状態表示のみに使う（装飾用途で使わない）。
+- **テスト方針**: `@ui-sdk` 内部の振る舞いは重複テストせず、`rize-ui` 独自のロジック・トークン（sRGB / APCA）・ツリーシェイキング・生成物同期・`__UI_SDK_STRICT__` スモークテストに絞る。
+- **サードパーティスキル**: 外部スキルは `.agents/skills/` を git 管理せず、`skills-lock.json` と `.gitignore` で管理する。同梱配布するのは自前の `skills/rize-ui/` のみ。
