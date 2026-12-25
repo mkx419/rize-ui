@@ -3,7 +3,7 @@
 `SelectTrigger` — ポップアップリストから値を選ぶアクセシブルなセレクト。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/select
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-select--basic
+- Docs: https://mkx419.github.io/rize-ui/components/select/
 -->
 
 <script module lang="ts">
@@ -19,6 +19,7 @@
       `${DISABLED_CONTROL} data-disabled:font-normal`,
     ],
     variants: {
+      /** セレクトトリガーの高さ・余白サイズ。 */
       size: {
         lg: "min-h-12 px-4 py-2.5 text-body",
         md: "min-h-10 px-3 py-2 text-ui",

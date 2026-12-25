@@ -1,9 +1,11 @@
 <!--
 @component
-`Toaster` — ルートに配置して toast() 通知を描画するトースター。
+`Toaster` — ルートに <Toaster /> を配置し toast() 関数で呼び出す通知システム。
 
+- Title: Toast
+- Category: Feedback
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/toast
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-toast--default
+- Docs: https://mkx419.github.io/rize-ui/components/toast/
 -->
 
 <script module lang="ts">

@@ -2,7 +2,8 @@
 @component
 `Breadcrumb` — 現在位置の階層を示すパンくずリスト。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-breadcrumb--default
+- Category: Navigation
+- Docs: https://mkx419.github.io/rize-ui/components/breadcrumb/
 -->
 
 <script module lang="ts">
@@ -21,6 +22,7 @@
   }
 
   let {
+    /** パンくずナビゲーションのアクセシブル名。 */
     "aria-label": ariaLabel = "現在位置",
     class: className,
     children,

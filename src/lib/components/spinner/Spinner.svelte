@@ -2,7 +2,8 @@
 @component
 `Spinner` — 処理中を示すアクセシブルなローディングスピナー。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-spinner--sizes
+- Category: Feedback
+- Docs: https://mkx419.github.io/rize-ui/components/spinner/
 -->
 
 <script module lang="ts">
@@ -11,6 +12,7 @@
   const spinner = /* @__PURE__ */ tv({
     base: "inline-flex items-center justify-center text-primary-fg",
     variants: {
+      /** スピナーアイコンのサイズ。 */
       size: {
         sm: "[&>svg]:size-4",
         md: "[&>svg]:size-5",
@@ -33,6 +35,7 @@
   interface Props
     extends HTMLAttributes<HTMLSpanElement>,
       VariantProps<typeof spinner> {
+    /** スクリーンリーダー向けに読み上げる状態ラベル（`aria-label`）。 */
     label?: string;
   }
 

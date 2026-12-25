@@ -3,7 +3,7 @@
 `TabsList` — 関連パネルを切り替えるタブコンポーネント。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/tabs
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-tabs--underline
+- Docs: https://mkx419.github.io/rize-ui/components/tabs/
 -->
 
 <script module lang="ts">
@@ -12,6 +12,7 @@
   const tabsList = /* @__PURE__ */ tv({
     base: "relative isolate inline-flex items-center bg-neutral-bg-subtle data-[orientation=vertical]:flex-col data-[orientation=vertical]:items-stretch",
     variants: {
+      /** タブリストの表示スタイル。子要素の TabsTab にも自動継承されます。 */
       variant: {
         underline:
           "w-full gap-0 border-b border-neutral-border data-[orientation=vertical]:w-auto data-[orientation=vertical]:border-e data-[orientation=vertical]:border-b-0",

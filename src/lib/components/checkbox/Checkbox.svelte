@@ -1,9 +1,10 @@
 <!--
 @component
-`Checkbox` — 単体・グループ選択と不確定状態に対応するチェックボックス。
+`Checkbox` — 単体およびグループ選択・不確定状態に対応するチェックボックス。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/checkbox
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-checkbox--single
+- Docs: https://mkx419.github.io/rize-ui/components/checkbox/
 -->
 
 <script module lang="ts">
@@ -20,6 +21,7 @@
       DISABLED_CONTROL,
     ],
     variants: {
+      /** チェックボックスのサイズ。 */
       size: {
         lg: "size-6",
         md: "size-5",

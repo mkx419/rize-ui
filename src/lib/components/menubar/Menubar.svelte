@@ -2,8 +2,9 @@
 @component
 `Menubar` — 複数メニューを水平に連結し矢印キーで横断できるメニューバー。
 
+- Category: Navigation
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/menubar
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-menubar--application-menu
+- Docs: https://mkx419.github.io/rize-ui/components/menubar/
 -->
 
 <script module lang="ts">

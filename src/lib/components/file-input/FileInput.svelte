@@ -2,8 +2,9 @@
 @component
 `FileInput` — ドラッグ＆ドロップ対応のドロップゾーンとファイル一覧を備えたファイル入力。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/file-input
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-fileinput--dropzone
+- Docs: https://mkx419.github.io/rize-ui/components/file-input/
 -->
 
 <script module lang="ts">

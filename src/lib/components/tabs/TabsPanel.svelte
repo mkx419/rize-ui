@@ -3,7 +3,7 @@
 `TabsPanel` — 関連パネルを切り替えるタブコンポーネント。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/tabs
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-tabs--underline
+- Docs: https://mkx419.github.io/rize-ui/components/tabs/
 -->
 
 <script module lang="ts">

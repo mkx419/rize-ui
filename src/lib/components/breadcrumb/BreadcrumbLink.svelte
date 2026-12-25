@@ -2,7 +2,7 @@
 @component
 `BreadcrumbLink` — 現在位置の階層を示すパンくずリスト。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-breadcrumb--default
+- Docs: https://mkx419.github.io/rize-ui/components/breadcrumb/
 -->
 
 <script module lang="ts">

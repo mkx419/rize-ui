@@ -2,8 +2,9 @@
 @component
 `Textarea` — autoResize やバリデーション状態に対応する複数行テキスト入力。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/textarea
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-textarea--playground
+- Docs: https://mkx419.github.io/rize-ui/components/textarea/
 -->
 
 <script module lang="ts">
@@ -21,6 +22,7 @@
       DISABLED_INPUT,
     ],
     variants: {
+      /** テキストエリアの文字サイズ・余白サイズ。 */
       size: {
         lg: "px-4 py-3 text-body",
         md: "px-3 py-2.5 text-ui",

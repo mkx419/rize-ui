@@ -1,8 +1,9 @@
 <!--
 @component
-`Alert` — 状態通知用のアラートコンポーネント。
+`Alert` — info / success / warning / danger / neutral の状態通知アラート。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-alert--playground
+- Category: Feedback
+- Docs: https://mkx419.github.io/rize-ui/components/alert/
 -->
 
 <script module lang="ts">
@@ -11,10 +12,12 @@
   const alert = /* @__PURE__ */ tv({
     base: "flex items-start gap-3 rounded-sm border p-4 text-ui",
     variants: {
+      /** 枠線重視（outline）か淡い背景付き（subtle）かの視覚スタイル。 */
       variant: {
         outline: "bg-neutral-bg",
         subtle: "",
       },
+      /** 通知の意味に応じたセマンティックカラー。danger / warning 時は role="alert" を自動付与します。 */
       color: {
         neutral: "",
         info: "",

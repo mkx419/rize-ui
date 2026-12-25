@@ -1,9 +1,10 @@
 <!--
 @component
-`Button` — アクション実行用のボタンコンポーネント。
+`Button` — Primary / Secondary / Ghost の 3 段階の強調度と、破壊的操作用の Danger / Danger Outline を備えたボタン。
 
+- Category: Actions
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/button
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-button--playground
+- Docs: https://mkx419.github.io/rize-ui/components/button/
 -->
 
 <script lang="ts">

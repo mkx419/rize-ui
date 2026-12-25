@@ -2,7 +2,7 @@
 @component
 `AlertDescription` — 状態通知用のアラートコンポーネント。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-alert--playground
+- Docs: https://mkx419.github.io/rize-ui/components/alert/
 -->
 
 <script module lang="ts">

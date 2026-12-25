@@ -1,8 +1,9 @@
 <!--
 @component
-`Badge` — subtle / solid / outline / dot バリアントを備えたバッジ。
+`Badge` — テーブル行やカード内の状態（公開中・処理中・完了・エラーなど）を識別するステータスバッジ。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-badge--playground
+- Category: Data Display
+- Docs: https://mkx419.github.io/rize-ui/components/badge/
 -->
 
 <script module lang="ts">
@@ -11,12 +12,14 @@
   const badge = /* @__PURE__ */ tv({
     base: "inline-flex shrink-0 items-center justify-center gap-1.5 rounded-xs border border-transparent font-bold whitespace-nowrap",
     variants: {
+      /** 視覚スタイル。高密度な一覧では dot を推奨します。 */
       variant: {
         subtle: "",
         solid: "",
         outline: "bg-neutral-bg",
         dot: "border-neutral-border bg-neutral-bg-subtle text-neutral-fg",
       },
+      /** 状態の意味に対応するセマンティックカラー。 */
       color: {
         neutral: "",
         primary: "",
@@ -25,6 +28,7 @@
         warning: "",
         danger: "",
       },
+      /** バッジの余白サイズ。 */
       size: {
         md: "px-2.5 py-0.5 text-caption",
         sm: "px-2 py-0.5 text-caption",
@@ -157,6 +161,7 @@
   interface Props
     extends Omit<HTMLAttributes<HTMLSpanElement>, "color">,
       VariantProps<typeof badge> {
+    /** ステータスドットを表示します（variant 省略時は variant="dot" になります）。 */
     dot?: boolean;
     children?: Snippet;
   }

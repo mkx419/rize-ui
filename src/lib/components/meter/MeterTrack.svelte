@@ -3,7 +3,7 @@
 `MeterTrack` — しきい値表示を備えたメーター。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/meter
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-meter--default
+- Docs: https://mkx419.github.io/rize-ui/components/meter/
 -->
 
 <script module lang="ts">

@@ -3,7 +3,7 @@
 `PaginationItem` — ページ番号・前後移動・省略記号を備えたページネーション。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/pagination
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-pagination--default
+- Docs: https://mkx419.github.io/rize-ui/components/pagination/
 -->
 
 <script lang="ts">

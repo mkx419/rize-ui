@@ -2,7 +2,8 @@
 @component
 `Kbd` — キーボードショートカットや操作キーを示すインライン表記。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-kbd--shortcuts
+- Category: Data Display
+- Docs: https://mkx419.github.io/rize-ui/components/kbd/
 -->
 
 <script module lang="ts">

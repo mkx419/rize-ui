@@ -1,9 +1,10 @@
 <!--
 @component
-`Tabs` — 関連パネルを切り替えるタブコンポーネント。
+`Tabs` — Underline 型と Pill 型を切り替えられるタブコンポーネント。
 
+- Category: Navigation
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/tabs
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-tabs--underline
+- Docs: https://mkx419.github.io/rize-ui/components/tabs/
 -->
 
 <script module lang="ts">

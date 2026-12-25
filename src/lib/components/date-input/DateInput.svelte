@@ -2,8 +2,9 @@
 @component
 `DateInput` — locale="ja-JP"（YYYY/MM/DD）デフォルトのセグメント日付入力。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/date-input
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-dateinput--default
+- Docs: https://mkx419.github.io/rize-ui/components/date-input/
 -->
 
 <script module lang="ts">
@@ -43,6 +44,7 @@
 
   let {
     value = $bindable(),
+    /** 年月日の並び順・区切り文字を決めるロケール。 */
     locale = "ja-JP",
     class: className,
     ...rest

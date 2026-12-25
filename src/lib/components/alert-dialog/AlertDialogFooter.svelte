@@ -3,7 +3,7 @@
 `AlertDialogFooter` — 破壊的操作などの確認に特化したモーダルダイアログ。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/alert-dialog
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-alertdialog--default
+- Docs: https://mkx419.github.io/rize-ui/components/alert-dialog/
 -->
 
 <script module lang="ts">

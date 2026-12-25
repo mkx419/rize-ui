@@ -2,8 +2,9 @@
 @component
 `Autocomplete` — 自由入力を許容しながら候補をサジェストするオートコンプリート。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/autocomplete
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-autocomplete--default
+- Docs: https://mkx419.github.io/rize-ui/components/autocomplete/
 -->
 
 <script lang="ts">

@@ -2,8 +2,9 @@
 @component
 `OTPInput` — 1 桁ずつフォーカス移動・ペースト分割に対応するワンタイムコード入力。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/otp-input
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-otpinput--six-digits
+- Docs: https://mkx419.github.io/rize-ui/components/otp-input/
 -->
 
 <script module lang="ts">

@@ -1,9 +1,10 @@
 <!--
 @component
-`SegmentedControl` — 排他的な少数選択肢を切り替えるセグメントコントロール。
+`SegmentedControl` — 表示形式の切替など、排他的な少数選択肢を並べるセグメントコントロール。
 
+- Category: Actions
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/segmented-control
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-segmentedcontrol--horizontal
+- Docs: https://mkx419.github.io/rize-ui/components/segmented-control/
 -->
 
 <script module lang="ts">

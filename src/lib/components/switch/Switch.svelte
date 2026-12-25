@@ -1,9 +1,10 @@
 <!--
 @component
-`Switch` — 設定のオン／オフを切り替えるスイッチ。
+`Switch` — 設定の有効／無効を切り替えるスイッチ。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/switch
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-switch--playground
+- Docs: https://mkx419.github.io/rize-ui/components/switch/
 -->
 
 <script module lang="ts">
@@ -19,6 +20,7 @@
       DISABLED_CONTROL,
     ],
     variants: {
+      /** スイッチのサイズ。 */
       size: {
         lg: "h-7 w-12.5",
         md: "h-6 w-11",

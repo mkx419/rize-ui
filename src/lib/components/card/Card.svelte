@@ -1,8 +1,9 @@
 <!--
 @component
-`Card` — ヘッダー・本文・フッターを構造化するフラットカード。
+`Card` — ヘッダー・本文・フッターを構造化するフラットなサーフェスカード。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-card--flat
+- Category: Layout
+- Docs: https://mkx419.github.io/rize-ui/components/card/
 -->
 
 <script module lang="ts">
@@ -11,6 +12,7 @@
   const card = /* @__PURE__ */ tv({
     base: "flex flex-col rounded-sm border border-neutral-border bg-neutral-bg-elevated text-neutral-fg",
     variants: {
+      /** 枠線のコントラスト強度。 */
       elevation: {
         flat: "shadow-none",
         sm: "shadow-none border-neutral-border-strong/60",

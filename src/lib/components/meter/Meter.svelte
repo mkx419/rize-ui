@@ -1,9 +1,10 @@
 <!--
 @component
-`Meter` — しきい値表示を備えたメーター。
+`Meter` — しきい値（low / high / optimum）表示を備えたメーター。
 
+- Category: Data Display
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/meter
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-meter--default
+- Docs: https://mkx419.github.io/rize-ui/components/meter/
 -->
 
 <script module lang="ts">
@@ -18,15 +19,21 @@
 
 
   interface MeterProps extends Props<typeof UiMeter> {
+    /** 低水準域の上限しきい値（`data-optimum` 判定に使用）。 */
     low?: number;
+    /** 高水準域の下限しきい値（`data-optimum` 判定に使用）。 */
     high?: number;
+    /** 最適とみなす基準値（`data-optimum` の状態色を決定）。 */
     optimum?: number;
   }
 
   let {
     value,
+    /** メーターの最小値。 */
     min = 0,
+    /** メーターの最大値。 */
     max = 100,
+    /** 数値・パーセント表記のロケール。 */
     locale = "ja-JP",
     low,
     high,

@@ -2,8 +2,9 @@
 @component
 `TimeInput` — locale="ja-JP"・24 時間表記デフォルトのセグメント時刻入力。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/time-input
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-timeinput--default
+- Docs: https://mkx419.github.io/rize-ui/components/time-input/
 -->
 
 <script module lang="ts">
@@ -40,7 +41,12 @@
 
   let {
     value = $bindable(),
+    /** 時刻フォーマットのロケール。 */
     locale = "ja-JP",
+    /**
+     * 12 時間 / 24 時間表記の指定。
+     * @type {12 | 24}
+     */
     hourCycle = 24,
     class: className,
     ...rest

@@ -1,9 +1,10 @@
 <!--
 @component
-`Toggle` — 押下状態を保持するトグルボタンおよびトグルグループ。
+`Toggle` — オン／オフの押下状態を保持するトグルボタンおよびトグルグループ。
 
+- Category: Actions
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/toggle
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-toggle--single
+- Docs: https://mkx419.github.io/rize-ui/components/toggle/
 -->
 
 <script module lang="ts">
@@ -18,6 +19,7 @@
       DISABLED_INTERACTIVE,
     ],
     variants: {
+      /** トグルボタンの視覚スタイル。 */
       variant: {
         default: "bg-transparent text-neutral-fg",
         outline: [
@@ -25,6 +27,7 @@
           "data-pressed:not-data-disabled:border-primary-border",
         ],
       },
+      /** トグルボタンの高さ・余白サイズ。 */
       size: {
         lg: "min-h-11 px-4 text-body",
         md: "min-h-9 px-3 text-ui",

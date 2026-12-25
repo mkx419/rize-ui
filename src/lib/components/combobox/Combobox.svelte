@@ -1,9 +1,10 @@
 <!--
 @component
-`Combobox` — 検索フィルタ付きで単一・複数選択を行えるコンボボックス。
+`Combobox` — 検索フィルタ付きで単一・複数選択（チップ表示対応）を行えるコンボボックス。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/combobox
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-combobox--single
+- Docs: https://mkx419.github.io/rize-ui/components/combobox/
 -->
 
 <script lang="ts">

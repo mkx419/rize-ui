@@ -3,7 +3,7 @@
 `ToolbarButton` — ボタンやメニューを単一タブストップと矢印キー移動でまとめるツールバー。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/toolbar
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-toolbar--horizontal
+- Docs: https://mkx419.github.io/rize-ui/components/toolbar/
 -->
 
 <script lang="ts">

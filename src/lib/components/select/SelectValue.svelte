@@ -3,7 +3,7 @@
 `SelectValue` — ポップアップリストから値を選ぶアクセシブルなセレクト。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/select
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-select--basic
+- Docs: https://mkx419.github.io/rize-ui/components/select/
 -->
 
 <script module lang="ts">

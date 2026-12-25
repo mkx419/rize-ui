@@ -3,7 +3,7 @@
 `PopoverTitle` — トリガー付近に補足 UI やフォームを重ねるポップオーバー。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/popover
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-popover--default
+- Docs: https://mkx419.github.io/rize-ui/components/popover/
 -->
 
 <script module lang="ts">

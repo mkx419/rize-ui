@@ -2,8 +2,9 @@
 @component
 `Carousel` — スワイプ・ボタン・インジケータに対応するカルーセル。
 
+- Category: Navigation
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/carousel
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-carousel--default
+- Docs: https://mkx419.github.io/rize-ui/components/carousel/
 -->
 
 <script module lang="ts">

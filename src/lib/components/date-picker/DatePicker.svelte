@@ -1,9 +1,10 @@
 <!--
 @component
-`DatePicker` — 入力フィールドとカレンダーポップオーバーを組み合わせた日付ピッカー。
+`DatePicker` — 直接入力とカレンダーポップオーバーを組み合わせた日付ピッカー（locale="ja-JP" デフォルト）。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/date-picker
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-datepicker--default
+- Docs: https://mkx419.github.io/rize-ui/components/date-picker/
 -->
 
 <script module lang="ts">
@@ -32,13 +33,16 @@
   import { cn } from "#lib/utils.js";
 
   interface DatePickerProps extends Props<typeof UiDatePicker> {
+    /** テキスト入力欄に付与する aria-label。 */
     inputLabel?: string;
+    /** 入力形式のヒントテキストを入力欄の下に表示します。 */
     showHint?: boolean;
   }
 
   let {
     value = $bindable(),
     open = $bindable(),
+    /** 日付フォーマットとカレンダー表記のロケール。 */
     locale = "ja-JP",
     inputLabel,
     showHint = false,

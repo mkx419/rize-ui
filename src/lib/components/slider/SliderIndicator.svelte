@@ -3,7 +3,7 @@
 `SliderIndicator` — 単一値・範囲選択・キーボード操作に対応するスライダー。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/slider
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-slider--single
+- Docs: https://mkx419.github.io/rize-ui/components/slider/
 -->
 
 <script module lang="ts">

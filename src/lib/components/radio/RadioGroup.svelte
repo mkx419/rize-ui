@@ -3,7 +3,7 @@
 `RadioGroup` — 矢印キー移動とフォーム送信に対応するラジオボタン＆グループ。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/radio
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-radio--vertical
+- Docs: https://mkx419.github.io/rize-ui/components/radio/
 -->
 
 <script module lang="ts">
@@ -12,6 +12,7 @@
   const radioGroup = /* @__PURE__ */ tv({
     base: "flex gap-3",
     variants: {
+      /** ラジオ項目の並び方向。 */
       orientation: {
         vertical: "flex-col",
         horizontal: "flex-row flex-wrap items-center gap-5",

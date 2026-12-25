@@ -1,9 +1,10 @@
 <!--
 @component
-`Rating` — 整数・半星評価とキーボード操作に対応するレーティング。
+`Rating` — 整数・半星（0.5 刻み）評価とキーボード操作に対応するレーティング。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/rating
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-rating--default
+- Docs: https://mkx419.github.io/rize-ui/components/rating/
 -->
 
 <script module lang="ts">
@@ -38,6 +39,7 @@
   import { cn } from "#lib/utils.js";
 
   interface RatingProps extends Props<typeof UiRating, typeof rating> {
+    /** 星アイコンのサイズ。 */
     size?: "sm" | "md" | "lg";
   }
 
@@ -46,6 +48,11 @@
   let {
     value = $bindable(),
     size = "md",
+    /**
+     * 各スコアのスクリーンリーダー用ラベル生成関数。
+     * @type {(score: number, max: number) => string}
+     * @default (score, max) => `${max}段階中${score}`
+     */
     getValueLabel = defaultValueLabel,
     class: className,
     children: userChildren,

@@ -1,8 +1,9 @@
 <!--
 @component
-`CodeBlock` — Shiki ハイライト・行番号・コピー機能を備えたコードブロック。
+`CodeBlock` — Shiki ハイライト・行番号ガター・ワンクリックコピーを備えたコードブロック。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-codeblock--with-header
+- Category: Data Display
+- Docs: https://mkx419.github.io/rize-ui/components/code-block/
 -->
 
 <script module lang="ts">
@@ -30,15 +31,28 @@
   } from "./highlight.js";
 
   interface Props extends HTMLAttributes<HTMLDivElement> {
+    /** 表示・ハイライト対象のソースコード。 */
     code: string;
+    /** Shiki のシンタックスハイライト言語名（例: `"ts"`, `"svelte"`, `"bash"`）。 */
     lang?: string;
+    /** ヘッダーバーに表示するファイル名やタイトル。 */
     title?: string;
+    /** ヘッダーバーに言語バッジを表示します。 */
     showLang?: boolean;
+    /** 左側に行番号ガターを表示します。 */
     showLineNumbers?: boolean;
+    /** ワンクリックコピーボタンを表示します。 */
     copyable?: boolean;
+    /** コピーボタンの通常時ラベル。 */
     copyLabel?: string;
+    /** コピー完了時の一時ラベル。 */
     copiedLabel?: string;
+    /**
+     * ライト・ダークそれぞれの Shiki テーマ設定。
+     * @default { light: "github-light", dark: "github-dark" }
+     */
     themes?: CodeBlockThemes;
+    /** コピー成功時に呼ばれるコールバック。 */
     onCopy?: (code: string) => void;
   }
 

@@ -1,9 +1,10 @@
 <!--
 @component
-`Field` — ラベル・補足文・エラー表示をフォーム入力へ関連付けるフィールド。
+`Field` — ラベル・必須/任意表示・補足文・バリデーションエラーを関連付けるフィールドラッパー。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/field
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-field--default
+- Docs: https://mkx419.github.io/rize-ui/components/field/
 -->
 
 <script module lang="ts">
@@ -12,6 +13,7 @@
   const field = /* @__PURE__ */ tv({
     base: "flex min-w-0",
     variants: {
+      /** ラベルとコントロールの配置方向。 */
       orientation: {
         vertical: "flex-col gap-1.5",
         horizontal: "flex-row items-start gap-2.5",

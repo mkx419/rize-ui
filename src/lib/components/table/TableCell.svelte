@@ -2,7 +2,7 @@
 @component
 `TableCell` — 横スクロールラッパーと明確な罫線を備えたデータテーブル。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-table--default
+- Docs: https://mkx419.github.io/rize-ui/components/table/
 -->
 
 <script module lang="ts">

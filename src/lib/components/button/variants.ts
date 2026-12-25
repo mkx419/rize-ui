@@ -9,6 +9,7 @@ export const buttonVariants = /* @__PURE__ */ tv({
     "data-pending:cursor-wait data-pending:opacity-80",
   ],
   variants: {
+    /** 強調度と意味に応じた視覚バリアント。 */
     variant: {
       primary:
         "bg-primary-solid font-bold text-primary-on-solid hover:bg-primary-solid-hover active:bg-primary-solid-active",
@@ -20,6 +21,7 @@ export const buttonVariants = /* @__PURE__ */ tv({
       "danger-outline":
         "border-danger-border/45 bg-neutral-bg font-medium text-danger-fg hover:border-danger-border hover:bg-danger-bg",
     },
+    /** 高さ・余白、および正方形のアイコンボタンサイズ。 */
     size: {
       lg: "min-h-12 px-6 py-2.5 text-body",
       md: "min-h-10 px-4.5 py-2 text-ui",

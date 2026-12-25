@@ -3,7 +3,7 @@
 `TabsTab` — 関連パネルを切り替えるタブコンポーネント。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/tabs
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-tabs--underline
+- Docs: https://mkx419.github.io/rize-ui/components/tabs/
 -->
 
 <script module lang="ts">
@@ -19,6 +19,7 @@
       `data-disabled:cursor-not-allowed ${DISABLED_SURFACE}`,
     ],
     variants: {
+      /** タブ個別の表示スタイル（省略時は親の TabsList の variant を継承）。 */
       variant: {
         underline: [
           "-mb-px border-e-neutral-border px-4 py-2.5",

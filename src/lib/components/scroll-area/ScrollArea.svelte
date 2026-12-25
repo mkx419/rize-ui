@@ -1,9 +1,10 @@
 <!--
 @component
-`ScrollArea` — カスタムスクロールバーを備えたスクロール領域。
+`ScrollArea` — ネイティブスクロールにカスタムスクロールバーを添えるスクロール領域。
 
+- Category: Layout
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/scroll-area
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-scrollarea--vertical
+- Docs: https://mkx419.github.io/rize-ui/components/scroll-area/
 -->
 
 <script module lang="ts">

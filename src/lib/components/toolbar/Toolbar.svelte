@@ -1,9 +1,10 @@
 <!--
 @component
-`Toolbar` — ボタンやメニューを単一タブストップと矢印キー移動でまとめるツールバー。
+`Toolbar` — ボタン・トグル・メニューを単一タブストップと矢印キー移動でまとめるツールバー。
 
+- Category: Actions
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/toolbar
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-toolbar--horizontal
+- Docs: https://mkx419.github.io/rize-ui/components/toolbar/
 -->
 
 <script module lang="ts">

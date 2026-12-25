@@ -2,8 +2,9 @@
 @component
 `Menu` — 項目・チェックボックス・サブメニューに対応するドロップダウンメニュー。
 
+- Category: Overlays
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/menu
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-menu--default
+- Docs: https://mkx419.github.io/rize-ui/components/menu/
 -->
 
 <script lang="ts">

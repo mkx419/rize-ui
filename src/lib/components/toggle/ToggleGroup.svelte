@@ -3,7 +3,7 @@
 `ToggleGroup` — 押下状態を保持するトグルボタンおよびトグルグループ。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/toggle
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-toggle--single
+- Docs: https://mkx419.github.io/rize-ui/components/toggle/
 -->
 
 <script module lang="ts">

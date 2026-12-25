@@ -2,8 +2,9 @@
 @component
 `Collapsible` — 単一セクションを開閉するコラプシブルパネル。
 
+- Category: Layout
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/collapsible
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-collapsible--default
+- Docs: https://mkx419.github.io/rize-ui/components/collapsible/
 -->
 
 <script module lang="ts">

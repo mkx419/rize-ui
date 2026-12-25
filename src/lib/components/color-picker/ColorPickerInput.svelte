@@ -3,7 +3,7 @@
 `ColorPickerInput` — スペクトル領域・スライダー・テキスト入力を備えたカラーピッカー。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/color-picker
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-colorpicker--default
+- Docs: https://mkx419.github.io/rize-ui/components/color-picker/
 -->
 
 <script module lang="ts">

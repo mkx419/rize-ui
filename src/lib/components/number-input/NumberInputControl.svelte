@@ -3,7 +3,7 @@
 `NumberInputControl` — locale="ja-JP" と増減ステッパーを備えた数値入力。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/number-input
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-numberinput--default
+- Docs: https://mkx419.github.io/rize-ui/components/number-input/
 -->
 
 <script module lang="ts">

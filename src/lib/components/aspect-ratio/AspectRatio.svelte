@@ -1,8 +1,9 @@
 <!--
 @component
-`AspectRatio` — コンテンツを指定のアスペクト比で保持するコンテナ。
+`AspectRatio` — メディアやプレースホルダーを指定のアスペクト比で保つコンテナ。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-aspectratio--widescreen
+- Category: Layout
+- Docs: https://mkx419.github.io/rize-ui/components/aspect-ratio/
 -->
 
 <script module lang="ts">
@@ -17,6 +18,7 @@
 
 
   interface Props extends HTMLAttributes<HTMLDivElement> {
+    /** 横幅に対する高さの比率（例: `16 / 9`, `4 / 3`, `1`）。 */
     ratio?: number;
     children?: Snippet;
   }

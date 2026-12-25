@@ -3,7 +3,7 @@
 `CheckboxGroup` — 単体・グループ選択と不確定状態に対応するチェックボックス。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/checkbox
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-checkbox--single
+- Docs: https://mkx419.github.io/rize-ui/components/checkbox/
 -->
 
 <script module lang="ts">
@@ -12,6 +12,7 @@
   const checkboxGroup = /* @__PURE__ */ tv({
     base: "flex gap-3",
     variants: {
+      /** 項目の並び方向。 */
       orientation: {
         vertical: "flex-col",
         horizontal: "flex-row flex-wrap items-center gap-5",

@@ -2,7 +2,7 @@
 @component
 `CardDescription` — ヘッダー・本文・フッターを構造化するフラットカード。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-card--flat
+- Docs: https://mkx419.github.io/rize-ui/components/card/
 -->
 
 <script module lang="ts">

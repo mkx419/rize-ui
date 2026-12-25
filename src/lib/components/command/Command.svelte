@@ -1,9 +1,10 @@
 <!--
 @component
-`Command` — キーボード主導で検索・アクション実行を行うコマンドパレット。
+`Command` — キーボード主導で検索・アクション実行を行えるコマンドパレット。
 
+- Category: Overlays
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/command
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-command--palette
+- Docs: https://mkx419.github.io/rize-ui/components/command/
 -->
 
 <script module lang="ts">

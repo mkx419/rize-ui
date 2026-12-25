@@ -3,7 +3,7 @@
 `PasswordInputControl` — 表示／非表示トグルを内蔵したパスワード入力。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/password-input
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-passwordinput--default
+- Docs: https://mkx419.github.io/rize-ui/components/password-input/
 -->
 
 <script module lang="ts">

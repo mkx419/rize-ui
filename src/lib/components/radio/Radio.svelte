@@ -2,8 +2,9 @@
 @component
 `Radio` — 矢印キー移動とフォーム送信に対応するラジオボタン＆グループ。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/radio
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-radio--vertical
+- Docs: https://mkx419.github.io/rize-ui/components/radio/
 -->
 
 <script module lang="ts">
@@ -18,6 +19,7 @@
       DISABLED_CONTROL,
     ],
     variants: {
+      /** ラジオボタンのサイズ。 */
       size: {
         lg: "size-6",
         md: "size-5",
@@ -32,6 +34,7 @@
   const dot = /* @__PURE__ */ tv({
     base: "rounded-full bg-primary-solid transition-[opacity,scale] duration-150 data-starting-style:scale-50 data-starting-style:opacity-0 data-ending-style:scale-50 data-ending-style:opacity-0 in-data-disabled:bg-neutral-fg-disabled motion-reduce:transition-none",
     variants: {
+      /** ラジオボタンのサイズ。 */
       size: {
         lg: "size-3",
         md: "size-2.5",

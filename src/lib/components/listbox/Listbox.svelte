@@ -2,8 +2,9 @@
 @component
 `Listbox` — インライン表示のままキーボードで単一・複数選択できるリストボックス。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/listbox
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-listbox--single
+- Docs: https://mkx419.github.io/rize-ui/components/listbox/
 -->
 
 <script module lang="ts">

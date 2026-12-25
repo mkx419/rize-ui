@@ -1,9 +1,10 @@
 <!--
 @component
-`Avatar` — 画像とフォールバック表示を切り替えるアバター。
+`Avatar` — 画像とフォールバック表示を切り替えるプロフィール用アバター。
 
+- Category: Data Display
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/avatar
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-avatar--playground
+- Docs: https://mkx419.github.io/rize-ui/components/avatar/
 -->
 
 <script module lang="ts">
@@ -12,6 +13,7 @@
   const avatar = /* @__PURE__ */ tv({
     base: "relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-full border border-neutral-border bg-neutral-bg-subtle align-middle",
     variants: {
+      /** アバターの直径と文字サイズ。 */
       size: {
         lg: "size-12 text-body",
         md: "size-10 text-ui",

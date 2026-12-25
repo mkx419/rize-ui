@@ -2,7 +2,7 @@
 @component
 `EmptyDescription` — データ未登録・検索結果 0 件を示すエンプティステート。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-empty--default
+- Docs: https://mkx419.github.io/rize-ui/components/empty/
 -->
 
 <script module lang="ts">

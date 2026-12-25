@@ -3,7 +3,7 @@
 `HoverCardTrigger` — ホバーやフォーカスで補足情報をプレビューするホバーカード。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/hover-card
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-hovercard--default
+- Docs: https://mkx419.github.io/rize-ui/components/hover-card/
 -->
 
 <script module lang="ts">

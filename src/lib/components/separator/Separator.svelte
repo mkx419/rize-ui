@@ -1,9 +1,10 @@
 <!--
 @component
-`Separator` — 水平・垂直の 1px 区切り線。
+`Separator` — 水平・垂直の 1px 区切り線（アクセシビリティ属性対応）。
 
+- Category: Layout
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/separator
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-separator--default
+- Docs: https://mkx419.github.io/rize-ui/components/separator/
 -->
 
 <script module lang="ts">

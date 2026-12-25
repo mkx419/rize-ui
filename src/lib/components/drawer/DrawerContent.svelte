@@ -3,7 +3,7 @@
 `DrawerContent` — 画面の上下左右から引き出すフラットなサイドシート／ドロワー。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/drawer
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-drawer--right
+- Docs: https://mkx419.github.io/rize-ui/components/drawer/
 -->
 
 <script module lang="ts">
@@ -31,6 +31,7 @@
 
   interface ContentProps
     extends Props<typeof UiDrawerContent> {
+    /** 右上に閉じる（×）ボタンを表示します。 */
     showClose?: boolean;
   }
 

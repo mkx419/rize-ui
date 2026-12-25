@@ -2,8 +2,9 @@
 @component
 `Progress` — 確定値・不確定状態に対応するプログレスバー。
 
+- Category: Feedback
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/progress
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/feedback-progress--determinate
+- Docs: https://mkx419.github.io/rize-ui/components/progress/
 -->
 
 <script module lang="ts">
@@ -18,6 +19,7 @@
 
 
   let {
+    /** 進捗値・パーセント表記のロケール。 */
     locale = "ja-JP",
     class: className,
     ...rest

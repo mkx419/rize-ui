@@ -1,9 +1,10 @@
 <!--
 @component
-`Label` — コントロールと関連付けるインラインラベル。
+`Label` — Checkbox / Radio / Switch / Input と組み合わせるインラインラベル。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/label
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-label--default
+- Docs: https://mkx419.github.io/rize-ui/components/label/
 -->
 
 <script module lang="ts">

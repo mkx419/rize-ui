@@ -3,7 +3,7 @@
 `ResizablePanel` — ポインター・キーボード双方で領域比率を変更できるリサイズパネル。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/resizable
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/layout-resizable--horizontal
+- Docs: https://mkx419.github.io/rize-ui/components/resizable/
 -->
 
 <script module lang="ts">

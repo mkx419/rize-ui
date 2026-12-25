@@ -2,8 +2,9 @@
 @component
 `Calendar` — locale="ja-JP" デフォルトで単一・複数・範囲選択に対応するカレンダー。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/calendar
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-calendar--single
+- Docs: https://mkx419.github.io/rize-ui/components/calendar/
 -->
 
 <script module lang="ts">
@@ -21,6 +22,7 @@
   let {
     value = $bindable(),
     month = $bindable(),
+    /** 年月・曜日表示のロケール。 */
     locale = "ja-JP",
     class: className,
     children: userChildren,

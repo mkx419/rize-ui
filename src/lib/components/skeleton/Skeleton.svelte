@@ -2,7 +2,8 @@
 @component
 `Skeleton` — 読み込み中のプレースホルダーを示すスケルトン。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/data-display-skeleton--card-placeholder
+- Category: Data Display
+- Docs: https://mkx419.github.io/rize-ui/components/skeleton/
 -->
 
 <script module lang="ts">

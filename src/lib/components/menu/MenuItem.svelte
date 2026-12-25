@@ -3,7 +3,7 @@
 `MenuItem` — 項目・チェックボックス・サブメニューに対応するドロップダウンメニュー。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/menu
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-menu--default
+- Docs: https://mkx419.github.io/rize-ui/components/menu/
 -->
 
 <script module lang="ts">
@@ -16,6 +16,7 @@
       DISABLED_INTERACTIVE,
     ],
     variants: {
+      /** メニュー項目の意味カラー。削除などの破壊的操作には danger を使います。 */
       color: {
         neutral: "text-neutral-fg data-highlighted:bg-neutral-bg-subtle",
         danger: "text-danger-fg data-highlighted:bg-danger-bg",

@@ -1,9 +1,10 @@
 <!--
 @component
-`Input` — テキスト入力およびアドオン構成用コンポーネント。
+`Input` — テキスト入力、InputGroup（前後アドオン）、InputClear を提供します。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/input
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-input--playground
+- Docs: https://mkx419.github.io/rize-ui/components/input/
 -->
 
 <script module lang="ts">
@@ -21,6 +22,7 @@
       DISABLED_INPUT,
     ],
     variants: {
+      /** 入力欄の高さ・余白サイズ。 */
       size: {
         lg: "min-h-12 px-4 py-2.5 text-body",
         md: "min-h-10 px-3 py-2 text-ui",
@@ -35,6 +37,7 @@
 
 <script lang="ts">
   import { Input as UiInput } from "@ui-sdk/svelte/input";
+  import type { VariantProps } from "tailwind-variants/lite";
 
   import type { Props, StrictOmit } from "#lib/types.js";
   import { cn } from "#lib/utils.js";
@@ -44,9 +47,8 @@
     size,
     class: className,
     ...rest
-  }: StrictOmit<Props<typeof UiInput>, "size"> & {
-    size?: "lg" | "md" | "sm";
-  } = $props();
+  }: StrictOmit<Props<typeof UiInput>, "size"> & VariantProps<typeof input> =
+    $props();
 </script>
 
 <UiInput

@@ -1,8 +1,9 @@
 <!--
 @component
-`ButtonGroup` — 複数のボタンやメニュートリガーを共有 1px ボーダーで隙間なく連結するグループコンテナ。
+`ButtonGroup` — 複数のボタンやメニュートリガーを共有 1px ボーダーで隙間なく連結するコンテナ。
 
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/actions-buttongroup--default
+- Category: Actions
+- Docs: https://mkx419.github.io/rize-ui/components/button-group/
 -->
 
 <script module lang="ts">
@@ -17,6 +18,7 @@
   import { cn } from "#lib/utils.js";
 
   interface Props extends HTMLAttributes<HTMLDivElement> {
+    /** ボタンを連結する方向。 */
     orientation?: "horizontal" | "vertical";
     children?: Snippet;
   }

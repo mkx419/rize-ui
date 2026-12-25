@@ -3,7 +3,7 @@
 `NavigationMenuLink` — サイトナビゲーションと展開パネルを管理するナビゲーションメニュー。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/navigation-menu
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/navigation-navigationmenu--default
+- Docs: https://mkx419.github.io/rize-ui/components/navigation-menu/
 -->
 
 <script module lang="ts">

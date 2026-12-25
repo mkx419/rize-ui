@@ -2,8 +2,9 @@
 @component
 `Dialog` — フォーカストラップと背景不活性化を備えたモーダルダイアログ。
 
+- Category: Overlays
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/dialog
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-dialog--default
+- Docs: https://mkx419.github.io/rize-ui/components/dialog/
 -->
 
 <script lang="ts">

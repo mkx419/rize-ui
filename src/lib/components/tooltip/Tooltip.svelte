@@ -2,8 +2,9 @@
 @component
 `Tooltip` — ホバーとキーボードフォーカスで短いヒントを表示するツールチップ。
 
+- Category: Overlays
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/tooltip
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/overlays-tooltip--default
+- Docs: https://mkx419.github.io/rize-ui/components/tooltip/
 -->
 
 <script lang="ts">

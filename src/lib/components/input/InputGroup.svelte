@@ -3,7 +3,7 @@
 `InputGroup` — テキスト入力およびアドオン構成用コンポーネント。
 
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/input
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-input--playground
+- Docs: https://mkx419.github.io/rize-ui/components/input/
 -->
 
 <script module lang="ts">

@@ -2,8 +2,9 @@
 @component
 `NumberInput` — locale="ja-JP" と増減ステッパーを備えた数値入力。
 
+- Category: Forms
 - UI SDK: https://ui-sdk.dev/docs/svelte/components/number-input
-- Storybook: https://mkx419.github.io/rize-ui/?path=/story/forms-numberinput--default
+- Docs: https://mkx419.github.io/rize-ui/components/number-input/
 -->
 
 <script module lang="ts">
@@ -19,6 +20,7 @@
 
   let {
     value = $bindable(),
+    /** 数値フォーマット（桁区切り・小数点等）のロケール。 */
     locale = "ja-JP",
     class: className,
     ...rest
