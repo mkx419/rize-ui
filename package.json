@@ -26,6 +26,7 @@
   },
   "files": [
     "dist",
+    "skills",
     "!dist/**/*.test.*",
     "!dist/**/*.spec.*",
     "!dist/cn.*",
@@ -381,8 +382,9 @@
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
     "tokens:generate": "vpx scripts/generate-tokens.ts",
-    "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "docs:generate": "vpx scripts/generate-docs.ts",
+    "skills:generate": "vpx scripts/generate-skills.ts",
+    "generate": "vpr tokens:generate && vpr docs:generate && vpr skills:generate"
   },
   "dependencies": {
     "@lucide/svelte": "^1.94.0",
@@ -392,7 +394,6 @@
     "tailwind-variants": "^4.1.0"
   },
   "devDependencies": {
-    "@storybook/svelte-vite": "10.6.11",
     "@sveltejs/adapter-static": "^4.0.1",
     "@sveltejs/kit": "^3.3.0",
     "@sveltejs/package": "^3.0.2",
@@ -407,7 +408,6 @@
     "colorjs.io": "^0.7.1",
     "happy-dom": "^21.0.4",
     "publint": "^0.3.25",
-    "storybook": "10.6.11",
     "svelte": "^5.57.3",
     "svelte-check": "^4.7.8",
     "tailwindcss": "^4.3.5",

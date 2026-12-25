@@ -9,7 +9,6 @@ node_modules
 /.svelte-kit
 /build
 /dist
-/storybook-static
 /src/lib/cn-tables.ts
 
 # OS
