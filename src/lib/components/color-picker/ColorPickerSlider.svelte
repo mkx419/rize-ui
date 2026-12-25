@@ -10,7 +10,7 @@
   import { COLOR_PICKER_THUMB } from "./styles.js";
 
   const BASE_CLASS = "relative h-3.5 w-full cursor-pointer touch-none rounded-xs border border-neutral-border";
-  const THUMB_CLASS = `top-1/2 -translate-y-1/2 ${COLOR_PICKER_THUMB}`;
+  const THUMB_CLASS = `${COLOR_PICKER_THUMB} top-1/2 -translate-y-1/2 data-[orientation=vertical]:top-auto data-[orientation=vertical]:left-1/2 data-[orientation=vertical]:-translate-x-1/2 data-[orientation=vertical]:translate-y-1/2`;
 </script>
 
 <script lang="ts">
@@ -54,12 +54,3 @@
     {/if}
   {/snippet}
 </UiColorPickerSlider>
-
-<style>
-  @layer components {
-    :global([data-slot="color-picker-slider-thumb"]) {
-      position: absolute;
-      left: var(--color-slider-thumb-position, 0%);
-    }
-  }
-</style>

@@ -10,7 +10,7 @@
   import { COLOR_PICKER_THUMB } from "./styles.js";
 
   const BASE_CLASS = "relative h-40 w-full cursor-crosshair touch-none rounded-xs border border-neutral-border";
-  const THUMB_CLASS = `translate-y-1/2 ${COLOR_PICKER_THUMB}`;
+  const THUMB_CLASS = `-translate-y-1/2 ${COLOR_PICKER_THUMB}`;
 </script>
 
 <script lang="ts">
@@ -46,13 +46,3 @@
     {/if}
   {/snippet}
 </UiColorPickerArea>
-
-<style>
-  @layer components {
-    :global([data-slot="color-picker-area-thumb"]) {
-      position: absolute;
-      left: calc(var(--area-x, 0) * 100%);
-      bottom: calc(var(--area-y, 0) * 100%);
-    }
-  }
-</style>
