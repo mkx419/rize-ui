@@ -1,6 +1,6 @@
 {
   "name": "@mkx419/rize-ui",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Accessible Svelte 5 & Tailwind CSS v4 UI component library built on @ui-sdk/svelte with APCA-W3 verified OKLCH tokens.",
   "keywords": [
     "accessibility",
