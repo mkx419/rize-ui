@@ -1,7 +1,28 @@
 {
   "skills": {
+    "svelte-code-writer": {
+      "commit": "32e081d9b0e5f444bbdfda1cdad6a67a57275692",
+      "computedHash": "8eccb2e23091d482aeaca1c95db6c5aa34d055ac2d0c9797efbbecbe5a8e4fd0",
+      "skillPath": "tools/skills/svelte-code-writer/SKILL.md",
+      "source": "sveltejs/ai-tools",
+      "sourceType": "github"
+    },
+    "svelte-core-bestpractices": {
+      "commit": "32e081d9b0e5f444bbdfda1cdad6a67a57275692",
+      "computedHash": "32070b91f54f92dba3f6e1739d82bf944c14e7a4a75cfe609a59bf1117c34338",
+      "skillPath": "tools/skills/svelte-core-bestpractices/SKILL.md",
+      "source": "sveltejs/ai-tools",
+      "sourceType": "github"
+    },
+    "svelte-mcp-feedback": {
+      "commit": "32e081d9b0e5f444bbdfda1cdad6a67a57275692",
+      "computedHash": "f2b1f2873f394611c8c39567e982523c6dbf9a018125f92a3fb501eeca027248",
+      "skillPath": "tools/skills/svelte-mcp-feedback/SKILL.md",
+      "source": "sveltejs/ai-tools",
+      "sourceType": "github"
+    },
     "ui-sdk": {
-      "commit": "cb749d2cd2fa9eb2b3c2937785ff2f262ca774ff",
+      "commit": "bc92af063a8723099a2801615ea0aac4a9c143ff",
       "computedHash": "68067a014d29174e27b80de46e3525dae8c5c9930a33d70b1a6aa9b6ddd50abd",
       "skillPath": "packages/core/skills/ui-sdk/SKILL.md",
       "source": "vercel-labs/ui",

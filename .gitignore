@@ -30,3 +30,10 @@ vite.config.ts.timestamp-*
 !.vscode/extensions.json
 
 # dotenv environment variable files
+
+# skills:start
+/.agents/skills/svelte-code-writer
+/.agents/skills/svelte-core-bestpractices
+/.agents/skills/svelte-mcp-feedback
+/.agents/skills/ui-sdk
+# skills:end
