@@ -1,6 +1,10 @@
 @import "@ui-sdk/core/layer.css";
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+@import "./tokens.generated.css";
+
 @font-face {
   font-family: "Local Noto Sans JP";
   src: local("Noto Sans JP");
@@ -11,266 +15,21 @@
   src: local("Noto Sans Mono");
 }
 
-@custom-variant dark (&:where(.dark, .dark *));
-
-/*
- * Color System (OKLCH, 100% sRGB in-gamut, APCA-W3 verified)
- * - Neutral scale is subtly hue-harmonized to primary (H=260)
- * - Primary (H=260) & Danger (H=25) preserve the original brand hues
- * - Success shifted to H=155 (cool emerald) & Info to H=240 for CVD separation
- */
 :root {
-  color-scheme: light;
-
-  /* neutral (BoW: fg/bg Lc +104.2, fg-muted/bg Lc +82.4, border-strong/bg Lc +69.6) */
-  --neutral-bg: oklch(1 0 none);
-  --neutral-bg-elevated: oklch(1 0 none);
-  --neutral-bg-subtle: oklch(0.965 0.004 260);
-  --neutral-bg-subtle-hover: oklch(0.935 0.006 260);
-  --neutral-fg: oklch(0.22 0.008 260);
-  --neutral-fg-muted: oklch(0.48 0.01 260);
-  --neutral-fg-disabled: oklch(0.64 0.008 260);
-  --neutral-border: oklch(0.88 0.008 260);
-  --neutral-border-strong: oklch(0.58 0.012 260);
-
-  /* overlay & high-contrast focus ring (vs bg: Lc +80.2, vs subtle: Lc +73.2) */
-  --overlay-backdrop: color-mix(in oklab, oklch(0.15 0.01 260) 45%, transparent);
-  --focus-ring: oklch(0.5 0.2 260);
-
   /* ultra-fine -45deg hatch pattern (disabled state only) */
   --pattern-hatch-disabled: repeating-linear-gradient(
     -45deg,
     color-mix(in oklab, var(--neutral-fg) 7%, transparent) 0 1px,
     transparent 1px 6px
   );
-
-  /* primary (white on solid: Lc -79.4, fg on bg: Lc +87.6, fg on subtle: Lc +77.8) */
-  --primary-solid: oklch(0.55 0.2 260);
-  --primary-solid-hover: color-mix(in oklab, var(--primary-solid) 90%, var(--neutral-fg));
-  --primary-solid-active: color-mix(in oklab, var(--primary-solid) 78%, var(--neutral-fg));
-  --primary-bg: color-mix(in oklab, var(--primary-solid) 11%, var(--neutral-bg));
-  --primary-bg-hover: color-mix(in oklab, var(--primary-solid) 19%, var(--neutral-bg));
-  --primary-fg: color-mix(in oklab, var(--primary-solid) 65%, var(--neutral-fg));
-  --primary-on-solid: oklch(1 0 none);
-  --primary-border: color-mix(in oklab, var(--primary-solid) 88%, var(--neutral-fg));
-
-  /* danger (white on solid: Lc -79.9, fg on bg: Lc +79.6, fg on subtle: Lc +70.2) */
-  --danger-solid: oklch(0.55 0.22 25);
-  --danger-solid-hover: color-mix(in oklab, var(--danger-solid) 90%, var(--neutral-fg));
-  --danger-solid-active: color-mix(in oklab, var(--danger-solid) 78%, var(--neutral-fg));
-  --danger-bg: color-mix(in oklab, var(--danger-solid) 10%, var(--neutral-bg));
-  --danger-bg-hover: color-mix(in oklab, var(--danger-solid) 18%, var(--neutral-bg));
-  --danger-fg: color-mix(in oklab, var(--danger-solid) 88%, var(--neutral-fg));
-  --danger-on-solid: oklch(1 0 none);
-  --danger-border: var(--danger-solid);
-
-  /* warning (dark ink on solid: Lc +62.8, fg on bg: Lc +86.2, fg on subtle: Lc +80.0) */
-  --warning-solid: oklch(0.78 0.155 80);
-  --warning-bg: color-mix(in oklab, var(--warning-solid) 14%, var(--neutral-bg));
-  --warning-fg: oklch(0.45 0.095 65);
-  --warning-on-solid: var(--neutral-fg);
-  --warning-border: oklch(0.64 0.13 72);
-
-  /* success (white on solid: Lc -80.3, fg on bg: Lc +88.3, fg on subtle: Lc +78.2) */
-  --success-solid: oklch(0.52 0.13 155);
-  --success-bg: color-mix(in oklab, var(--success-solid) 11%, var(--neutral-bg));
-  --success-fg: color-mix(in oklab, var(--success-solid) 65%, var(--neutral-fg));
-  --success-on-solid: oklch(1 0 none);
-  --success-border: var(--success-solid);
-
-  /* info (white on solid: Lc -80.6, fg on bg: Lc +88.4, fg on subtle: Lc +78.3) */
-  --info-solid: oklch(0.53 0.12 240);
-  --info-bg: color-mix(in oklab, var(--info-solid) 11%, var(--neutral-bg));
-  --info-fg: color-mix(in oklab, var(--info-solid) 65%, var(--neutral-fg));
-  --info-on-solid: oklch(1 0 none);
-  --info-border: var(--info-solid);
-
-  /* chart (CVD-conscious OKLCH categorical series) */
-  --chart-1: var(--primary-solid);
-  --chart-2: var(--warning-solid);
-  --chart-3: var(--success-solid);
-  --chart-4: var(--danger-solid);
-  --chart-5: oklch(0.55 0.17 305);
-  --chart-6: oklch(0.64 0.12 205);
-  --chart-7: oklch(0.58 0.17 345);
-  --chart-8: oklch(0.72 0.14 115);
-  --chart-other: var(--neutral-fg-muted);
 }
 
 @variant dark {
-  color-scheme: dark;
-
-  /* neutral (WoB: fg/bg Lc -96.2, fg-muted/bg Lc -66.5, border-strong/bg Lc -46.0) */
-  --neutral-bg: oklch(0.19 0.008 260);
-  --neutral-bg-elevated: oklch(0.23 0.01 260);
-  --neutral-bg-subtle: oklch(0.25 0.01 260);
-  --neutral-bg-subtle-hover: oklch(0.3 0.012 260);
-  --neutral-fg: oklch(0.95 0.004 260);
-  --neutral-fg-muted: oklch(0.8 0.01 260);
-  --neutral-fg-disabled: oklch(0.56 0.008 260);
-  --neutral-border: oklch(0.34 0.01 260);
-  --neutral-border-strong: oklch(0.68 0.014 260);
-
-  /* overlay & high-contrast focus ring (vs bg: Lc -74.4, vs elevated: Lc -73.4) */
-  --overlay-backdrop: color-mix(in oklab, oklch(0.08 0.01 260) 68%, transparent);
-  --focus-ring: oklch(0.84 0.082 250);
-
-  /* ultra-fine -45deg hatch pattern (disabled state only) */
   --pattern-hatch-disabled: repeating-linear-gradient(
     -45deg,
     color-mix(in oklab, var(--neutral-fg) 9%, transparent) 0 1px,
     transparent 1px 6px
   );
-
-  /* primary (white on solid: Lc -76.8, fg on bg: Lc -75.9) */
-  --primary-solid: oklch(0.57 0.2 260);
-  --primary-solid-hover: color-mix(in oklab, var(--primary-solid) 88%, white);
-  --primary-solid-active: color-mix(in oklab, var(--primary-solid) 78%, white);
-  --primary-bg: color-mix(in oklab, var(--primary-solid) 22%, var(--neutral-bg));
-  --primary-bg-hover: color-mix(in oklab, var(--primary-solid) 32%, var(--neutral-bg));
-  --primary-fg: oklch(0.85 0.072 260);
-  --primary-on-solid: oklch(1 0 none);
-  --primary-border: oklch(0.68 0.15 260);
-
-  /* danger (white on solid: Lc -78.0, fg on bg: Lc -74.4) */
-  --danger-solid: oklch(0.57 0.21 25);
-  --danger-solid-hover: color-mix(in oklab, var(--danger-solid) 88%, white);
-  --danger-solid-active: color-mix(in oklab, var(--danger-solid) 78%, white);
-  --danger-bg: color-mix(in oklab, var(--danger-solid) 22%, var(--neutral-bg));
-  --danger-bg-hover: color-mix(in oklab, var(--danger-solid) 32%, var(--neutral-bg));
-  --danger-fg: oklch(0.85 0.075 25);
-  --danger-on-solid: oklch(1 0 none);
-  --danger-border: oklch(0.7 0.16 25);
-
-  /* warning (dark ink on solid: Lc +67.1, fg on bg: Lc -79.4) */
-  --warning-solid: oklch(0.8 0.15 80);
-  --warning-bg: color-mix(in oklab, var(--warning-solid) 18%, var(--neutral-bg));
-  --warning-fg: oklch(0.87 0.115 80);
-  --warning-on-solid: var(--neutral-bg);
-  --warning-border: oklch(0.76 0.14 80);
-
-  /* success (dark ink on solid: Lc +63.7, fg on bg: Lc -78.4) */
-  --success-solid: oklch(0.76 0.135 155);
-  --success-bg: color-mix(in oklab, var(--success-solid) 18%, var(--neutral-bg));
-  --success-fg: oklch(0.85 0.105 155);
-  --success-on-solid: var(--neutral-bg);
-  --success-border: oklch(0.72 0.13 155);
-
-  /* info (white on solid: Lc -76.8, fg on bg: Lc -76.6) */
-  --info-solid: oklch(0.56 0.12 240);
-  --info-bg: color-mix(in oklab, var(--info-solid) 20%, var(--neutral-bg));
-  --info-fg: oklch(0.85 0.075 240);
-  --info-on-solid: oklch(1 0 none);
-  --info-border: oklch(0.68 0.12 240);
-}
-
-@theme inline {
-  /* DADS responsive breakpoint alongside standard Tailwind breakpoints */
-  --breakpoint-desktop: 48em;
-
-  /* neutral */
-  --color-neutral-bg: var(--neutral-bg);
-  --color-neutral-bg-elevated: var(--neutral-bg-elevated);
-  --color-neutral-bg-subtle: var(--neutral-bg-subtle);
-  --color-neutral-bg-subtle-hover: var(--neutral-bg-subtle-hover);
-  --color-neutral-fg: var(--neutral-fg);
-  --color-neutral-fg-muted: var(--neutral-fg-muted);
-  --color-neutral-fg-disabled: var(--neutral-fg-disabled);
-  --color-neutral-border: var(--neutral-border);
-  --color-neutral-border-strong: var(--neutral-border-strong);
-  --color-overlay-backdrop: var(--overlay-backdrop);
-  --color-focus-ring: var(--focus-ring);
-
-  /* primary */
-  --color-primary-solid: var(--primary-solid);
-  --color-primary-solid-hover: var(--primary-solid-hover);
-  --color-primary-solid-active: var(--primary-solid-active);
-  --color-primary-bg: var(--primary-bg);
-  --color-primary-bg-hover: var(--primary-bg-hover);
-  --color-primary-fg: var(--primary-fg);
-  --color-primary-on-solid: var(--primary-on-solid);
-  --color-primary-border: var(--primary-border);
-
-  /* danger */
-  --color-danger-solid: var(--danger-solid);
-  --color-danger-solid-hover: var(--danger-solid-hover);
-  --color-danger-solid-active: var(--danger-solid-active);
-  --color-danger-bg: var(--danger-bg);
-  --color-danger-bg-hover: var(--danger-bg-hover);
-  --color-danger-fg: var(--danger-fg);
-  --color-danger-on-solid: var(--danger-on-solid);
-  --color-danger-border: var(--danger-border);
-
-  /* warning */
-  --color-warning-solid: var(--warning-solid);
-  --color-warning-bg: var(--warning-bg);
-  --color-warning-fg: var(--warning-fg);
-  --color-warning-on-solid: var(--warning-on-solid);
-  --color-warning-border: var(--warning-border);
-
-  /* success */
-  --color-success-solid: var(--success-solid);
-  --color-success-bg: var(--success-bg);
-  --color-success-fg: var(--success-fg);
-  --color-success-on-solid: var(--success-on-solid);
-  --color-success-border: var(--success-border);
-
-  /* info */
-  --color-info-solid: var(--info-solid);
-  --color-info-bg: var(--info-bg);
-  --color-info-fg: var(--info-fg);
-  --color-info-on-solid: var(--info-on-solid);
-  --color-info-border: var(--info-border);
-
-  /* chart */
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --color-chart-6: var(--chart-6);
-  --color-chart-7: var(--chart-7);
-  --color-chart-8: var(--chart-8);
-  --color-chart-other: var(--chart-other);
-
-  /* font family */
-  --font-sans: "Local Noto Sans JP", "Noto Sans JP", sans-serif;
-  --font-mono:
-    "Local Noto Sans Mono", "Local Noto Sans JP", "Noto Sans Mono", "Noto Sans JP", ui-monospace,
-    monospace;
-
-  /* DADS semantic typography scale */
-  --text-display: 2rem;
-  --text-display--line-height: 1.4;
-  --text-display--letter-spacing: 0.02em;
-
-  --text-heading: 1.5rem;
-  --text-heading--line-height: 1.45;
-  --text-heading--letter-spacing: 0.02em;
-
-  --text-subhead: 1.125rem;
-  --text-subhead--line-height: 1.5;
-  --text-subhead--letter-spacing: 0.02em;
-
-  --text-body: 1rem;
-  --text-body--line-height: 1.7;
-  --text-body--letter-spacing: 0.02em;
-
-  --text-ui: 0.875rem;
-  --text-ui--line-height: 1.5;
-  --text-ui--letter-spacing: 0.02em;
-
-  --text-caption: 0.75rem;
-  --text-caption--line-height: 1.4;
-  --text-caption--letter-spacing: 0.02em;
-
-  /* default settings */
-  --default-font-family: var(--font-sans);
-  --default-font-feature-settings: "palt" 1;
-  --default-mono-font-family: var(--font-mono);
-  --default-mono-font-feature-settings: "liga" 1, "calt" 1;
-  --default-transition-duration: 150ms;
-  --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 @layer base {

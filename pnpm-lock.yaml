@@ -253,6 +253,9 @@ importers:
       '@vitejs/devtools-vitest':
         specifier: ^0.8.3
         version: 0.8.3(@devframes/agentic@1.6.0)(@voidzero-dev/vite-plus-core@8.4.4001)(cac@7.1.1)(crossws@0.4.17(srvx@1.0.11))(srvx@1.0.11)(vitest@5.1.2)
+      colorjs.io:
+        specifier: ^0.7.1
+        version: 0.7.1
       happy-dom:
         specifier: ^21.0.4
         version: 21.0.4
@@ -1776,6 +1779,9 @@ packages:
     resolution: {integrity: sha512-wm10E6iuJ37rALOw3D+3cfaXXZSLNMh2uxpQn3dNICqfJM59yXqgbA9/9Iiz155j5kYNLdK6WreNdW3NQtx3OQ==}
     engines: {node: '>=22'}
     hasBin: true
+
+  colorjs.io@0.7.1:
+    resolution: {integrity: sha512-LY7OHnJZxHwT5UlzNa9bbhHHDbzB6yE5+3MIPwJEQKRvSCt/T4G7epsj+9j2BExUIIfXFIJGsIXUKdfrK9Q5tA==}
 
   comma-separated-tokens@2.0.3:
     resolution: {integrity: sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg==}
@@ -3747,6 +3753,8 @@ snapshots:
       readdirp: 5.1.1
 
   cn@0.5.2: {}
+
+  colorjs.io@0.7.1: {}
 
   comma-separated-tokens@2.0.3: {}
 

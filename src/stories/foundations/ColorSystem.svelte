@@ -1,169 +1,195 @@
 <script lang="ts">
-  import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "#lib/index.ts";
+  import Check from "@lucide/svelte/icons/check";
+  import Copy from "@lucide/svelte/icons/copy";
 
-  const pairs = [
-    {
-      name: "Neutral Body",
-      sample: "本文テキスト (neutral-fg / neutral-bg)",
-      boxClass: "bg-neutral-bg text-neutral-fg border-neutral-border",
-      lightLc: "Lc +104.2",
-      darkLc: "Lc -96.2",
-      target: "|Lc| ≥ 90",
-      oklchLight: "oklch(0.22 0.008 260) on oklch(1 0 none)",
-      oklchDark: "oklch(0.95 0.004 260) on oklch(0.19 0.008 260)",
-    },
-    {
-      name: "Neutral Muted",
-      sample: "補足・サポートテキスト (neutral-fg-muted)",
-      boxClass: "bg-neutral-bg-subtle text-neutral-fg-muted border-neutral-border",
-      lightLc: "Lc +75.4",
-      darkLc: "Lc -64.8",
-      target: "|Lc| ≥ 60",
-      oklchLight: "oklch(0.48 0.01 260) on oklch(0.965 0.004 260)",
-      oklchDark: "oklch(0.80 0.01 260) on oklch(0.25 0.01 260)",
-    },
-    {
-      name: "Primary Solid",
-      sample: "主要アクション (primary-on-solid / primary-solid)",
-      boxClass: "bg-primary-solid text-primary-on-solid border-transparent",
-      lightLc: "Lc -79.4",
-      darkLc: "Lc -76.8",
-      target: "|Lc| ≥ 60",
-      oklchLight: "oklch(0.55 0.20 260)",
-      oklchDark: "oklch(0.57 0.20 260)",
-    },
-    {
-      name: "Primary Subtle",
-      sample: "Subtle 表現 (primary-fg / primary-bg)",
-      boxClass: "bg-primary-bg text-primary-fg border-primary-border/30",
-      lightLc: "Lc +77.8",
-      darkLc: "Lc -73.0",
-      target: "|Lc| ≥ 65",
-      oklchLight: "H=260 65% mix",
-      oklchDark: "oklch(0.85 0.072 260)",
-    },
-    {
-      name: "Danger Solid",
-      sample: "破壊的操作 (danger-on-solid / danger-solid)",
-      boxClass: "bg-danger-solid text-danger-on-solid border-transparent",
-      lightLc: "Lc -79.9",
-      darkLc: "Lc -78.0",
-      target: "|Lc| ≥ 60",
-      oklchLight: "oklch(0.55 0.22 25)",
-      oklchDark: "oklch(0.57 0.21 25)",
-    },
-    {
-      name: "Danger Subtle",
-      sample: "エラー通知 (danger-fg / danger-bg)",
-      boxClass: "bg-danger-bg text-danger-fg border-danger-border/30",
-      lightLc: "Lc +70.2",
-      darkLc: "Lc -71.0",
-      target: "|Lc| ≥ 65",
-      oklchLight: "H=25 88% mix",
-      oklchDark: "oklch(0.85 0.075 25)",
-    },
-    {
-      name: "Success Solid",
-      sample: "完了・成功 (success-on-solid / success-solid)",
-      boxClass: "bg-success-solid text-success-on-solid border-transparent",
-      lightLc: "Lc -80.3",
-      darkLc: "Lc +63.7",
-      target: "|Lc| ≥ 60",
-      oklchLight: "oklch(0.52 0.13 155)",
-      oklchDark: "oklch(0.76 0.135 155)",
-    },
-    {
-      name: "Warning Solid",
-      sample: "注意・警告 (warning-on-solid / warning-solid)",
-      boxClass: "bg-warning-solid text-warning-on-solid border-transparent",
-      lightLc: "Lc +62.8",
-      darkLc: "Lc +67.1",
-      target: "|Lc| ≥ 60",
-      oklchLight: "oklch(0.78 0.155 80)",
-      oklchDark: "oklch(0.80 0.15 80)",
-    },
-    {
-      name: "Info Solid",
-      sample: "情報・案内 (info-on-solid / info-solid)",
-      boxClass: "bg-info-solid text-info-on-solid border-transparent",
-      lightLc: "Lc -80.6",
-      darkLc: "Lc -76.8",
-      target: "|Lc| ≥ 60",
-      oklchLight: "oklch(0.53 0.12 240)",
-      oklchDark: "oklch(0.56 0.12 240)",
-    },
-  ];
+  import { toast } from "#lib/components/toast/index.ts";
+  import { copyToClipboard } from "#lib/internal/clipboard.js";
+  import tokens from "../../docs/generated/tokens.json";
 
-  const charts = [
-    { label: "chart-1", cls: "bg-chart-1" },
-    { label: "chart-2", cls: "bg-chart-2" },
-    { label: "chart-3", cls: "bg-chart-3" },
-    { label: "chart-4", cls: "bg-chart-4" },
-    { label: "chart-5", cls: "bg-chart-5" },
-    { label: "chart-6", cls: "bg-chart-6" },
-    { label: "chart-7", cls: "bg-chart-7" },
-    { label: "chart-8", cls: "bg-chart-8" },
-  ];
+  let copiedKey = $state<string | null>(null);
+  let copyTimer: ReturnType<typeof setTimeout> | undefined;
+
+  $effect(() => {
+    return () => {
+      if (copyTimer !== undefined) clearTimeout(copyTimer);
+    };
+  });
+
+  async function copyHex(key: string, hex: string) {
+    if (!(await copyToClipboard(hex))) return;
+    copiedKey = key;
+    toast(`${hex} をコピーしました`);
+    if (copyTimer !== undefined) clearTimeout(copyTimer);
+    copyTimer = setTimeout(() => {
+      copiedKey = null;
+    }, 1600);
+  }
 </script>
 
-<div class="mx-auto flex max-w-5xl flex-col gap-6">
-  <div class="flex flex-col gap-2">
-    <h1 class="text-heading font-bold">カラーシステム &amp; APCA-W3 設計根拠</h1>
-    <p class="text-ui text-neutral-fg-muted">
-      ツールバーの「Theme」からライト / ダークモードを切り替えて確認できます。すべてのトークンは
-      OKLCH の知覚均等性と APCA-W3（WCAG 3.0 ドラフト）の極性非対称コントラスト（Lc 値）に基づいて設計しています。
+<div class="flex flex-col gap-10">
+  <header class="flex flex-col gap-2 border-b border-neutral-border pb-6">
+    <span class="font-mono text-caption text-neutral-fg-muted">Foundations</span>
+    <h1 class="text-display font-bold text-neutral-fg">Color System</h1>
+    <p class="text-body text-neutral-fg-muted">
+      すべてのカラートークンは OKLCH の知覚均等性と APCA-W3 のコントラスト基準（Lc 値）に基づいて設計し、元データから Tailwind CSS 定義と sRGB Hex 値を自動生成しています。PowerPoint や Figma などの資料作成にもそのまま転用できるよう、各トークンの Hex 値をワンクリックでコピーできます。
     </p>
-  </div>
+  </header>
 
-  <div class="grid gap-4 md:grid-cols-2">
-    {#each pairs as item (item.name)}
-      <Card>
-        <CardContent class="flex flex-col gap-3">
-          <div class="flex items-center justify-between gap-2">
-            <span class="text-ui font-bold">{item.name}</span>
-            <span class="font-mono text-caption text-neutral-fg-muted">{item.target}</span>
+  <section class="flex flex-col gap-3">
+    <div class="flex flex-col gap-1">
+      <h2 class="text-heading font-bold text-neutral-fg">セマンティックトークン一覧（Hex コピー対応）</h2>
+      <p class="text-ui text-neutral-fg-muted">
+        各トークンの Light / Dark それぞれの Hex 値ボタンをクリックするとクリップボードへコピーします。
+      </p>
+    </div>
+
+    <div class="overflow-x-auto rounded-sm border border-neutral-border bg-neutral-bg-elevated">
+      <table class="w-full border-collapse text-start text-ui">
+        <thead class="border-b border-neutral-border bg-neutral-bg-subtle text-caption text-neutral-fg-muted">
+          <tr>
+            <th class="px-4 py-2.5 text-start font-bold">トークン</th>
+            <th class="px-4 py-2.5 text-start font-bold">用途</th>
+            <th class="px-4 py-2.5 text-start font-bold">Light (Hex)</th>
+            <th class="px-4 py-2.5 text-start font-bold">Dark (Hex)</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-neutral-border">
+          {#each tokens.palette as item (item.token)}
+            <tr>
+              <td class="px-4 py-2.5 whitespace-nowrap">
+                <div class="flex items-center gap-2.5">
+                  <span
+                    class="inline-block size-5 shrink-0 rounded-xs border {item.swatchClass}"
+                    aria-hidden="true"
+                  ></span>
+                  <code class="font-mono text-caption font-medium text-neutral-fg">
+                    {item.token}
+                  </code>
+                </div>
+              </td>
+              <td class="px-4 py-2.5 text-caption text-neutral-fg-muted">
+                {item.role}
+              </td>
+              <td class="px-4 py-2.5 whitespace-nowrap">
+                <button
+                  type="button"
+                  onclick={() => copyHex(`${item.token}:light`, item.lightHex)}
+                  class="inline-flex cursor-pointer items-center gap-1.5 rounded-xs border border-neutral-border bg-neutral-bg px-2 py-1 font-mono text-caption text-neutral-fg transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle"
+                  title="Light の Hex 値をコピー"
+                >
+                  <span
+                    class="inline-block size-3 rounded-xs border border-neutral-border"
+                    style="background-color: {item.lightHex}"
+                    aria-hidden="true"
+                  ></span>
+                  <span>{item.lightHex}</span>
+                  {#if copiedKey === `${item.token}:light`}
+                    <Check aria-hidden="true" class="size-3 text-success-fg" />
+                  {:else}
+                    <Copy aria-hidden="true" class="size-3 text-neutral-fg-muted" />
+                  {/if}
+                </button>
+              </td>
+              <td class="px-4 py-2.5 whitespace-nowrap">
+                <button
+                  type="button"
+                  onclick={() => copyHex(`${item.token}:dark`, item.darkHex)}
+                  class="inline-flex cursor-pointer items-center gap-1.5 rounded-xs border border-neutral-border bg-neutral-bg px-2 py-1 font-mono text-caption text-neutral-fg transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle"
+                  title="Dark の Hex 値をコピー"
+                >
+                  <span
+                    class="inline-block size-3 rounded-xs border border-neutral-border"
+                    style="background-color: {item.darkHex}"
+                    aria-hidden="true"
+                  ></span>
+                  <span>{item.darkHex}</span>
+                  {#if copiedKey === `${item.token}:dark`}
+                    <Check aria-hidden="true" class="size-3 text-success-fg" />
+                  {:else}
+                    <Copy aria-hidden="true" class="size-3 text-neutral-fg-muted" />
+                  {/if}
+                </button>
+              </td>
+            </tr>
+          {/each}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="flex flex-col gap-3">
+    <div class="flex flex-col gap-1">
+      <h2 class="text-heading font-bold text-neutral-fg">チャートカラー（グラフ・スライド用）</h2>
+      <p class="text-ui text-neutral-fg-muted">
+        色覚多様性に配慮した 8 色のカテゴリカルパレットです。グラフ作成や PowerPoint の図表にそのままコピペして使えます。
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 gap-3 rounded-sm border border-neutral-border bg-neutral-bg-elevated p-5 sm:grid-cols-4">
+      {#each tokens.charts as c (c.token)}
+        <button
+          type="button"
+          onclick={() => copyHex(`chart:${c.token}`, c.lightHex)}
+          class="flex cursor-pointer flex-col gap-2 rounded-xs border border-neutral-border bg-neutral-bg p-2.5 text-start transition-colors hover:border-neutral-border-strong hover:bg-neutral-bg-subtle"
+        >
+          <div class="h-10 w-full rounded-xs {c.cls}"></div>
+          <div class="flex items-center justify-between gap-1">
+            <span class="font-mono text-caption font-medium text-neutral-fg">{c.token}</span>
+            {#if copiedKey === `chart:${c.token}`}
+              <Check aria-hidden="true" class="size-3.5 text-success-fg" />
+            {:else}
+              <Copy aria-hidden="true" class="size-3.5 text-neutral-fg-muted" />
+            {/if}
+          </div>
+          <span class="font-mono text-caption text-neutral-fg-muted">{c.lightHex}</span>
+        </button>
+      {/each}
+    </div>
+  </section>
+
+  <section class="flex flex-col gap-3">
+    <div class="flex flex-col gap-1">
+      <h2 class="text-heading font-bold text-neutral-fg">コントラスト検証ペア（APCA-W3）</h2>
+      <p class="text-ui text-neutral-fg-muted">
+        ヘッダーのテーマ切替でライト／ダーク双方の視認性を確認できます。すべての前景・背景ペアは <code class="font-mono">colorjs.io</code> で自動検証しています。
+      </p>
+    </div>
+
+    <div class="flex flex-col gap-3">
+      {#each tokens.contrastPairs as item (item.name)}
+        <div class="flex flex-col gap-2.5 rounded-sm border border-neutral-border bg-neutral-bg-elevated p-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-ui font-bold text-neutral-fg">{item.name}</span>
+            <span class="font-mono text-caption text-neutral-fg-muted">
+              目標 {item.target} · Light {item.lightLcFormatted} / Dark {item.darkLcFormatted}
+            </span>
           </div>
           <div class="rounded-xs border px-4 py-3 text-ui font-bold {item.boxClass}">
             {item.sample}
           </div>
-          <div class="flex flex-wrap items-center gap-2 font-mono text-caption text-neutral-fg-muted">
-            <span>Light: {item.lightLc}</span>
-            <span>/</span>
-            <span>Dark: {item.darkLc}</span>
-          </div>
           <p class="font-mono text-caption text-neutral-fg-muted">
-            L: {item.oklchLight} · D: {item.oklchDark}
+            Light: {item.lightHexPair} · Dark: {item.darkHexPair}
           </p>
-        </CardContent>
-      </Card>
-    {/each}
-  </div>
-
-  <Card>
-    <CardHeader>
-      <CardTitle>インタラクティブ境界・フォーカス・チャート</CardTitle>
-      <CardDescription>
-        neutral-border-strong は Light Lc +69.6 / Dark Lc -46.0（|Lc| ≥ 45）、focus-ring は 2px の背景抜き＋2.5px のアウトラインで Light Lc +80.2 / Dark Lc -74.4 を確保しています。
-      </CardDescription>
-    </CardHeader>
-    <CardContent class="flex flex-col gap-4">
-      <div class="flex flex-wrap items-center gap-4">
-        <div class="rounded-xs border-2 border-neutral-border-strong px-4 py-2 text-ui">
-          Control Border (border-strong)
         </div>
-        <div class="rounded-xs bg-primary-solid px-4 py-2 text-ui font-bold text-primary-on-solid outline-[2.5px] outline-offset-2 outline-focus-ring ring-2 ring-neutral-bg">
-          Focus Ring プレビュー
-        </div>
-      </div>
+      {/each}
+    </div>
+  </section>
 
-      <div class="grid grid-cols-4 gap-2 sm:grid-cols-8">
-        {#each charts as c (c.label)}
-          <div class="flex flex-col items-center gap-1.5">
-            <div class="h-10 w-full rounded-xs {c.cls}"></div>
-            <span class="font-mono text-caption text-neutral-fg-muted">{c.label}</span>
-          </div>
-        {/each}
+  <section class="flex flex-col gap-3">
+    <div class="flex flex-col gap-1">
+      <h2 class="text-heading font-bold text-neutral-fg">境界線・フォーカスリング</h2>
+      <p class="text-ui text-neutral-fg-muted">
+        操作可能なコントロールの枠線は <code class="font-mono">neutral-border-strong</code>（|Lc| ≥ 45）、キーボードフォーカスは 2px の背景抜き＋2.5px のアウトラインで視認性を確保します。
+      </p>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-4 rounded-sm border border-neutral-border bg-neutral-bg-elevated p-6">
+      <div class="rounded-xs border-2 border-neutral-border-strong px-4 py-2 text-ui">
+        Control Border (border-strong)
       </div>
-    </CardContent>
-  </Card>
+      <div class="rounded-xs bg-primary-solid px-4 py-2 text-ui font-bold text-primary-on-solid outline-[2.5px] outline-offset-2 outline-focus-ring ring-2 ring-neutral-bg">
+        Focus Ring プレビュー
+      </div>
+    </div>
+  </section>
 </div>

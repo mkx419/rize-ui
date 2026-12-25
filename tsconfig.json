@@ -3,5 +3,12 @@
   "compilerOptions": {
     "strict": true
   },
-  "include": ["src", ".storybook", "vite.config.ts", "vite.storybook.config.ts"]
+  "include": [
+    "src",
+    "scripts",
+    "tokens",
+    ".storybook",
+    "vite.config.ts",
+    "vite.storybook.config.ts"
+  ]
 }
