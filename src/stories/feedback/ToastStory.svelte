@@ -25,7 +25,7 @@
     標準
   </Button>
   <Button
-    variant="subtle"
+    variant="secondary"
     onclick={() =>
       toast.info("お知らせ", {
         description: "新しいバージョンが利用可能です。",
@@ -34,7 +34,7 @@
     お知らせ
   </Button>
   <Button
-    variant="subtle"
+    variant="secondary"
     onclick={() =>
       toast.success("保存しました", {
         description: "設定変更を反映しました。",

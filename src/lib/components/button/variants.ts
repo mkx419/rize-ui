@@ -14,8 +14,6 @@ export const buttonVariants = /* @__PURE__ */ tv({
         "bg-primary-solid font-bold text-primary-on-solid hover:bg-primary-solid-hover active:bg-primary-solid-active",
       secondary:
         "border-neutral-border bg-neutral-bg font-medium text-neutral-fg hover:border-neutral-border-strong hover:bg-neutral-bg-subtle",
-      subtle:
-        "border-neutral-border bg-neutral-bg-subtle/70 font-medium text-neutral-fg hover:border-neutral-border-strong hover:bg-neutral-bg-subtle",
       ghost: "bg-transparent font-medium text-neutral-fg hover:bg-neutral-bg-subtle",
       danger:
         "bg-danger-solid font-bold text-danger-on-solid hover:bg-danger-solid-hover active:bg-danger-solid-active",

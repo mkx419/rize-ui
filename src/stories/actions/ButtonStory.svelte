@@ -1,6 +1,5 @@
 <script lang="ts">
   import Plus from "@lucide/svelte/icons/plus";
-  import Search from "@lucide/svelte/icons/search";
   import Settings from "@lucide/svelte/icons/settings";
   import Trash2 from "@lucide/svelte/icons/trash-2";
 
@@ -10,7 +9,6 @@
     variant?:
       | "primary"
       | "secondary"
-      | "subtle"
       | "ghost"
       | "danger"
       | "danger-outline";
@@ -54,7 +52,7 @@
 {#if showMatrix}
   <div class="flex flex-col gap-6">
     <div class="flex flex-wrap items-center gap-2">
-      <Button variant="primary" size="lg">申請する (lg)</Button>
+      <Button variant="primary" size="lg">作成する (lg)</Button>
       <Button variant="primary" size="md">保存する (md)</Button>
       <Button variant="primary" size="sm">実行 (sm)</Button>
       <Button variant="secondary" size="xs">コピー (xs)</Button>
@@ -62,7 +60,6 @@
     <div class="flex flex-wrap items-center gap-2">
       <Button variant="primary">Primary</Button>
       <Button variant="secondary">Secondary</Button>
-      <Button variant="subtle">Subtle</Button>
       <Button variant="ghost">Ghost</Button>
       <Button variant="danger">Danger</Button>
       <Button variant="danger-outline">Danger Outline</Button>
@@ -77,9 +74,6 @@
       </Button>
       <Button variant="secondary" size="icon" aria-label="設定">
         <Settings aria-hidden="true" class="size-4" />
-      </Button>
-      <Button variant="subtle" size="icon" aria-label="検索">
-        <Search aria-hidden="true" class="size-4" />
       </Button>
       <Button variant="ghost" size="icon-sm" aria-label="設定 (小)">
         <Settings aria-hidden="true" class="size-3.5" />

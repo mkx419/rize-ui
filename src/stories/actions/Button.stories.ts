@@ -8,7 +8,7 @@ const meta = {
   argTypes: {
     variant: {
       control: "select",
-      options: ["primary", "secondary", "subtle", "ghost", "danger", "danger-outline"],
+      options: ["primary", "secondary", "ghost", "danger", "danger-outline"],
     },
     size: {
       control: "select",
@@ -27,7 +27,7 @@ export const Playground: Story = {
     variant: "primary",
     size: "md",
     disabled: false,
-    label: "申請する",
+    label: "保存する",
   },
 };
 
