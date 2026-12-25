@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Badge, Card, CardContent, CardDescription, CardHeader, CardTitle } from "#lib/index.ts";
+  import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "#lib/index.ts";
 
   const pairs = [
     {
@@ -64,7 +64,7 @@
     },
     {
       name: "Success Solid",
-      sample: "完了・承認 (success-on-solid / success-solid)",
+      sample: "完了・成功 (success-on-solid / success-solid)",
       boxClass: "bg-success-solid text-success-on-solid border-transparent",
       lightLc: "Lc -80.3",
       darkLc: "Lc +63.7",
@@ -121,7 +121,7 @@
         <CardContent class="flex flex-col gap-3">
           <div class="flex items-center justify-between gap-2">
             <span class="text-ui font-bold">{item.name}</span>
-            <Badge color="neutral" size="sm">{item.target}</Badge>
+            <span class="font-mono text-caption text-neutral-fg-muted">{item.target}</span>
           </div>
           <div class="rounded-xs border px-4 py-3 text-ui font-bold {item.boxClass}">
             {item.sample}

@@ -20,7 +20,7 @@
 
 <div class="max-w-md">
   <FileInput
-    aria-label="添付書類のアップロード"
+    aria-label="添付ファイルのアップロード"
     accept="image/*,.pdf"
     {multiple}
     {disabled}

@@ -29,33 +29,33 @@
       <CommandGroup>
         <CommandGroupLabel>よく使う操作</CommandGroupLabel>
         <CommandItem
-          value="new-application"
-          onSelect={() => (lastCommand = "新規申請を作成")}
+          value="new-document"
+          onSelect={() => (lastCommand = "新規ドキュメントを作成")}
         >
           <CommandItemIcon>
             <FileText aria-hidden="true" class="size-4 text-neutral-fg-muted" />
           </CommandItemIcon>
-          <span>新規申請を作成</span>
+          <span>新規ドキュメントを作成</span>
           <CommandShortcut>⌘N</CommandShortcut>
         </CommandItem>
         <CommandItem
           value="search-docs"
-          onSelect={() => (lastCommand = "手続きガイドを検索")}
+          onSelect={() => (lastCommand = "ガイドを検索")}
         >
           <CommandItemIcon>
             <Search aria-hidden="true" class="size-4 text-neutral-fg-muted" />
           </CommandItemIcon>
-          <span>手続きガイドを検索</span>
+          <span>ガイドを検索</span>
           <CommandShortcut>⌘F</CommandShortcut>
         </CommandItem>
         <CommandItem
           value="schedule"
-          onSelect={() => (lastCommand = "窓口予約カレンダー")}
+          onSelect={() => (lastCommand = "予定カレンダーを開く")}
         >
           <CommandItemIcon>
             <CalendarIcon aria-hidden="true" class="size-4 text-neutral-fg-muted" />
           </CommandItemIcon>
-          <span>窓口予約カレンダー</span>
+          <span>予定カレンダーを開く</span>
         </CommandItem>
       </CommandGroup>
       <CommandSeparator />

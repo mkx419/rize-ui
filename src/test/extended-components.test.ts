@@ -52,7 +52,7 @@ describe("extended rize-ui components", () => {
     expect(labels).toContain("都道府県");
     expect(labels).toContain("通知方法");
     expect(labels).toContain("満足度評価");
-    expect(labels).toContain("申請手順");
+    expect(labels).toContain("セットアップ手順");
   });
 
   it("toggles collapsible, advances stepper, increments number input, and reveals password", () => {

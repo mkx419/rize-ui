@@ -25,8 +25,8 @@
 ${closeScript}
 
 <DatePicker inputLabel="予約日" showHint bind:value={date} />
-<Button variant="solid" color="primary">
-  申請する
+<Button variant="primary">
+  保存する
 </Button>`;
 
   const commandSample = `pnpm add @mkx419/rize-ui cn`;

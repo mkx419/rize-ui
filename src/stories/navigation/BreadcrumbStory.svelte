@@ -16,15 +16,15 @@
     </BreadcrumbItem>
     <BreadcrumbSeparator />
     <BreadcrumbItem>
-      <BreadcrumbLink href="#procedures">オンライン手続き</BreadcrumbLink>
+      <BreadcrumbLink href="#projects">プロジェクト</BreadcrumbLink>
     </BreadcrumbItem>
     <BreadcrumbSeparator />
     <BreadcrumbItem>
-      <BreadcrumbLink href="#resident">住民票・戸籍</BreadcrumbLink>
+      <BreadcrumbLink href="#design-system">デザインシステム</BreadcrumbLink>
     </BreadcrumbItem>
     <BreadcrumbSeparator />
     <BreadcrumbItem>
-      <BreadcrumbPage>住民票の写し交付申請</BreadcrumbPage>
+      <BreadcrumbPage>カラー設定</BreadcrumbPage>
     </BreadcrumbItem>
   </BreadcrumbList>
 </Breadcrumb>

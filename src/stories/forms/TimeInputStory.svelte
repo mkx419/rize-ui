@@ -11,10 +11,10 @@
 </script>
 
 <div class="flex flex-col items-start gap-2">
-  <Label for="story-time-input">来庁希望時刻</Label>
+  <Label for="story-time-input">開始時刻</Label>
   <TimeInput
     id="story-time-input"
-    aria-label="来庁希望時刻"
+    aria-label="開始時刻"
     bind:value
     {disabled}
   />

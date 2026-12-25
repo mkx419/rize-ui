@@ -11,10 +11,10 @@
 </script>
 
 <div class="flex flex-col items-start gap-2">
-  <Label for="story-date-input">申請予定日</Label>
+  <Label for="story-date-input">公開予定日</Label>
   <DateInput
     id="story-date-input"
-    aria-label="申請予定日"
+    aria-label="公開予定日"
     bind:value
     {disabled}
   />

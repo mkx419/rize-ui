@@ -23,8 +23,8 @@
       電話
     </Label>
     <Label>
-      <Radio value="mail" {size} />
-      郵送
+      <Radio value="chat" {size} />
+      チャット
     </Label>
   </RadioGroup>
   <p class="text-caption text-neutral-fg-muted">選択中: {value ?? "未選択"}</p>

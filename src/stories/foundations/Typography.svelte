@@ -1,6 +1,5 @@
 <script lang="ts">
   import {
-    Badge,
     Button,
     Card,
     CardContent,
@@ -20,7 +19,7 @@
       letterSpacing: "0.02em",
       weightClass: "font-bold",
       usage: "ページタイトル・ヒーロー見出し",
-      sample: "オンライン申請ポータル 2026",
+      sample: "プロダクトデザインガイド 2026",
     },
     {
       cls: "text-heading",
@@ -30,7 +29,7 @@
       letterSpacing: "0.02em",
       weightClass: "font-bold",
       usage: "セクション見出し・ダイアログタイトル",
-      sample: "手続きの基本情報と提出書類",
+      sample: "ワークスペースの基本設定と権限管理",
     },
     {
       cls: "text-subhead",
@@ -40,7 +39,7 @@
       letterSpacing: "0.02em",
       weightClass: "font-bold",
       usage: "カードタイトル・サブセクション見出し",
-      sample: "電子証明書の有効期限を確認してください",
+      sample: "通知ルールと外部連携を確認してください",
     },
     {
       cls: "text-body",
@@ -51,7 +50,7 @@
       weightClass: "font-normal",
       usage: "長文の本文・説明テキスト・lg コントロール",
       sample:
-        "マイナンバーカードを利用すると、窓口に来庁することなく 24 時間オンラインで各種手続きの申請と進捗確認が行えます。",
+        "チームメンバーを招待すると、プロジェクトの進捗状況やレビュー履歴をリアルタイムに共有しながら共同作業を進められます。",
     },
     {
       cls: "text-ui",
@@ -61,7 +60,7 @@
       letterSpacing: "0.02em",
       weightClass: "font-normal",
       usage: "ボタン・入力欄・タブ・テーブル・メニュー項目",
-      sample: "申請番号 #2026-04128 の審査状況を確認する",
+      sample: "チケット #2026-0412 のレビュー状況を確認する",
     },
     {
       cls: "text-caption",
@@ -71,7 +70,7 @@
       letterSpacing: "0.02em",
       weightClass: "font-normal",
       usage: "補足注記・バッジ・タイムスタンプ・sm/xs ボタン",
-      sample: "最終更新: 2026/12/25 04:30 (JST) · PDF / PNG 最大 10MB",
+      sample: "最終更新: 2026/12/25 04:30 (JST) · PNG / PDF 最大 10MB",
     },
   ] as const;
 
@@ -85,7 +84,7 @@
     {
       cls: "font-medium",
       value: "500",
-      role: "汎用ボタン（secondary / subtle / ghost）・タブ・トグル・ページネーション",
+      role: "汎用ボタン（secondary / ghost）・タブ・トグル・ページネーション",
       sample: "補助操作やナビゲーションを軽快に際立たせます。",
     },
     {
@@ -97,9 +96,9 @@
   ] as const;
 
   const tabularRows = [
-    { id: "APP-2026-001", date: "2026/04/01", amount: "¥12,800" },
-    { id: "APP-2026-019", date: "2026/11/18", amount: "¥1,050,000" },
-    { id: "APP-2026-104", date: "2026/12/25", amount: "¥3,450" },
+    { id: "INV-2026-001", date: "2026/04/01", amount: "¥12,800" },
+    { id: "INV-2026-019", date: "2026/11/18", amount: "¥1,050,000" },
+    { id: "INV-2026-104", date: "2026/12/25", amount: "¥3,450" },
   ] as const;
 </script>
 
@@ -129,9 +128,9 @@
         <div class="flex flex-col gap-2 px-5 py-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div class="flex flex-wrap items-center gap-2">
-              <Badge variant="subtle" color="primary" size="sm">
-                <span class="font-mono">{item.cls}</span>
-              </Badge>
+              <code class="font-mono text-caption font-medium text-primary-fg">
+                {item.cls}
+              </code>
               <span class="font-mono text-caption text-neutral-fg-muted">
                 {item.size} / lh {item.lineHeight} / ls {item.letterSpacing}
               </span>
@@ -158,7 +157,7 @@
         {#each weights as w (w.cls)}
           <div class="flex flex-col gap-1">
             <div class="flex items-center gap-2">
-              <code class="font-mono text-caption text-primary-fg">{w.cls}</code>
+              <code class="font-mono text-caption font-medium text-primary-fg">{w.cls}</code>
               <span class="font-mono text-caption text-neutral-fg-muted">({w.value})</span>
             </div>
             <p class="text-ui {w.cls} text-neutral-fg">{w.sample}</p>
@@ -195,7 +194,7 @@
             <table class="w-full border-collapse font-mono text-caption tabular-nums">
               <thead class="border-b border-neutral-border bg-neutral-bg-subtle text-neutral-fg-muted">
                 <tr>
-                  <th class="px-3 py-1.5 text-start font-medium">申請 ID</th>
+                  <th class="px-3 py-1.5 text-start font-medium">請求 ID</th>
                   <th class="px-3 py-1.5 text-start font-medium">日付</th>
                   <th class="px-3 py-1.5 text-end font-medium">金額</th>
                 </tr>
@@ -218,14 +217,11 @@
 
   <Card>
     <CardHeader>
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="flex flex-col gap-1">
-          <span class="font-mono text-caption text-neutral-fg-muted">
-            COMPOSITION EXAMPLE · #2026-04128
-          </span>
-          <CardTitle>電子証明書の更新手続き</CardTitle>
-        </div>
-        <Badge variant="dot" color="success">受付中</Badge>
+      <div class="flex flex-col gap-1">
+        <span class="font-mono text-caption text-neutral-fg-muted">
+          COMPOSITION EXAMPLE · #2026-0412
+        </span>
+        <CardTitle>ワークスペースのプラン変更</CardTitle>
       </div>
       <CardDescription>
         見出し・本文・UI テキスト・補足を組み合わせたときの実際の視認バランス例です。
@@ -233,15 +229,15 @@
     </CardHeader>
     <CardContent class="flex flex-col gap-3">
       <p class="text-body text-neutral-fg">
-        有効期限の 3 か月前からオンラインでの事前予約が可能です。予約確定後に発行される受付番号を控え、マイナンバーカード本体および暗証番号をご準備のうえ手続きを開始してください。
+        月次・年次プランの切り替えはいつでも管理画面から行えます。変更内容は次回請求日から適用され、現在のプロジェクトデータやメンバー権限はそのまま引き継がれます。
       </p>
       <p class="text-caption text-neutral-fg-muted">
-        ※ システムメンテナンス時間帯（毎月第 3 日曜 01:00〜05:00）は手続きを一時停止します。
+        ※ 定期メンテナンス時間帯（毎月第 3 日曜 01:00〜05:00）はプラン変更を一時停止します。
       </p>
     </CardContent>
     <CardFooter>
-      <Button variant="secondary" size="sm">案内を読む</Button>
-      <Button variant="primary" size="sm">更新手続きを開始</Button>
+      <Button variant="secondary" size="sm">プラン比較を見る</Button>
+      <Button variant="primary" size="sm">プランを変更</Button>
     </CardFooter>
   </Card>
 </div>

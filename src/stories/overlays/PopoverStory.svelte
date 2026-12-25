@@ -18,11 +18,11 @@
 
 <div class="p-12">
   <Popover>
-    <PopoverTrigger variant="subtle">クイックヘルプ</PopoverTrigger>
+    <PopoverTrigger variant="secondary">クイックヘルプ</PopoverTrigger>
     <PopoverContent {side} {align}>
-      <PopoverTitle>電子証明書について</PopoverTitle>
+      <PopoverTitle>キーボードショートカット</PopoverTitle>
       <PopoverDescription>
-        署名用電子証明書はマイナンバーカード交付時に設定した 6〜16 桁の英数字パスワードが必要です。
+        Ctrl + K でコマンドパレットを開き、ページ移動や検索を素早く実行できます。
       </PopoverDescription>
       <div class="mt-3 flex justify-end">
         <PopoverClose>了解しました</PopoverClose>

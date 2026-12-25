@@ -16,20 +16,20 @@
 
 <div class="max-w-xl">
   <Tabs defaultValue="overview" {orientation}>
-    <TabsList aria-label="制度案内" {variant}>
+    <TabsList aria-label="プロジェクト情報" {variant}>
       <TabsTab value="overview">概要</TabsTab>
-      <TabsTab value="requirements">必要書類</TabsTab>
+      <TabsTab value="members">メンバー</TabsTab>
       <TabsTab value="schedule">スケジュール</TabsTab>
       <TabsTab value="disabled" disabled>準備中</TabsTab>
     </TabsList>
     <TabsPanel value="overview">
-      オンライン手続きにより、窓口へ来庁することなく 24 時間申請が可能です。
+      プロジェクトの目的、関連リンク、最新のステータスサマリーを確認できます。
     </TabsPanel>
-    <TabsPanel value="requirements">
-      マイナンバーカードおよび対応するスマートフォンをご用意ください。
+    <TabsPanel value="members">
+      参加メンバーの一覧とロール（管理者・編集者・閲覧者）を管理します。
     </TabsPanel>
     <TabsPanel value="schedule">
-      申請受付後、通常 3〜5 営業日以内に審査結果をお知らせします。
+      マイルストーンと次期リリースの予定日を時系列で確認できます。
     </TabsPanel>
     <TabsPanel value="disabled">準備中です。</TabsPanel>
   </Tabs>

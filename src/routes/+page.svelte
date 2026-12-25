@@ -121,13 +121,13 @@
   } from "#lib/index.ts";
 
   let darkMode = $state(false);
-  let applicantName = $state("山田 太郎");
-  let applicantEmail = $state("taro.yamada@example.go.jp");
-  let inquiryCategory = $state<string | null>("procedure");
+  let userName = $state("山田 太郎");
+  let userEmail = $state("taro.yamada@example.com");
+  let inquiryCategory = $state<string | null>("general");
   let contactMethod = $state<string | null>("email");
-  let notifications = $state<string[]>(["status"]);
+  let notifications = $state<string[]>(["comments"]);
   let autoSave = $state(true);
-  let budgetRange = $state(60);
+  let priorityScore = $state(60);
   let viewMode = $state<string | null>("list");
   let currentPage = $state(1);
   let progressValue = $state(65);
@@ -137,42 +137,42 @@
   let deletedCount = $state(0);
 
   const categories = [
-    { value: "procedure", label: "オンライン申請・手続き" },
+    { value: "general", label: "一般のお問い合わせ" },
     { value: "account", label: "アカウント・認証" },
-    { value: "accessibility", label: "アクセシビリティ改善要望" },
-    { value: "other", label: "その他のお問い合わせ" },
+    { value: "billing", label: "プラン・お支払い" },
+    { value: "feature", label: "機能要望・フィードバック" },
   ];
 
-  const applications = [
+  const projects = [
     {
-      id: "APP-2026-001",
-      title: "住民票の写し交付申請",
-      department: "市民課",
+      id: "INV-2026-001",
+      title: "Pro プラン年間契約",
+      team: "デザインチーム",
       status: "完了",
       statusColor: "success" as const,
       updatedAt: "2026-12-20",
     },
     {
-      id: "APP-2026-002",
-      title: "転出届オンライン提出",
-      department: "戸籍住民課",
-      status: "審査中",
+      id: "INV-2026-002",
+      title: "ストレージ追加オプション",
+      team: "開発チーム",
+      status: "処理中",
       statusColor: "info" as const,
       updatedAt: "2026-12-22",
     },
     {
-      id: "APP-2026-003",
-      title: "所得証明書の発行依頼",
-      department: "税務課",
+      id: "INV-2026-003",
+      title: "SSO セキュリティ拡張",
+      team: "情報システム",
       status: "要確認",
       statusColor: "warning" as const,
       updatedAt: "2026-12-23",
     },
     {
-      id: "APP-2026-004",
-      title: "法人設立ワンストップ届出",
-      department: "産業振興課",
-      status: "差戻し",
+      id: "INV-2026-004",
+      title: "カスタムドメイン設定",
+      team: "マーケティング",
+      status: "失敗",
       statusColor: "danger" as const,
       updatedAt: "2026-12-24",
     },
@@ -189,8 +189,8 @@
     event.preventDefault();
     const label =
       categories.find((c) => c.value === inquiryCategory)?.label ?? "未選択";
-    submittedSummary = `${applicantName} 様（${label}）の申請を受け付けました。`;
-    toast.success("申請を送信しました", {
+    submittedSummary = `${userName} 様（${label}）のお問い合わせを受け付けました。`;
+    toast.success("送信しました", {
       description: submittedSummary,
     });
   }
@@ -275,14 +275,14 @@
           <CardHeader>
             <CardTitle>Button</CardTitle>
             <CardDescription>
-              primary / secondary / subtle / ghost / danger / danger-outline の
-              6 バリアント構成
+              primary / secondary / ghost / danger / danger-outline の
+              5 バリアント構成
             </CardDescription>
           </CardHeader>
           <CardContent class="flex flex-col gap-4">
             <div class="flex flex-wrap items-center gap-2">
               <Button variant="primary" size="lg">
-                申請する (lg)
+                作成する (lg)
               </Button>
               <Button variant="primary" size="md">
                 保存する (md)
@@ -297,7 +297,6 @@
             <div class="flex flex-wrap items-center gap-2">
               <Button variant="primary">Primary</Button>
               <Button variant="secondary">キャンセル</Button>
-              <Button variant="subtle">下書き保存</Button>
               <Button variant="ghost">ヘルプ</Button>
               <Button variant="danger">削除する</Button>
               <Button variant="danger-outline">解除</Button>
@@ -341,42 +340,42 @@
 
       <Card>
         <CardHeader>
-          <CardTitle>オンライン手続き申請フォーム</CardTitle>
+          <CardTitle>お問い合わせフォーム</CardTitle>
           <CardDescription>
-            必須・任意バッジ、サポートテキスト、エラー検証を備えた DADS スタイルのフォーム構成
+            必須・任意ラベル、サポートテキスト、エラー検証を備えたフォーム構成
           </CardDescription>
         </CardHeader>
         <CardContent>
           <form class="flex flex-col gap-5" onsubmit={handleFormSubmit}>
             <div class="grid gap-4 desktop:grid-cols-2">
-              <Field name="applicant-name">
-                <FieldLabel requirement="required">申請者氏名</FieldLabel>
+              <Field name="user-name">
+                <FieldLabel requirement="required">お名前</FieldLabel>
                 <InputGroup>
                   <Input
-                    bind:value={applicantName}
+                    bind:value={userName}
                     required
                     placeholder="例：山田 太郎"
                   />
-                  <InputClear aria-label="申請者氏名をクリア" />
+                  <InputClear aria-label="お名前をクリア" />
                 </InputGroup>
                 <FieldDescription>
-                  住民票に記載されている氏名を入力してください。
+                  チームや返信メールで表示されるお名前を入力してください。
                 </FieldDescription>
                 <FieldError match="valueMissing">
-                  申請者氏名を入力してください。
+                  お名前を入力してください。
                 </FieldError>
               </Field>
 
-              <Field name="applicant-email">
+              <Field name="user-email">
                 <FieldLabel requirement="required">メールアドレス</FieldLabel>
                 <Input
                   type="email"
-                  bind:value={applicantEmail}
+                  bind:value={userEmail}
                   required
-                  placeholder="taro@example.go.jp"
+                  placeholder="taro@example.com"
                 />
                 <FieldDescription>
-                  受付完了メールおよび審査結果の通知に使用します。
+                  お問い合わせへの返信および通知メールの送信に使用します。
                 </FieldDescription>
                 <FieldError match="valueMissing">
                   メールアドレスを入力してください。
@@ -389,11 +388,11 @@
 
             <div class="grid gap-4 desktop:grid-cols-2">
               <Field name="inquiry-category">
-                <FieldLabel requirement="required">手続き区分</FieldLabel>
+                <FieldLabel requirement="required">お問い合わせ区分</FieldLabel>
                 <Select
                   items={categories}
                   bind:value={inquiryCategory}
-                  placeholder="手続き区分を選択してください"
+                  placeholder="区分を選択してください"
                   required
                 >
                   <SelectTrigger>
@@ -407,14 +406,14 @@
                     {/each}
                   </SelectContent>
                 </Select>
-                <FieldError>手続き区分を選択してください。</FieldError>
+                <FieldError>お問い合わせ区分を選択してください。</FieldError>
               </Field>
 
               <Field>
-                <Slider bind:value={budgetRange} min={0} max={100} step={5}>
+                <Slider bind:value={priorityScore} min={0} max={100} step={5}>
                   <div class="flex items-center justify-between gap-2">
                     <FieldLabel requirement="optional">
-                      希望処理優先度
+                      希望対応優先度
                     </FieldLabel>
                     <SliderValue />
                   </div>
@@ -448,8 +447,8 @@
                     電話
                   </Label>
                   <Label>
-                    <Radio value="mail" />
-                    郵送
+                    <Radio value="chat" />
+                    チャット
                   </Label>
                 </RadioGroup>
               </Field>
@@ -462,8 +461,8 @@
                   orientation="horizontal"
                 >
                   <Label>
-                    <Checkbox value="status" />
-                    審査状況の更新
+                    <Checkbox value="comments" />
+                    コメントとメンション
                   </Label>
                   <Label>
                     <Checkbox value="deadline" />
@@ -471,7 +470,7 @@
                   </Label>
                   <Label>
                     <Checkbox value="news" />
-                    制度のお知らせ
+                    プロダクトの更新情報
                   </Label>
                 </CheckboxGroup>
               </Field>
@@ -500,7 +499,7 @@
 
             {#if submittedSummary}
               <Alert color="success" variant="subtle">
-                <AlertTitle>受付完了</AlertTitle>
+                <AlertTitle>送信完了</AlertTitle>
                 <AlertDescription>{submittedSummary}</AlertDescription>
               </Alert>
             {/if}
@@ -510,7 +509,7 @@
                 入力をリセット
               </Button>
               <Button type="submit" variant="primary">
-                内容を確認して申請
+                内容を確認して送信
               </Button>
             </div>
           </form>
@@ -526,19 +525,19 @@
           <Alert color="info" variant="outline">
             <AlertTitle>システムメンテナンスのお知らせ</AlertTitle>
             <AlertDescription>
-              12月28日（日）2:00〜5:00 の間、オンライン申請を一時停止します。
+              12月28日（日）2:00〜5:00 の間、一部機能を一時停止します。
             </AlertDescription>
           </Alert>
           <Alert color="success" variant="outline">
-            <AlertTitle>本人確認が完了しました</AlertTitle>
+            <AlertTitle>設定を保存しました</AlertTitle>
             <AlertDescription>
-              マイナンバーカードによる電子署名が正常に検証されました。
+              ワークスペースの通知設定が正常に更新されました。
             </AlertDescription>
           </Alert>
           <Alert color="warning" variant="outline">
-            <AlertTitle>提出期限が近づいています</AlertTitle>
+            <AlertTitle>ストレージ上限に近づいています</AlertTitle>
             <AlertDescription>
-              添付書類のアップロードは 3 日以内に完了してください。
+              不要なファイルを整理するか、プランのアップグレードをご検討ください。
             </AlertDescription>
           </Alert>
           <Alert color="danger" variant="outline">
@@ -560,10 +559,10 @@
             <div class="flex flex-wrap items-center gap-2">
               <Badge color="neutral">下書き</Badge>
               <Badge color="primary">公開中</Badge>
-              <Badge color="info">審査中</Badge>
-              <Badge color="success">承認済</Badge>
+              <Badge color="info">処理中</Badge>
+              <Badge color="success">完了</Badge>
               <Badge color="warning">要確認</Badge>
-              <Badge color="danger">差戻し</Badge>
+              <Badge color="danger">エラー</Badge>
               <Badge color="primary" variant="solid">NEW</Badge>
               <Badge color="danger" variant="outline">重要</Badge>
             </div>
@@ -571,7 +570,7 @@
             <div class="flex flex-col gap-3">
               <Progress value={progressValue}>
                 <div class="flex items-center justify-between gap-2">
-                  <ProgressLabel>書類アップロード進捗</ProgressLabel>
+                  <ProgressLabel>ファイルアップロード進捗</ProgressLabel>
                   <ProgressValue />
                 </div>
                 <ProgressTrack>
@@ -613,7 +612,7 @@
             <div class="flex flex-wrap items-center gap-2">
               <Button
                 size="sm"
-                variant="subtle"
+                variant="secondary"
                 onclick={() =>
                   toast.info("お知らせ", {
                     description: "新しい通知が届いています。",
@@ -623,7 +622,7 @@
               </Button>
               <Button
                 size="sm"
-                variant="subtle"
+                variant="secondary"
                 onclick={() =>
                   toast.success("保存しました", {
                     description: "設定変更が反映されました。",
@@ -662,14 +661,14 @@
             </DialogTrigger>
             <DialogContent>
               <DialogHeader>
-                <DialogTitle>申請設定の編集</DialogTitle>
+                <DialogTitle>プロジェクト設定の編集</DialogTitle>
                 <DialogDescription>
-                  申請時の既定オプションを変更できます。変更はすぐに反映されます。
+                  プロジェクトの既定オプションを変更できます。変更はすぐに反映されます。
                 </DialogDescription>
               </DialogHeader>
               <Field>
-                <FieldLabel>担当者メモ</FieldLabel>
-                <Input defaultValue="優先対応案件" />
+                <FieldLabel>プロジェクトメモ</FieldLabel>
+                <Input defaultValue="次期リリース対象" />
               </Field>
               <DialogFooter>
                 <DialogClose variant="secondary">キャンセル</DialogClose>
@@ -718,13 +717,13 @@
               <DrawerHeader>
                 <DrawerTitle>絞り込み条件</DrawerTitle>
                 <DrawerDescription>
-                  申請一覧の表示条件を設定します。
+                  請求一覧の表示条件を設定します。
                 </DrawerDescription>
               </DrawerHeader>
               <div class="flex flex-col gap-4">
                 <Field>
                   <FieldLabel>キーワード検索</FieldLabel>
-                  <Input placeholder="申請番号・手続き名" />
+                  <Input placeholder="請求番号・項目名" />
                 </Field>
                 <Field orientation="horizontal" class="items-center">
                   <Switch bind:checked={showArchived} />
@@ -741,12 +740,11 @@
           </Drawer>
 
           <Popover>
-            <PopoverTrigger variant="subtle">クイックヘルプ</PopoverTrigger>
+            <PopoverTrigger variant="secondary">クイックヘルプ</PopoverTrigger>
             <PopoverContent>
-              <PopoverTitle>電子証明書について</PopoverTitle>
+              <PopoverTitle>キーボードショートカット</PopoverTitle>
               <PopoverDescription>
-                署名用電子証明書はマイナンバーカード交付時に設定した 6〜16
-                桁の英数字パスワードが必要です。
+                Ctrl + K でコマンドパレットを開き、ページ移動や検索を素早く実行できます。
               </PopoverDescription>
               <div class="mt-3 flex justify-end">
                 <PopoverClose>了解しました</PopoverClose>
@@ -787,7 +785,9 @@
           </Tooltip>
 
           {#if deletedCount > 0}
-            <Badge color="neutral">削除回数: {deletedCount}</Badge>
+            <span class="font-mono text-caption text-neutral-fg-muted">
+              削除回数: {deletedCount}
+            </span>
           {/if}
         </CardContent>
       </Card>
@@ -806,20 +806,19 @@
           </CardHeader>
           <CardContent class="flex flex-col gap-6">
             <Tabs defaultValue="overview">
-              <TabsList aria-label="制度案内" variant="underline">
+              <TabsList aria-label="プロジェクト情報" variant="underline">
                 <TabsTab value="overview">概要</TabsTab>
-                <TabsTab value="requirements">必要書類</TabsTab>
+                <TabsTab value="members">メンバー</TabsTab>
                 <TabsTab value="schedule">スケジュール</TabsTab>
               </TabsList>
               <TabsPanel value="overview">
-                オンライン手続きにより、窓口へ来庁することなく 24
-                時間申請が可能です。
+                プロジェクトの目的、関連リンク、最新のステータスサマリーを確認できます。
               </TabsPanel>
-              <TabsPanel value="requirements">
-                マイナンバーカードおよび対応する IC カードリーダーまたはスマートフォンをご用意ください。
+              <TabsPanel value="members">
+                参加メンバーの一覧とロール（管理者・編集者・閲覧者）を管理します。
               </TabsPanel>
               <TabsPanel value="schedule">
-                申請受付後、通常 3〜5 営業日以内に審査結果をお知らせします。
+                マイルストーンと次期リリースの予定日を時系列で確認できます。
               </TabsPanel>
             </Tabs>
 
@@ -829,9 +828,9 @@
                 <TabsTab value="week">週次</TabsTab>
                 <TabsTab value="month">月次</TabsTab>
               </TabsList>
-              <TabsPanel value="day">本日の新規申請件数：42 件</TabsPanel>
-              <TabsPanel value="week">今週の新規申請件数：286 件</TabsPanel>
-              <TabsPanel value="month">今月の新規申請件数：1,240 件</TabsPanel>
+              <TabsPanel value="day">本日のアクティブユーザー：42 人</TabsPanel>
+              <TabsPanel value="week">今週のアクティブユーザー：286 人</TabsPanel>
+              <TabsPanel value="month">今月のアクティブユーザー：1,240 人</TabsPanel>
             </Tabs>
           </CardContent>
         </Card>
@@ -840,34 +839,33 @@
           <CardHeader>
             <CardTitle>Accordion</CardTitle>
             <CardDescription>
-              デジタル庁デザインシステム準拠の開閉アコーディオン
+              開閉状態とキーボード操作に対応したアコーディオン
             </CardDescription>
           </CardHeader>
           <CardContent>
             <Accordion aria-label="よくある質問" defaultValue={["faq-1"]}>
               <AccordionItem value="faq-1">
                 <AccordionTrigger>
-                  申請後に内容の修正はできますか？
+                  プランはいつでも変更できますか？
                 </AccordionTrigger>
                 <AccordionPanel>
-                  審査開始前であれば、マイページの申請履歴から取り下げのうえ再申請いただけます。
+                  はい、管理画面の請求設定からいつでもアップグレード・ダウングレードが可能です。
                 </AccordionPanel>
               </AccordionItem>
               <AccordionItem value="faq-2">
                 <AccordionTrigger>
-                  手数料の支払い方法には何がありますか？
+                  支払い方法には何がありますか？
                 </AccordionTrigger>
                 <AccordionPanel>
-                  クレジットカード、インターネットバンキング（Pay-easy）、およびコード決済に対応しています。
+                  クレジットカード、請求書払い、および口座振替に対応しています。
                 </AccordionPanel>
               </AccordionItem>
               <AccordionItem value="faq-3">
                 <AccordionTrigger>
-                  スマートフォンからでも手続きできますか？
+                  スマートフォンからでも利用できますか？
                 </AccordionTrigger>
                 <AccordionPanel>
-                  はい、NFC 読み取りに対応した iOS / Android
-                  端末からすべてのオンライン手続きをご利用いただけます。
+                  はい、最新の iOS / Android ブラウザから主要機能をご利用いただけます。
                 </AccordionPanel>
               </AccordionItem>
             </Accordion>
@@ -878,26 +876,26 @@
       <Card>
         <CardHeader>
           <CardTitle>Table &amp; Pagination</CardTitle>
-          <CardDescription>申請状況一覧テーブルとページネーション</CardDescription>
+          <CardDescription>請求履歴一覧テーブルとページネーション</CardDescription>
         </CardHeader>
         <CardContent class="flex flex-col gap-4">
           <Table>
-            <TableCaption>最新のオンライン申請履歴（全 48 件）</TableCaption>
+            <TableCaption>最近の請求履歴（全 48 件）</TableCaption>
             <TableHeader>
               <TableRow>
-                <TableHead>申請番号</TableHead>
-                <TableHead>手続き名</TableHead>
-                <TableHead>担当部署</TableHead>
+                <TableHead>請求番号</TableHead>
+                <TableHead>項目名</TableHead>
+                <TableHead>担当チーム</TableHead>
                 <TableHead>ステータス</TableHead>
                 <TableHead>最終更新日</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
-              {#each applications as row (row.id)}
+              {#each projects as row (row.id)}
                 <TableRow>
                   <TableCell class="font-mono text-caption">{row.id}</TableCell>
                   <TableCell class="font-bold">{row.title}</TableCell>
-                  <TableCell>{row.department}</TableCell>
+                  <TableCell>{row.team}</TableCell>
                   <TableCell>
                     <Badge color={row.statusColor} variant="subtle">
                       {row.status}
@@ -912,7 +910,7 @@
           </Table>
 
           <Pagination
-            aria-label="申請履歴ページネーション"
+            aria-label="請求履歴ページネーション"
             bind:page={currentPage}
             pageCount={8}
           >

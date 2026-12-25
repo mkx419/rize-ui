@@ -17,19 +17,19 @@
   let value = $state("");
 
   const suggestions = [
-    "住民票の写し交付申請",
-    "転出届オンライン提出",
-    "所得・課税証明書の発行",
-    "マイナンバーカード更新予約",
-    "児童手当の現況届",
-    "パスポート新規申請",
+    "プロジェクト設定",
+    "メンバーを招待",
+    "請求書のダウンロード",
+    "API キー管理",
+    "通知ルールの編集",
+    "ワークスペースの削除",
   ];
 </script>
 
 <div class="flex max-w-sm flex-col gap-2">
   <Autocomplete bind:value {disabled}>
-    <AutocompleteLabel>手続き名で検索</AutocompleteLabel>
-    <AutocompleteInput placeholder="例: 住民票、転出届…" />
+    <AutocompleteLabel>機能や設定を検索</AutocompleteLabel>
+    <AutocompleteInput placeholder="例: プロジェクト、API…" />
     <AutocompleteContent>
       <AutocompleteEmpty>一致する候補がありません</AutocompleteEmpty>
       <AutocompleteList>

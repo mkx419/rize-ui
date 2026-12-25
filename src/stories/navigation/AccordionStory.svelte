@@ -16,19 +16,19 @@
 <div class="max-w-xl">
   <Accordion aria-label="よくある質問" {multiple} defaultValue={["faq-1"]}>
     <AccordionItem value="faq-1">
-      <AccordionTrigger>申請後に内容の修正はできますか？</AccordionTrigger>
+      <AccordionTrigger>プランはいつでも変更できますか？</AccordionTrigger>
       <AccordionPanel>
-        審査開始前であれば、マイページの申請履歴から取り下げのうえ再申請いただけます。
+        はい、ワークスペースの請求設定からいつでもアップグレード・ダウングレードが可能です。
       </AccordionPanel>
     </AccordionItem>
     <AccordionItem value="faq-2">
-      <AccordionTrigger>手数料の支払い方法には何がありますか？</AccordionTrigger>
+      <AccordionTrigger>支払い方法には何がありますか？</AccordionTrigger>
       <AccordionPanel>
-        クレジットカード、Pay-easy、およびコード決済に対応しています。
+        クレジットカード、請求書払い、および口座振替に対応しています。
       </AccordionPanel>
     </AccordionItem>
     <AccordionItem value="faq-3" disabled>
-      <AccordionTrigger>法人向け一括申請（準備中）</AccordionTrigger>
+      <AccordionTrigger>エンタープライズ向け監査ログ（準備中）</AccordionTrigger>
       <AccordionPanel>近日公開予定です。</AccordionPanel>
     </AccordionItem>
   </Accordion>

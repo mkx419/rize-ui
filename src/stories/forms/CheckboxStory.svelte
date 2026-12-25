@@ -27,7 +27,7 @@
     <div class="ms-6 flex flex-col gap-2">
       <Label>
         <Checkbox value="status" {size} />
-        審査状況の更新
+        コメントとメンション
       </Label>
       <Label>
         <Checkbox value="deadline" {size} />
@@ -35,7 +35,7 @@
       </Label>
       <Label>
         <Checkbox value="news" {size} />
-        制度のお知らせ
+        プロダクトの更新情報
       </Label>
     </div>
   </CheckboxGroup>

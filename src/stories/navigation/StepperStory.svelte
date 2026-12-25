@@ -23,27 +23,27 @@
   const steps = [
     {
       value: "account",
-      title: "申請者情報",
-      description: "氏名・連絡先",
-      content: "氏名・住所・メールアドレスを入力します。",
+      title: "基本情報",
+      description: "氏名・メール",
+      content: "表示名とメールアドレスを入力します。",
     },
     {
-      value: "documents",
-      title: "書類添付",
-      description: "本人確認書類",
-      content: "マイナンバーカードまたは運転免許証の画像を添付します。",
+      value: "workspace",
+      title: "ワークスペース",
+      description: "チーム名・URL",
+      content: "チーム名とワークスペース URL を設定します。",
     },
     {
       value: "confirm",
       title: "内容確認",
-      description: "送信前チェック",
-      content: "入力内容を確認し、問題なければ申請を送信します。",
+      description: "作成前チェック",
+      content: "設定内容を確認し、問題なければワークスペースを作成します。",
     },
   ];
 </script>
 
 <div class="max-w-2xl">
-  <Stepper aria-label="オンライン申請ステップ" {orientation} {linear}>
+  <Stepper aria-label="セットアップ手順" {orientation} {linear}>
     <StepperList>
       {#each steps as step, i (step.value)}
         <StepperItem value={step.value}>

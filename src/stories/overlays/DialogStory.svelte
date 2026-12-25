@@ -23,14 +23,14 @@
   <DialogTrigger variant="primary">モーダルを開く</DialogTrigger>
   <DialogContent {showClose}>
     <DialogHeader>
-      <DialogTitle>申請設定の編集</DialogTitle>
+      <DialogTitle>プロジェクト設定の編集</DialogTitle>
       <DialogDescription>
-        申請時の既定オプションを変更できます。変更はすぐに反映されます。
+        プロジェクトの既定オプションを変更できます。変更はすぐに反映されます。
       </DialogDescription>
     </DialogHeader>
     <Field>
-      <FieldLabel>担当者メモ</FieldLabel>
-      <Input defaultValue="優先対応案件" />
+      <FieldLabel>プロジェクトメモ</FieldLabel>
+      <Input defaultValue="次期リリース対象" />
     </Field>
     <DialogFooter>
       <DialogClose variant="secondary">キャンセル</DialogClose>

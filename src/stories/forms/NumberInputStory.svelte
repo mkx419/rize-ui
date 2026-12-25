@@ -18,7 +18,7 @@
 </script>
 
 <div class="flex flex-col items-start gap-2">
-  <Label for="story-number-input">発行部数</Label>
+  <Label for="story-number-input">数量</Label>
   <NumberInput min={1} max={20} {step} {disabled} bind:value>
     <NumberInputGroup>
       <NumberInputDecrement />

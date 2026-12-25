@@ -18,7 +18,7 @@
     variant = "outline",
     color = "info",
     title = "システムメンテナンスのお知らせ",
-    description = "12月28日（日）2:00〜5:00 の間、オンライン申請を一時停止します。",
+    description = "12月28日（日）2:00〜5:00 の間、一部機能を一時停止します。",
   }: Props = $props();
 </script>
 
@@ -34,11 +34,11 @@
     </Alert>
     <Alert {variant} color="success">
       <AlertTitle>完了 (success)</AlertTitle>
-      <AlertDescription>電子署名の検証が正常に完了しました。</AlertDescription>
+      <AlertDescription>設定の変更が正常に保存されました。</AlertDescription>
     </Alert>
     <Alert {variant} color="warning">
       <AlertTitle>ご注意 (warning)</AlertTitle>
-      <AlertDescription>添付書類の提出期限が近づいています。</AlertDescription>
+      <AlertDescription>ストレージ容量の上限が近づいています。</AlertDescription>
     </Alert>
     <Alert {variant} color="danger">
       <AlertTitle>エラー (danger)</AlertTitle>

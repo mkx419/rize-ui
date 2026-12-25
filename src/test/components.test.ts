@@ -50,9 +50,9 @@ describe("rize-ui showcase and agent readiness", () => {
     for (const expected of [
       "ダークモード",
       "表示形式",
-      "申請者氏名",
+      "お名前",
       "メールアドレス",
-      "手続き区分",
+      "お問い合わせ区分",
       "希望連絡方法",
       "受信する通知",
       "補足事項",
@@ -63,7 +63,7 @@ describe("rize-ui showcase and agent readiness", () => {
       "クイックヘルプ",
       "操作メニュー",
       "よくある質問",
-      "申請履歴ページネーション",
+      "請求履歴ページネーション",
     ]) {
       expect(labels, `${expected} is missing from snapshot`).toContain(expected);
     }
@@ -74,23 +74,25 @@ describe("rize-ui showcase and agent readiness", () => {
 
     const formResult = await agent.act({
       steps: [
-        { ref: "申請者氏名", action: "setValue", args: ["佐藤 花子"] },
+        { ref: "お名前", action: "setValue", args: ["佐藤 花子"] },
         {
           ref: "メールアドレス",
           action: "setValue",
-          args: ["hanako.sato@example.go.jp"],
+          args: ["hanako.sato@example.com"],
         },
-        { ref: "手続き区分", action: "setValue", args: ["アカウント・認証"] },
+        { ref: "お問い合わせ区分", action: "setValue", args: ["アカウント・認証"] },
         { ref: "表示形式", action: "setValue", args: ["グリッド"] },
-        { ref: "内容を確認して申請", action: "press" },
+        { ref: "内容を確認して送信", action: "press" },
       ],
     });
     expect(formResult.ok, formResult.error?.message).toBe(true);
     flushSync();
 
-    const nameInput = root.querySelector<HTMLInputElement>("input[name='applicant-name']");
+    const nameInput = root.querySelector<HTMLInputElement>("input[name='user-name']");
     expect(nameInput?.value).toBe("佐藤 花子");
-    expect(root.textContent).toContain("佐藤 花子 様（アカウント・認証）の申請を受け付けました。");
+    expect(root.textContent).toContain(
+      "佐藤 花子 様（アカウント・認証）のお問い合わせを受け付けました。",
+    );
 
     approveConfirm = false;
     const deleteSteps = {
@@ -118,13 +120,13 @@ describe("rize-ui showcase and agent readiness", () => {
     expect(autoSaveSwitch!.getAttribute("aria-checked")).toBe("false");
 
     const secondTab = Array.from(root.querySelectorAll<HTMLButtonElement>("[role='tab']")).find(
-      (el) => el.textContent?.trim() === "必要書類",
+      (el) => el.textContent?.trim() === "メンバー",
     );
     expect(secondTab).toBeTruthy();
     secondTab!.click();
     flushSync();
     expect(secondTab!.getAttribute("aria-selected")).toBe("true");
-    expect(root.textContent).toContain("マイナンバーカードおよび対応する");
+    expect(root.textContent).toContain("参加メンバーの一覧とロール");
 
     const page2 = Array.from(root.querySelectorAll<HTMLButtonElement>("button")).find(
       (el) => el.textContent?.trim() === "2",

@@ -22,8 +22,8 @@
 <div class="max-w-md">
   {#if mode === "fieldset"}
     <FieldSet {disabled}>
-      <FieldLegend>住所情報</FieldLegend>
-      <FieldDescription>書類送付先の住所を入力してください。</FieldDescription>
+      <FieldLegend>配送先住所</FieldLegend>
+      <FieldDescription>商品の配送先住所を入力してください。</FieldDescription>
       <FieldGroup>
         <Field name="postal">
           <FieldLabel requirement="required">郵便番号</FieldLabel>
@@ -31,7 +31,7 @@
         </Field>
         <Field name="address">
           <FieldLabel requirement="required">都道府県・市区町村</FieldLabel>
-          <Input placeholder="東京都千代田区..." required />
+          <Input placeholder="東京都渋谷区..." required />
         </Field>
       </FieldGroup>
     </FieldSet>
@@ -39,19 +39,19 @@
     <Field name="email" invalid {disabled}>
       <FieldLabel {requirement}>メールアドレス</FieldLabel>
       <Input type="email" defaultValue="invalid-address" required />
-      <FieldDescription>受付通知の送信に使用します。</FieldDescription>
+      <FieldDescription>ログインや通知メールの送信に使用します。</FieldDescription>
       <FieldError match>正しいメールアドレス形式で入力してください。</FieldError>
     </Field>
   {:else}
     <div class="flex flex-col gap-5">
       <Field name="username" {disabled}>
-        <FieldLabel {requirement}>申請者氏名</FieldLabel>
+        <FieldLabel {requirement}>表示名</FieldLabel>
         <Input placeholder="例：山田 太郎" required={requirement === "required"} />
-        <FieldDescription>住民票に記載されている氏名を入力してください。</FieldDescription>
+        <FieldDescription>チームメンバーに表示される名前を入力してください。</FieldDescription>
         <FieldError />
       </Field>
       <Field name="nickname" {disabled}>
-        <FieldLabel requirement="optional">担当者メモ</FieldLabel>
+        <FieldLabel requirement="optional">ひとことメモ</FieldLabel>
         <Input placeholder="任意入力のサンプル" />
       </Field>
     </div>

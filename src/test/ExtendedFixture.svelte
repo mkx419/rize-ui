@@ -97,7 +97,7 @@
     <CollapsiblePanel>展開された詳細テキスト</CollapsiblePanel>
   </Collapsible>
 
-  <Stepper aria-label="申請手順">
+  <Stepper aria-label="セットアップ手順">
     <StepperList>
       <StepperItem value="step1">
         <StepperTrigger>
@@ -205,14 +205,14 @@
     </TimelineItem>
     <TimelineItem status="current">
       <TimelineMarker />
-      <TimelineTitle>審査中</TimelineTitle>
+      <TimelineTitle>処理中</TimelineTitle>
     </TimelineItem>
   </Timeline>
 
-  <DateInput aria-label="申請日" />
+  <DateInput aria-label="開始日" />
   <TimeInput aria-label="予約時刻" />
   <Calendar aria-label="カレンダー" />
-  <DatePicker inputLabel="来庁日" />
+  <DatePicker inputLabel="予約日" />
 
   <ColorPicker aria-label="ブランドカラー" defaultValue="#0052cc">
     <ColorPickerArea />

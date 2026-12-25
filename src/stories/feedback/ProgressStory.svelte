@@ -21,7 +21,7 @@
   <Progress value={indeterminate ? null : current}>
     <div class="flex items-center justify-between gap-2">
       <ProgressLabel>
-        {indeterminate ? "サーバーへ接続中..." : "書類アップロード進捗"}
+        {indeterminate ? "サーバーへ接続中..." : "ファイルアップロード進捗"}
       </ProgressLabel>
       {#if !indeterminate}
         <ProgressValue />

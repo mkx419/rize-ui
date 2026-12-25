@@ -24,7 +24,7 @@
   {#if mode === "group"}
     <InputGroup>
       <span class="text-neutral-fg-muted">https://</span>
-      <Input bind:value={query} aria-label="ドメイン" placeholder="example.go.jp" />
+      <Input bind:value={query} aria-label="ドメイン" placeholder="example.com" />
       <InputClear aria-label="入力をクリア" />
     </InputGroup>
   {:else if mode === "sizes"}

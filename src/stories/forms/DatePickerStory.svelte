@@ -13,9 +13,9 @@
 </script>
 
 <div class="flex flex-col items-start gap-2">
-  <span class="text-label font-bold text-neutral-fg">来庁予約日</span>
+  <span class="text-label font-bold text-neutral-fg">予約日</span>
   <DatePicker
-    inputLabel="来庁予約日"
+    inputLabel="予約日"
     showHint
     bind:value
     {disabled}

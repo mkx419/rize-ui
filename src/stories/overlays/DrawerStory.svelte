@@ -28,7 +28,7 @@
     </DrawerHeader>
     <Field>
       <FieldLabel>キーワード検索</FieldLabel>
-      <Input placeholder="申請番号・手続き名" />
+      <Input placeholder="ID・プロジェクト名" />
     </Field>
     <DrawerFooter>
       <DrawerClose variant="secondary">閉じる</DrawerClose>

@@ -16,16 +16,16 @@
     color = "primary",
     size = "md",
     dot = false,
-    label = "承認済",
+    label = "公開中",
   }: Props = $props();
 
   const colors = [
     { key: "neutral", label: "下書き" },
     { key: "primary", label: "公開中" },
-    { key: "info", label: "審査中" },
-    { key: "success", label: "承認済" },
+    { key: "info", label: "進行中" },
+    { key: "success", label: "完了" },
     { key: "warning", label: "要確認" },
-    { key: "danger", label: "差戻し" },
+    { key: "danger", label: "エラー" },
   ] as const;
   const variants = ["subtle", "solid", "outline", "dot"] as const;
 </script>

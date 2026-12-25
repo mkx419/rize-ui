@@ -33,8 +33,8 @@
       </ListboxGroup>
       <ListboxSeparator />
       <ListboxGroup>
-        <ListboxGroupLabel>郵送</ListboxGroupLabel>
-        <ListboxItem value="mail">書面での郵送</ListboxItem>
+        <ListboxGroupLabel>チャット連携</ListboxGroupLabel>
+        <ListboxItem value="slack">Slack 通知</ListboxItem>
       </ListboxGroup>
     </Listbox>
     <p class="text-caption text-neutral-fg-muted">
@@ -45,7 +45,7 @@
       <ListboxItem value="email">メール通知</ListboxItem>
       <ListboxItem value="push">プッシュ通知</ListboxItem>
       <ListboxItem value="sms">SMS 通知</ListboxItem>
-      <ListboxItem value="mail" disabled>書面での郵送（準備中）</ListboxItem>
+      <ListboxItem value="slack" disabled>Slack 通知（準備中）</ListboxItem>
     </Listbox>
     <p class="text-caption text-neutral-fg-muted">
       選択中: {singleValue ?? "なし"}

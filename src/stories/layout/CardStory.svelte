@@ -19,17 +19,17 @@
 <div class="max-w-md">
   <Card {elevation}>
     <CardHeader>
-      <CardTitle>電子証明書の更新手続き</CardTitle>
-      <CardDescription>有効期限の 3 か月前からオンライン予約が可能です。</CardDescription>
+      <CardTitle>ワークスペースのプラン変更</CardTitle>
+      <CardDescription>チーム規模に合わせていつでもプランを切り替えられます。</CardDescription>
     </CardHeader>
     <CardContent>
       <p class="text-ui text-neutral-fg-muted">
-        マイナンバーカード本体および暗証番号をご準備のうえ、手続きを開始してください。
+        変更内容は次回請求日から適用され、現在のプロジェクトデータやメンバー権限はそのまま引き継がれます。
       </p>
     </CardContent>
     <CardFooter>
       <Button variant="secondary" size="sm">詳細を見る</Button>
-      <Button variant="primary" size="sm">手続きを開始</Button>
+      <Button variant="primary" size="sm">プランを変更</Button>
     </CardFooter>
   </Card>
 </div>

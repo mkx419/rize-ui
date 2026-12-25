@@ -12,23 +12,23 @@
 <div class="min-h-56">
   <NavigationMenu aria-label="サイトナビゲーション">
     <NavigationMenuList>
-      <NavigationMenuItem value="services">
-        <NavigationMenuTrigger>オンライン手続き</NavigationMenuTrigger>
+      <NavigationMenuItem value="products">
+        <NavigationMenuTrigger>プロダクト</NavigationMenuTrigger>
         <NavigationMenuContent>
           <div class="grid w-72 gap-1">
-            <NavigationMenuLink href="#resident">
+            <NavigationMenuLink href="#workspace">
               <div>
-                <div class="font-bold text-neutral-fg">住民票・戸籍</div>
+                <div class="font-bold text-neutral-fg">ワークスペース</div>
                 <div class="text-caption text-neutral-fg-muted">
-                  マイナンバーカードによるオンライン交付申請
+                  タスク管理とドキュメント共有を一元化
                 </div>
               </div>
             </NavigationMenuLink>
-            <NavigationMenuLink href="#moving">
+            <NavigationMenuLink href="#analytics">
               <div>
-                <div class="font-bold text-neutral-fg">引越しワンストップ</div>
+                <div class="font-bold text-neutral-fg">アナリティクス</div>
                 <div class="text-caption text-neutral-fg-muted">
-                  転出届・来庁予定の事前登録
+                  利用状況とパフォーマンスをリアルタイム可視化
                 </div>
               </div>
             </NavigationMenuLink>
@@ -51,7 +51,7 @@
       </NavigationMenuItem>
 
       <NavigationMenuItem>
-        <NavigationMenuLink href="#faq">よくある質問</NavigationMenuLink>
+        <NavigationMenuLink href="#pricing">料金プラン</NavigationMenuLink>
       </NavigationMenuItem>
     </NavigationMenuList>
   </NavigationMenu>
